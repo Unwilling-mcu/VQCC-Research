@@ -9,9 +9,36 @@ import tempfile
 import zipfile
 from pathlib import Path
 
+from . import official_runner_v164 as official
+from .intake import digest
+
 MEMBERS = {'dqi.kmb', 'invsqrt.kmb', 'dfthcsos/submission.npz'} | {
     f'dfthcsos/angle_k_{i}.kmb' for i in range(15)}
 TASKS = {'dqi', 'invsqrt', 'dfthcsos'}
+
+
+def validate_evidence(proof, pins):
+    for label, hashes in [('before',proof['baseline_members']),('after',proof['members'])]:
+        for task in sorted(TASKS):
+            report = proof['official_receipts'][label+'/'+task]
+            signature = report['signature']
+            if task=='dfthcsos':
+                listing = ''.join(f'{Path(n).name}\t{hashes[n]}\n' for n in sorted(hashes) if n.startswith('dfthcsos/'))
+                identity = hashlib.sha256(listing.encode()).hexdigest()
+            else:
+                identity = hashes[task+'.kmb']
+            if (signature['artifact_sha256']!=identity or
+                    signature['verifier_sha256']!=pins[official.SCRIPTS[task]] or
+                    signature['runtime']['kickmix_sha256']!=pins['kickmix/kickmix.so'] or
+                    report['pass'] is not True or report['timed_out'] is not False or report['salt']!=''):
+                raise ValueError('Official receipt mismatch for '+label+'/'+task)
+            stdout = Path(report['stdout_path'])
+            if digest(stdout)!=report['stdout_sha256'] or digest(Path(report['stderr_path']))!=report['stderr_sha256']:
+                raise ValueError('Official logs changed')
+            raw=official.parse_status(stdout.read_text())
+            cost=official.validate(raw,task,identity,report['returncode'])
+            if cost!=proof[label][task] or raw!=report['raw']:
+                raise ValueError('Official cost or result mismatch')
 
 
 def package(root, receipt, output):
@@ -21,6 +48,8 @@ def package(root, receipt, output):
             or set(proof['members']) != MEMBERS or proof['members'] == protected
             or proof['full_official_pass'] is not True or proof['material_gain_reviewed'] is not True):
         raise ValueError('Missing reviewed full verification or member set')
+    pins=json.loads((Path(__file__).resolve().parents[2]/'configs/official-pins.json').read_text())
+    validate_evidence(proof,pins)
     costs = []
     for label in ('before', 'after'):
         values = proof[label]
