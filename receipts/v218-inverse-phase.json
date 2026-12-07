@@ -1,0 +1,26 @@
+{
+  "dense": {
+    "qubits": 48,
+    "static_T": 130,
+    "ops": 5538,
+    "all_inputs": 4096,
+    "seeds": [
+      218,
+      219
+    ],
+    "phase_errors": 0,
+    "scratch_errors": 0
+  },
+  "sparse": {
+    "qubits": 48,
+    "static_T": 124,
+    "ops": 5336,
+    "all_inputs": 4096,
+    "seeds": [
+      218,
+      219
+    ],
+    "phase_errors": 0,
+    "scratch_errors": 0
+  }
+}

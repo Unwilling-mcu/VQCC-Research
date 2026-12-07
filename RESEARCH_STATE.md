@@ -33,3 +33,11 @@ The unchanged, hash-pinned organizer DQI verifier passed the reproduced public d
 The public invsqrt rebuild matched its pinned full-circuit hash. Its generator compared phase, input restoration and clean scratch on all 3,133,452 inputs for the zero, one and two seeded HMR transcript settings. The final circuit used 39 wires. The original conservative scratch-reuse pass found no width reduction on that optimized member. The notebook applies it independently to the protected member and verifies a trial only if width strictly decreases.
 
 The original chemistry trial ranks column pairs by their one-norm directional derivatives, chooses actual kink rotations in disjoint pairs, and tries three-column Householder moves. On the previously regenerated table, four sweeps reduced the sum of squared column one-norms from 1081.559097905882 to 1081.5590947898306. Maximum entrywise Gram drift was 3.55e-15. This small proxy change has no established effect on official cost. The Kaggle notebook reruns the optimizer on the protected chemistry table and measures official cost before accepting a substitution.
+
+## V217 Kaggle execution reported by the owner
+
+The accepted public score is 33.61999. V217 locally calculated 33.5687060884. Official task costs were 60,145.76913585312 for invsqrt, 306,423,123,329.58777 for DQI and 244,298,424.4168454 for chemistry. The public invsqrt cost rose to 63,035.528374193724. Chemistry fell to 244,298,424.35645637. V217 ended with NO_MATERIAL_GAIN. The supplied transcript SHA-256 is d77748abd015e90e953d3e332ea7b1733424f743f4d07cf257a0f77d000d63f.
+
+## V218 full decoder
+
+The rebuilt public parent matches the published circuit byte for byte. The sparse decoder passed both official local DQI runs and reduced arithmetic relative to the dense variant. The parent uses fewer qubits and fewer charged operations per shot. The accepted portfolio stays at 33.61999. The [full comparison](experiments/V218.md) records the measured costs, dynamic invocation evidence and remaining verification boundary.
