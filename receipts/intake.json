@@ -1,0 +1,125 @@
+[
+  {
+    "name": "Pasted text.txt",
+    "bytes": 7254,
+    "sha256": "0da941a7231405ac9e7af61fe37e1455a7cfff99960153ca48698196115e0511"
+  },
+  {
+    "name": "V212_Inactive_Subtree_Rank_Completion.ipynb",
+    "bytes": 194921,
+    "sha256": "26702f6de3cc6ab6f37d1b95716f66c3b2279989727b1c117c43ab4fc1555099"
+  },
+  {
+    "name": "V214_Exact_Arithmetic_Source_Challenger - Copy.ipynb",
+    "bytes": 133987,
+    "sha256": "077715a810adcf47e17b77404fb8d1d4ad4975ed43e94babc9b4bdcdd3c07622"
+  },
+  {
+    "name": "V213_Frobenius_Quadratic_Kernels.py",
+    "bytes": 9851,
+    "sha256": "9ba873ef397bd16d58f8bb643390248e58982e25a9c61f685d4dab22941450f0"
+  },
+  {
+    "name": "V210_Exact_Reversible_Short_Product.ipynb",
+    "bytes": 14165,
+    "sha256": "cbbaa14cab64b802f9a57eba5543feefa0320acf796517b5fba95f3307f30ab6"
+  },
+  {
+    "name": "V212_1_Native_Word_Chain_Challenger.ipynb",
+    "bytes": 213812,
+    "sha256": "7220c341ffd40e5b2fefe363cedd4866360533c59e0e693cae906075b319003f"
+  },
+  {
+    "name": "V211_Affine_Chemistry_Challenger.ipynb",
+    "bytes": 144780,
+    "sha256": "6dbf48120467b0fdf9d475b1c16f5dedbb897524b2205dce55ceec5f93990acf"
+  },
+  {
+    "name": "V215_Exact_Rank_Public_Cache_Challenger.ipynb",
+    "bytes": 184944,
+    "sha256": "963c7a1fc59f5f41ee18abc16d9702b1e7d082965b0917f3c7f285090bebf587"
+  },
+  {
+    "name": "V213_kernel_test_receipt.json",
+    "bytes": 2054,
+    "sha256": "4c13461d7a1153676b6164446ac722cc02dd65f3d0bdda603c1df49aa2d6ea40"
+  },
+  {
+    "name": "quantum-ai-vqcc-33-62344.ipynb",
+    "bytes": 129607,
+    "sha256": "14c2c98b2fe97baf040280415ca800ab9bba40189b43399373602895ccafd19d"
+  },
+  {
+    "name": "V214_Exact_Arithmetic_Source_Challenger.ipynb",
+    "bytes": 133987,
+    "sha256": "077715a810adcf47e17b77404fb8d1d4ad4975ed43e94babc9b4bdcdd3c07622"
+  },
+  {
+    "name": "Pasted text.txt",
+    "bytes": 140529,
+    "sha256": "7e9e9ba8fcbbd72f607e1d755871f1453982550a3f8b53aacd2bea8ac8464a6b"
+  },
+  {
+    "name": "Pasted text.txt",
+    "bytes": 7254,
+    "sha256": "0da941a7231405ac9e7af61fe37e1455a7cfff99960153ca48698196115e0511"
+  },
+  {
+    "name": "archive (3).zip",
+    "bytes": 19771211,
+    "sha256": "9fe082e0d22e3b95b802b0c0ba548c6798ebd869cff503446af2fb82ea11148e",
+    "members": 1822,
+    "notices": [
+      "CREDITS.md",
+      "LICENSE",
+      "NOTICE",
+      "generators/CREDITS.md",
+      "generators/LICENSE",
+      "generators/NOTICE",
+      "generators/chem/third_party_michaelrustad/LICENSE",
+      "generators/dqi/repo/tools/dqi_pair_v12/LICENSE",
+      "generators/dqi/repo/tools/dqi_pair_v12/NOTICE",
+      "generators/dqi/repo/tools/dqi_public_syed_v12/upstream/LICENSE",
+      "generators/dqi/repo/tools/dqi_public_syed_v12/upstream/NOTICE",
+      "generators/thembones_generators/LICENSE",
+      "generators/thembones_generators/NOTICE",
+      "generators/thembones_set/LICENSE",
+      "generators/thembones_set/NOTICE"
+    ]
+  },
+  {
+    "name": "archive (4).zip",
+    "bytes": 16183240,
+    "sha256": "32b1b2f12a5c96eddd0b7fde53a1b100a22ff9d8d756336d031c42a50da847a5",
+    "members": 1764,
+    "notices": [
+      "LICENSE",
+      "chem/LICENSE",
+      "chem/NOTICE",
+      "dqi/LICENSE",
+      "dqi/NOTICE",
+      "dqi/src/gen/syed/LICENSE",
+      "dqi/src/gen/syed/NOTICE",
+      "dqi/src/passes/third_party/atakan/LICENSE",
+      "invsqrt/LICENSE",
+      "invsqrt/NOTICE",
+      "invsqrt/a/gen/LICENSE",
+      "invsqrt/a/gen/NOTICE"
+    ]
+  },
+  {
+    "name": "Pasted text.txt",
+    "bytes": 178544,
+    "sha256": "c014f73a6176fc99ebc425bf635bcccf6db96a1cdf0d9116c8edfdb38ce42df7"
+  },
+  {
+    "name": "V216_Content_Aware_Dependency_Challenger.ipynb",
+    "bytes": 207912,
+    "sha256": "f802e81528cade7339a5fad01e975b26aacd7bf2fbc0c199876b77b6658066a2"
+  },
+  {
+    "name": "Pasted text.txt",
+    "bytes": 207373,
+    "sha256": "d186e6ede9a5d3003b9c8ad4ad77e46464f826a17752c5ee9c5684fe6889637a"
+  }
+]

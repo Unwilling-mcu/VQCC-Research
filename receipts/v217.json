@@ -1,0 +1,27 @@
+{
+  "config": {
+    "version": 217,
+    "experiment": "GF(4096) fifth power sparse support"
+  },
+  "python": "3.13.5",
+  "results": {
+    "v213": {
+      "CCX": 33,
+      "CX": 1082,
+      "wires": 24,
+      "seconds": 0.08351780300000655,
+      "exhaustive_inputs": 4096,
+      "gate_sha256": "9bde4ed98b9bb0aa3495350a146d4be5a6e8116660285cc9e0a59aeea3a2771e"
+    },
+    "v217": {
+      "CCX": 27,
+      "CX": 886,
+      "wires": 24,
+      "seconds": 0.06580834799999025,
+      "exhaustive_inputs": 4096,
+      "gate_sha256": "4a54aef47bcb27e7a162a31eb3ef050c9ed02fa8e42d1ce3a6b7b6fd7e545e33"
+    }
+  },
+  "process_peak_rss_kib": 13824,
+  "full_portfolio_verified": false
+}

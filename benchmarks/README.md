@@ -1,0 +1,7 @@
+Linux x86-64 ran CPython 3.13.5 for portable and native tests. The workspace initially had about 30 GiB free and the cgroup memory cap was 16 GiB. Native Kickmix imported on this host and supported the DQI component checks and chemistry loader writer. The separate gauge replay used NumPy 2.3.5 under Python 3.12. The upstream Rithvik DQI full build guide requests about 40 GB RAM. Full official chemistry data and invsqrt verifier were absent. Profile times apply to this machine only.
+
+The DQI compiler spent 175.4 seconds in the initial build out of 395.8 seconds total. Rewriting and serializing the large intermediate circuit accounted for the balance. Chemistry's 40-sweep gauge replay took 108.3 seconds and 31,140 KiB peak child RSS. The carried table and regenerated table are different variants with separately pinned digests.
+
+The full DQI verification command used verify_submission_dqi.py PATH_TO_DQI_KMB --max-workers 2 with OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1 and the pinned native module on PYTHONPATH. Native verification used CPython 3.13.5 and NumPy 2.2.4. See receipts/public-dqi-official.json for error counts, operations, live qubits and depth.
+
+The combo-m4 inverse-square-root rebuild used the pinned Kickmix host file, CPython 3.13.5, Numba 0.68.1, llvmlite 0.50.0 and NumPy 2.5.5. The final generator and proof stage took 440 seconds. The dominant post-processing stage finished at 397 seconds. Round-tripping the bundled text assembly through the native writer reproduced the expected SHA-256.

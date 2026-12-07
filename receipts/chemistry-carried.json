@@ -1,0 +1,81 @@
+{
+  "matched_members": 16,
+  "loaders": [
+    {
+      "name": "angle_k_0",
+      "qubits": 125,
+      "toffoli_like": 263
+    },
+    {
+      "name": "angle_k_1",
+      "qubits": 128,
+      "toffoli_like": 251
+    },
+    {
+      "name": "angle_k_2",
+      "qubits": 120,
+      "toffoli_like": 223
+    },
+    {
+      "name": "angle_k_3",
+      "qubits": 120,
+      "toffoli_like": 221
+    },
+    {
+      "name": "angle_k_4",
+      "qubits": 120,
+      "toffoli_like": 222
+    },
+    {
+      "name": "angle_k_5",
+      "qubits": 128,
+      "toffoli_like": 251
+    },
+    {
+      "name": "angle_k_6",
+      "qubits": 120,
+      "toffoli_like": 222
+    },
+    {
+      "name": "angle_k_7",
+      "qubits": 128,
+      "toffoli_like": 251
+    },
+    {
+      "name": "angle_k_8",
+      "qubits": 121,
+      "toffoli_like": 217
+    },
+    {
+      "name": "angle_k_9",
+      "qubits": 120,
+      "toffoli_like": 221
+    },
+    {
+      "name": "angle_k_10",
+      "qubits": 120,
+      "toffoli_like": 221
+    },
+    {
+      "name": "angle_k_11",
+      "qubits": 128,
+      "toffoli_like": 250
+    },
+    {
+      "name": "angle_k_12",
+      "qubits": 120,
+      "toffoli_like": 221
+    },
+    {
+      "name": "angle_k_13",
+      "qubits": 121,
+      "toffoli_like": 217
+    },
+    {
+      "name": "angle_k_14",
+      "qubits": 121,
+      "toffoli_like": 217
+    }
+  ],
+  "official_task_verified": false
+}

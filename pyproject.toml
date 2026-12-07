@@ -1,0 +1,12 @@
+[project]
+name = "vqcc-research"
+version = "0.217.0"
+requires-python = ">=3.11"
+dependencies = []
+description = "Reproducible verifiable quantum circuit compilation experiments"
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[project.optional-dependencies]
+chemistry = ["numpy>=2"]
