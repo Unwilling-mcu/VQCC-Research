@@ -84,6 +84,8 @@ def recover(mount, target, manifest, public_sha, log):
                 except (OSError,ValueError) as error:
                     log['errors'].append([str(path),str(error)])
     for path in sorted(archives,key=lambda p:(p.name!='submission.zip',str(p))):
+        if len(found)==len(manifest):
+            break
         try:
             scan_zip(path,str(path),0)
         except (OSError,ValueError,RuntimeError,zipfile.BadZipFile) as error:

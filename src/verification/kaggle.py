@@ -18,6 +18,8 @@ from ..invsqrt.lifetimes import compact
 
 def run(mount,official,working):
     out=Path(tempfile.mkdtemp(prefix='v217-',dir=working))
+    scratch=tempfile.TemporaryDirectory(prefix='vqcc-trials-',dir=working)
+    trials=Path(scratch.name)
     report=dict(status='STARTED',confirmed_kaggle_score=33.61999,new_kaggle_score=None,
                 discovery={},experiments={},rejections=[],submission_created=False)
     def save():
@@ -25,12 +27,14 @@ def run(mount,official,working):
     print('Campaign output',out,flush=True)
     save()
     try:
+        from ..dqi.experiment import run as arithmetic_experiment
+        native.save_json(out/'portable-arithmetic.json',arithmetic_experiment())
         protected=json.loads((ROOT/'baseline/members.json').read_text())
         pins=json.loads((ROOT/'configs/official-pins.json').read_text())
         for name,h in pins.items():
             if digest(official/name)!=h:
                 raise ValueError('Official pin mismatch: '+name)
-        base=out/'protected'
+        base=trials/'protected'
         public=recover(mount,base,protected,PUBLIC_INVSQRT,report['discovery'])
         save()
         from ..dqi.native_series import bundled
@@ -47,13 +51,13 @@ def run(mount,official,working):
             log['before/'+t]=r
             report.setdefault('baseline_costs',{})[t]=r['cost']
             save()
-        chosen=out/'selected'
+        chosen=trials/'selected'
         shutil.copytree(base,chosen)
         after=dict(before)
         for t in TASKS:
             log['after/'+t]=log['before/'+t]
         proposals=[]
-        family=out/'chemistry-trial'
+        family=trials/'chemistry-trial'
         shutil.copytree(base/'dfthcsos',family)
         try:
             chem=generate(base/'dfthcsos/submission.npz',family/'submission.npz')
@@ -65,20 +69,20 @@ def run(mount,official,working):
         sys.path.insert(0,str(official/'kickmix'))
         import kickmix as km
         if public is None:
-            public=out/'public-invsqrt.kmb'
+            public=trials/'public-invsqrt.kmb'
             assembly=ROOT/'research/public_frontier/combo_m4/invsqrt.kmx'
             km.Circuit(assembly.read_text()).to_file(str(public),format='kmb')
             if digest(public)!=PUBLIC_INVSQRT:
                 raise ValueError('Public text circuit did not reproduce its upstream hash')
             report['discovery']['public_invsqrt']='embedded licensed combo-m4 text circuit'
         source=base/'invsqrt.kmb'
-        kmx=out/'invsqrt-source.kmx'
+        kmx=trials/'invsqrt-source.kmx'
         km.Circuit.from_file(str(source),format='kmb').to_file(str(kmx),format='kmx')
         try:
             code,width=compact(kmx.read_text())
             report['experiments']['invsqrt_lifetimes']=width
             if width['candidate_qubits']<width['original_qubits']:
-                candidate=out/'invsqrt-compact.kmb'
+                candidate=trials/'invsqrt-compact.kmb'
                 circuit=km.Circuit(code)
                 if circuit.num_qubits!=width['candidate_qubits']:
                     raise ValueError('Emitted width mismatch')
@@ -119,6 +123,7 @@ def run(mount,official,working):
         raise
     finally:
         save()
+        scratch.cleanup()
         print('Research receipt:',out/'receipt.json',report['status'],flush=True)
     return out
 
