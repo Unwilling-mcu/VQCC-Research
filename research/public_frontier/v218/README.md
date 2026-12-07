@@ -1,0 +1,7 @@
+# Decoder source provenance
+
+The V218 notebook carries the source files and historical binding fixtures read by the combo-m4 decoder, including the Syed Asad Ali v12 source release. Its manifest enumerates each embedded input. The parent archive supplied as archive (3).zip has SHA-256 9fe082e0d22e3b95b802b0c0ba548c6798ebd869cff503446af2fb82ea11148e. The embedded upstream dqi_source_zip has SHA-256 49e2b331d4008afb724985caf1038765b7a910f08838b590bf6e8fb692772763. The public parent rebuild verification is recorded in receipts/public-dqi-build.json.
+
+The bundled component driver starts from the resolved combo-m4 build stage. Its materialized generator includes the public source-fusion and terminal patches. Relocation markers replace the original local build paths. It injects the V218 arithmetic before the full decoder emitter runs. The retention, AND-merge and rank-merge passes are the upstream downstream compiler passes and are held fixed between the dense and sparse variants.
+
+The bundle retains the submitting team's LICENSE, NOTICE and CREDITS, Syed Asad Ali's source LICENSE and NOTICE, and the original helper notices. The public credits include team ThemBones, Syed Asad Ali, areebbb, Ertugrul Ozer and the CC BY 4.0 GF(8) terms of Bartoli, Zini and Zullo. Changes for this experiment are the V218 trace oracle, parity scheduling, lifetime experiment, source relocation and campaign driver. The organizer's binary and verifier source are supplied separately by the official mount and pinned before use.

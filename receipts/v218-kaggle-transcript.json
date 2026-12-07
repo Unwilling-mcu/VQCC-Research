@@ -1,0 +1,13 @@
+{
+  "source": "Owner-supplied Kaggle execution transcript",
+  "transcript_sha256": "9796b72d6a80e141d8b1d4d28a7c2e23368b649146e912c4235d890fe8fbae24",
+  "status": "NO_MATERIAL_GAIN",
+  "campaign_dir": "/kaggle/working/v218-wgp9baqi",
+  "default_shots_per_decoder": 102400,
+  "protected_dqi_cost": 306423123329.58777,
+  "v218_sparse_dqi_cost": 334950049088.1497,
+  "relative_cost_increase_percent": 9.309651781036932,
+  "paired_holdout_costs": null,
+  "receipt_path": "/kaggle/working/v218-wgp9baqi/receipt.json",
+  "confirmed_public_score": 33.61999
+}

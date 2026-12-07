@@ -1,0 +1,105 @@
+{
+  "tests_passed": [
+    "test_verified_selection_and_no_gain (tests.integration.test_campaign.Campaign.test_verified_selection_and_no_gain)",
+    "test_mixed_wrapped_and_renamed (tests.integration.test_discovery.Discovery.test_mixed_wrapped_and_renamed)",
+    "test_exact_verified_bytes_only (tests.integration.test_package.Packaging.test_exact_verified_bytes_only)",
+    "test_offline_unpack_and_import (tests.integration.test_v218_notebook.StandaloneDecoder.test_offline_unpack_and_import)",
+    "test_cost_and_truth_table (tests.regression.test_fifth.FifthPower.test_cost_and_truth_table)",
+    "test_gram_and_determinism (tests.unit.test_chemistry.Gauge.test_gram_and_determinism)",
+    "test_manifest_and_collisions (tests.unit.test_intake.ArchiveTests.test_manifest_and_collisions)",
+    "test_unsafe_paths (tests.unit.test_intake.ArchiveTests.test_unsafe_paths)",
+    "test_condition_is_conservative (tests.unit.test_lifetimes.Lifetimes.test_condition_is_conservative)",
+    "test_proven_zero_reuse (tests.unit.test_lifetimes.Lifetimes.test_proven_zero_reuse)",
+    "test_reject_unknown_operations (tests.unit.test_lifetimes.Lifetimes.test_reject_unknown_operations)",
+    "test_failed_process (tests.unit.test_official.OfficialContract.test_failed_process)",
+    "test_incomplete_workload (tests.unit.test_official.OfficialContract.test_incomplete_workload)",
+    "test_conservative_schedules (tests.unit.test_precision.Precision.test_conservative_schedules)",
+    "test_cross_term_reuse (tests.unit.test_v218_arithmetic.BilinearFrames.test_cross_term_reuse)",
+    "test_full_dirty_target_product (tests.unit.test_v218_arithmetic.BilinearFrames.test_full_dirty_target_product)",
+    "test_both_samples_and_resource_cost_must_improve (tests.unit.test_v218_arithmetic.PairedGain.test_both_samples_and_resource_cost_must_improve)"
+  ],
+  "command": "python3.13 -m unittest discover -v",
+  "notebook_sha256": "370990bb5616e6b8a55fa58acf9b7c0cd673de72e2230b04f07fe903926ec509",
+  "notebook_unpack_and_module_identity": "PASS",
+  "public_parent_rebuilt_from_notebook": "PASS",
+  "v213_exhaustive_replay": {
+    "status": "COMPONENT_TESTS_ONLY",
+    "field_polynomial": "0x1053",
+    "full_organizer_verification": false,
+    "kernels": [
+      {
+        "power": 3,
+        "local_GF16_products": 4,
+        "interpolation_points": 7,
+        "CCX": 28,
+        "CX": 963,
+        "Q": 24,
+        "scratch": 0,
+        "all_input_values": 4096,
+        "dirty_target_and_reverse_pass": true,
+        "gate_sha256": "58cc7e5e15a0c4e807807614d7055224f857dcbd1aea756ea2ad84ed72c55223"
+      },
+      {
+        "power": 5,
+        "local_GF16_products": 3,
+        "interpolation_points": 11,
+        "CCX": 33,
+        "CX": 1082,
+        "Q": 24,
+        "scratch": 0,
+        "all_input_values": 4096,
+        "dirty_target_and_reverse_pass": true,
+        "gate_sha256": "9bde4ed98b9bb0aa3495350a146d4be5a6e8116660285cc9e0a59aeea3a2771e"
+      },
+      {
+        "power": 17,
+        "local_GF16_products": 9,
+        "interpolation_points": null,
+        "CCX": 27,
+        "CX": 776,
+        "Q": 24,
+        "scratch": 0,
+        "all_input_values": 4096,
+        "dirty_target_and_reverse_pass": true,
+        "gate_sha256": "76ec945c85e59b7ab7a7c6635b386b3e868e1acde434bd2be91a99f662ca81a3"
+      }
+    ]
+  },
+  "v217_replay": {
+    "config": {
+      "version": 217,
+      "experiment": "GF(4096) fifth power sparse support"
+    },
+    "python": "3.13.5",
+    "results": {
+      "v213": {
+        "CCX": 33,
+        "CX": 1082,
+        "wires": 24,
+        "seconds": 0.07566315199801465,
+        "exhaustive_inputs": 4096,
+        "gate_sha256": "9bde4ed98b9bb0aa3495350a146d4be5a6e8116660285cc9e0a59aeea3a2771e"
+      },
+      "v217": {
+        "CCX": 27,
+        "CX": 886,
+        "wires": 24,
+        "seconds": 0.07120982999913394,
+        "exhaustive_inputs": 4096,
+        "gate_sha256": "4a54aef47bcb27e7a162a31eb3ef050c9ed02fa8e42d1ce3a6b7b6fd7e545e33"
+      }
+    },
+    "process_peak_rss_kib": 12800,
+    "full_portfolio_verified": false
+  },
+  "native_inverse_replay_matches_receipt": true,
+  "previous_oversize_notebook_sha256": "d9d37631264e02225309b991432882b5124d3bbb846bac49cd6e0db59fb3591a",
+  "kaggle_packaging": {
+    "source_bytes": 858648,
+    "source_limit_exclusive": 1000000,
+    "fixture_bytes": 5151204,
+    "fixture_sha256": "71e49a06e9dbcfec1468cbc1a5a0d14a627447e426c372ecd34b4b91fc9cabd4",
+    "restored_member_count": 519,
+    "same_per_file_hashes_as_verified_build": true
+  }
+}
