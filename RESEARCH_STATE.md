@@ -41,3 +41,7 @@ The accepted public score is 33.61999. V217 locally calculated 33.5687060884. Of
 ## V218 full decoder
 
 The rebuilt public parent matches the published circuit byte for byte. The sparse decoder passed both official local DQI runs and reduced arithmetic relative to the dense variant. The parent uses fewer qubits and fewer charged operations per shot. The accepted portfolio stays at 33.61999. The [full comparison](experiments/V218.md) records the measured costs, dynamic invocation evidence and remaining verification boundary.
+
+### Protected portfolio replay on Kaggle
+
+The owner-supplied V218 run completed with NO_MATERIAL_GAIN. Both default DQI checks passed 102,400 shots. The protected cost was 306,423,123,329.58777 and the V218 cost was 334,950,049,088.1497, a 9.31% increase. Kaggle reproduced the local sparse decoder cost exactly at the precision reported. The console transcript omits the paired holdout numbers. The full JSON receipt remains in the Kaggle run output. The accepted public score remains 33.61999. [Kaggle transcript summary](receipts/v218-kaggle-transcript.json)
