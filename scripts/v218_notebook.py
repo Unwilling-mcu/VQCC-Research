@@ -16,6 +16,8 @@ MODULES+=['src/compiler/builder.py','src/arithmetic/v213.py','src/arithmetic/spa
           'baseline/members.json','configs/official-pins.json','research/public_frontier/v218/README.md']
 INTRO="""# V218 · Full Decoder Arithmetic Integration
 
+For offline use, upload [V218_decoder_fixtures.bin](https://raw.githubusercontent.com/Unwilling-mcu/VQCC-Research/7dabffe6d5822aafcb743c8ca1eab5c49e25bb94/research/public_frontier/v218/V218_decoder_fixtures.bin) as a Kaggle dataset file and attach it via Add Input. With Internet enabled, the notebook can download the same pinned file automatically. It contains the public generator's JSON fixtures.
+
 Attach the official Google VQCC competition data and the accepted 33.61999 output or dataset, then **Run All** on a CPU notebook. The notebook includes the licensed decoder source, arithmetic implementations, and notices. Allow several GB of scratch space for the complete emitted circuit and intermediate text passes.
 
 This build replaces the inverse-trace phase inside the full Reed–Solomon decoder. It computes the third, fifteenth and 255th powers of a field element and applies a trilinear phase. The middle step uses the sparse GF(4096) fifth power. The 70 syndrome registers and all 4,095 phase-mask registers are compiled. The inverse-square-root and chemistry members come from the exact protected portfolio.
@@ -32,21 +34,43 @@ project = Path(scratch.name)
 RUN="""payload=lzma.decompress(base64.b64decode(encoded,validate=True))
 if hashlib.sha256(payload).hexdigest()!=tar_sha256:
     raise ValueError('Decoder source capsule digest mismatch')
-with tarfile.open(fileobj=io.BytesIO(payload),mode='r:') as archive:
-    seen=set()
-    for member in archive:
-        dest=project/member.name
-        if (not member.isfile() or Path(member.name).is_absolute() or '..' in Path(member.name).parts
-                or member.name in seen or member.name not in source_hashes):
-            raise ValueError(member.name)
-        content=archive.extractfile(member).read()
-        if hashlib.sha256(content).hexdigest()!=source_hashes[member.name]:
-            raise ValueError('Source mismatch '+member.name)
-        dest.parent.mkdir(parents=True,exist_ok=True)
-        dest.write_bytes(content)
-        seen.add(member.name)
-    if seen!=set(source_hashes):
-        raise ValueError('Incomplete source capsule')
+fixture_name='V218_decoder_fixtures.bin'
+fixture_digest='71e49a06e9dbcfec1468cbc1a5a0d14a627447e426c372ecd34b4b91fc9cabd4'
+fixture_url='https://raw.githubusercontent.com/Unwilling-mcu/VQCC-Research/7dabffe6d5822aafcb743c8ca1eab5c49e25bb94/research/public_frontier/v218/'+fixture_name
+fixture_names={name for name in source_hashes if name.startswith('decoder/') and name.endswith('.json')}
+def unpack(payload, expected):
+    with tarfile.open(fileobj=io.BytesIO(payload),mode='r:') as archive:
+        seen=set()
+        for member in archive:
+            dest=project/member.name
+            if (not member.isfile() or Path(member.name).is_absolute() or '..' in Path(member.name).parts
+                    or member.name in seen or member.name not in expected):
+                raise ValueError(member.name)
+            content=archive.extractfile(member).read()
+            if hashlib.sha256(content).hexdigest()!=source_hashes[member.name]:
+                raise ValueError('Source mismatch '+member.name)
+            dest.parent.mkdir(parents=True,exist_ok=True)
+            dest.write_bytes(content)
+            seen.add(member.name)
+        if seen!=set(expected):
+            raise ValueError('Incomplete source capsule')
+unpack(payload,set(source_hashes)-fixture_names)
+def load_fixtures():
+    import urllib.request
+    for path in mount.rglob(fixture_name):
+        if path.is_file() and path.stat().st_size==5151204:
+            data=path.read_bytes()
+            if hashlib.sha256(data).hexdigest()==fixture_digest:
+                return data
+    try:
+        with urllib.request.urlopen(fixture_url,timeout=30) as response:
+            data=response.read(5151205)
+    except OSError as exc:
+        raise RuntimeError('Attach '+fixture_name+' as a Kaggle input, then select Run All. Download: '+fixture_url) from exc
+    if hashlib.sha256(data).hexdigest()!=fixture_digest:
+        raise ValueError('Unexpected fixture data. Attach the pinned file: '+fixture_url)
+    return data
+unpack(lzma.decompress(load_fixtures()),fixture_names)
 del payload,encoded
 def launch():
     if not official.is_dir() or not working.is_dir():
@@ -76,6 +100,8 @@ def generate(tree):
     buf=io.BytesIO()
     with tarfile.open(fileobj=buf,mode='w') as archive:
         for name,data in sorted(files.items()):
+            if name.startswith('decoder/') and name.endswith('.json'):
+                continue
             info=tarfile.TarInfo(name)
             info.size=len(data)
             archive.addfile(info,io.BytesIO(data))
@@ -89,7 +115,10 @@ def generate(tree):
             c.update(execution_count=None,outputs=[])
         cells.append(c)
     nb=dict(nbformat=4,nbformat_minor=5,metadata=dict(kernelspec=dict(name='python3',language='python',display_name='Python 3')),cells=cells)
-    (ROOT/'notebooks'/NAME).write_text(json.dumps(nb,indent=1)+'\n')
+    content=json.dumps(nb,indent=1)+'\n'
+    if len(content.encode())>=1_000_000:
+        raise ValueError('Notebook exceeds Kaggle source limit')
+    (ROOT/'notebooks'/NAME).write_text(content)
     (ROOT/'research/public_frontier/v218/source-manifest.json').write_text(json.dumps(records,indent=2)+'\n')
 
 if __name__=='__main__':

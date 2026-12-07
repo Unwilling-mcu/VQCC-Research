@@ -11,7 +11,9 @@ class StandaloneDecoder(unittest.TestCase):
     def test_offline_unpack_and_import(self):
         import subprocess
         import sys
-        cells = json.loads((ROOT / 'notebooks' / NAME).read_text())['cells']
+        notebook = ROOT / 'notebooks' / NAME
+        self.assertLess(notebook.stat().st_size, 1_000_000)
+        cells = json.loads(notebook.read_text())['cells']
         namespace = {}
         with tempfile.TemporaryDirectory() as directory:
             project = Path(directory)
@@ -20,7 +22,7 @@ class StandaloneDecoder(unittest.TestCase):
                     continue
                 exec(''.join(cell['source']), namespace)
                 if 'encoded' not in namespace and 'launch' not in namespace:
-                    namespace.update(project=project, official=project / 'absent')
+                    namespace.update(project=project, official=project / 'absent', mount=ROOT/'research/public_frontier/v218')
             manifest = ROOT / 'research/public_frontier/v218/source-manifest.json'
             self.assertEqual(namespace['source_hashes'], json.loads(manifest.read_text()))
             for name in MODULES:

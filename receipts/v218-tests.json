@@ -19,7 +19,7 @@
     "test_both_samples_and_resource_cost_must_improve (tests.unit.test_v218_arithmetic.PairedGain.test_both_samples_and_resource_cost_must_improve)"
   ],
   "command": "python3.13 -m unittest discover -v",
-  "notebook_sha256": "d9d37631264e02225309b991432882b5124d3bbb846bac49cd6e0db59fb3591a",
+  "notebook_sha256": "370990bb5616e6b8a55fa58acf9b7c0cd673de72e2230b04f07fe903926ec509",
   "notebook_unpack_and_module_identity": "PASS",
   "public_parent_rebuilt_from_notebook": "PASS",
   "v213_exhaustive_replay": {
@@ -92,5 +92,14 @@
     "process_peak_rss_kib": 12800,
     "full_portfolio_verified": false
   },
-  "native_inverse_replay_matches_receipt": true
+  "native_inverse_replay_matches_receipt": true,
+  "previous_oversize_notebook_sha256": "d9d37631264e02225309b991432882b5124d3bbb846bac49cd6e0db59fb3591a",
+  "kaggle_packaging": {
+    "source_bytes": 858648,
+    "source_limit_exclusive": 1000000,
+    "fixture_bytes": 5151204,
+    "fixture_sha256": "71e49a06e9dbcfec1468cbc1a5a0d14a627447e426c372ecd34b4b91fc9cabd4",
+    "restored_member_count": 519,
+    "same_per_file_hashes_as_verified_build": true
+  }
 }

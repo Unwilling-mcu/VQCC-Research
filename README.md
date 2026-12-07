@@ -1,6 +1,6 @@
 # VQCC Research
 
-[Download the standalone V218 decoder notebook](notebooks/V218_Full_Decoder_Integration.ipynb). Attach the official competition data and the accepted 33.61999 portfolio to a CPU Kaggle notebook and select **Run All**. The compiled challenger passed full local DQI verification but exceeded the public parent cost. See [the experiment report](experiments/V218.md) and [verifier receipts](receipts/v218-full-decoder.json).
+[Download the standalone V218 decoder notebook](notebooks/V218_Full_Decoder_Integration.ipynb). For an offline run, attach [V218_decoder_fixtures.bin](research/public_frontier/v218/V218_decoder_fixtures.bin) as a Kaggle dataset file. With Internet enabled the notebook fetches that file automatically. Attach the official competition data and the accepted 33.61999 portfolio to a CPU Kaggle notebook and select **Run All**. The compiled challenger passed full local DQI verification but exceeded the public parent cost. See [the experiment report](experiments/V218.md) and [verifier receipts](receipts/v218-full-decoder.json).
 
 ## V217 and portable tools
 
