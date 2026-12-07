@@ -1,1 +1,18 @@
-# VQCC-Research
+# VQCC Research
+
+V217 continues the 33.61999 portfolio with a sparse fifth-power compiler for GF(4096). The portable experiment compiles both implementations, runs an independent all-input gate simulation and prints a JSON receipt. Linux Python 3.13 is the tested target.
+
+```sh
+python3.13 -m unittest discover -v
+python3.13 -m src.dqi.experiment
+python3.13 scripts/notebook.py
+python3.13 -m src.verification.intake /path/to/incoming
+python3.13 scripts/verify_baseline.py /path/to/accepted.zip
+python3.13 -m src.dqi.native_series '/path/to/archive (4).zip'
+```
+
+The first five commands use the standard library. The last requires NumPy, the hash-pinned Rithvik release and the Linux x86-64 CPython 3.13 ABI. The V217 notebook runs standalone and optionally runs the same native experiment with VQCC_RITHVIK_ZIP set. Launch from a clean kernel. Local code and source modules are run from the repository root.
+
+See RESEARCH_STATE.md for evidence, incoming/README.md for source intake, ATTRIBUTION.md for rights, and submissions/README.md for the verification gate. Receipts are machine-readable and small enough for source control.
+
+[Competition and organizer announcements](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/)

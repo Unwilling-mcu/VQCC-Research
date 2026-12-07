@@ -1,0 +1,1 @@
+The two source kits supply distinct generator implementations and expected member hashes. V215/V216 had no discovered public candidates. Intake now checks the supplied archives directly. Treat historical public costs as upstream reports until a full default verifier run reproduces them. Source inventories and attribution are recorded at repository root.

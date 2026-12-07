@@ -1,0 +1,9 @@
+{
+  "numpy": "2.3.5",
+  "seconds": 108.30073589100002,
+  "peak_rss_kib": 31140,
+  "stdout": "one-norm term 1081.634 -> 1081.559, accepted 271753, Gram drift 6.2e-14\nsaved regenerated.npz\n",
+  "expected_arrays": 7,
+  "mismatches": [],
+  "archive_sha256": "9cd77fa482efe1e673a89f64ac10cdc530651bc98ce85e7b3cd40eeb426329b7"
+}

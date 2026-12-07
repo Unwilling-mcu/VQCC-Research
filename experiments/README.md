@@ -1,0 +1,1 @@
+Run from a clean checkout. Store the Git commit, configuration, interpreter version, source hashes, exact command, paired outputs and profiler readings together. Use a fresh run directory and compare deterministic circuit hashes across processes. V217 uses configs/v217.toml and src.dqi.experiment. receipts/v217.json is the first measured run.

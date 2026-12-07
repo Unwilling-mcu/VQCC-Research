@@ -1,0 +1,1 @@
+members.json is the 18-member protected manifest from the V216 embedded new_members.json. Mount the exact accepted archive read-only and run scripts/verify_baseline.py. Keep its independent Kaggle receipt and whole-ZIP digest alongside the private original. The notebook named 33-62344 has no demonstrated leaderboard association here.

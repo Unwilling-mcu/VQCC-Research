@@ -1,0 +1,43 @@
+{
+  "status": "COMPONENT_TESTS_ONLY",
+  "field_polynomial": "0x1053",
+  "full_organizer_verification": false,
+  "kernels": [
+    {
+      "power": 3,
+      "local_GF16_products": 4,
+      "interpolation_points": 7,
+      "CCX": 28,
+      "CX": 963,
+      "Q": 24,
+      "scratch": 0,
+      "all_input_values": 4096,
+      "dirty_target_and_reverse_pass": true,
+      "gate_sha256": "58cc7e5e15a0c4e807807614d7055224f857dcbd1aea756ea2ad84ed72c55223"
+    },
+    {
+      "power": 5,
+      "local_GF16_products": 3,
+      "interpolation_points": 11,
+      "CCX": 33,
+      "CX": 1082,
+      "Q": 24,
+      "scratch": 0,
+      "all_input_values": 4096,
+      "dirty_target_and_reverse_pass": true,
+      "gate_sha256": "9bde4ed98b9bb0aa3495350a146d4be5a6e8116660285cc9e0a59aeea3a2771e"
+    },
+    {
+      "power": 17,
+      "local_GF16_products": 9,
+      "interpolation_points": null,
+      "CCX": 27,
+      "CX": 776,
+      "Q": 24,
+      "scratch": 0,
+      "all_input_values": 4096,
+      "dirty_target_and_reverse_pass": true,
+      "gate_sha256": "76ec945c85e59b7ab7a7c6635b386b3e868e1acde434bd2be91a99f662ca81a3"
+    }
+  ]
+}
