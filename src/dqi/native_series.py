@@ -23,23 +23,37 @@ def run(archive):
                 raise ValueError('Engine mismatch')
             (Path(tmp)/name).write_bytes(z.read(member))
         sys.path.insert(0,tmp)
-        import quantum_reciprocal as generator
-        original = generator.xor_frobenius_product
-        def dense(builder,left,right,target,degree,exponent):
-            if degree==12 and exponent in (2,4,16) and tuple(left)==tuple(right):
-                return emit_into_builder(builder,left,target,exponent)
-            return original(builder,left,right,target,degree,exponent)
+        return checks()
 
-        def specialized(builder,left,right,target,degree,exponent):
-            if degree==12 and exponent==4 and tuple(left)==tuple(right):
-                return xor_fifth(builder,left,target)
-            return dense(builder,left,right,target,degree,exponent)
 
-        reports = {}
-        for name, implementation in [('upstream',original),('v213',dense),('v217',specialized)]:
-            with patch.object(generator,'xor_frobenius_product',implementation):
-                reports[name] = generator.run_checks()
-        return dict(**reports, full_decoder_verified=False)
+def checks():
+    import quantum_reciprocal as generator
+    original = generator.xor_frobenius_product
+    def dense(builder,left,right,target,degree,exponent):
+        if degree==12 and exponent in (2,4,16) and tuple(left)==tuple(right):
+            return emit_into_builder(builder,left,target,exponent)
+        return original(builder,left,right,target,degree,exponent)
+
+    def specialized(builder,left,right,target,degree,exponent):
+        if degree==12 and exponent==4 and tuple(left)==tuple(right):
+            return xor_fifth(builder,left,target)
+        return dense(builder,left,right,target,degree,exponent)
+
+    reports = {}
+    for name, implementation in [('upstream',original),('v213',dense),('v217',specialized)]:
+        with patch.object(generator,'xor_frobenius_product',implementation):
+            reports[name] = generator.run_checks()
+    return dict(**reports, full_decoder_verified=False)
+
+
+def bundled(engine):
+    if digest(engine/'kickmix.so') != ENGINE:
+        raise ValueError('Engine mismatch')
+    directory=Path(__file__).resolve().parents[2]/'research/public_frontier/series'
+    sys.path[:0]=[str(directory),str(engine)]
+    return checks()
+
 
 if __name__=='__main__':
-    print(json.dumps(run(Path(sys.argv[1])),indent=2))
+    path=Path(sys.argv[1])
+    print(json.dumps(bundled(path) if path.is_dir() else run(path),indent=2))

@@ -5,3 +5,6 @@ Run the unchanged official verifier for each task under the same full defaults o
 Run python -m src.verification.package CANDIDATE_DIRECTORY REVIEW.json submissions/submission.zip only after completing that review. It checks the baseline manifest, product improvement, complete member set and hashes of the archived bytes, then publishes the ZIP without overwriting an existing file. A separate manual Kaggle submission is the owner’s decision.
 
 With all official data and both expanded portfolios mounted, run python -m src.verification.portfolio OFFICIAL BASELINE CANDIDATE NEW_REPORT_DIRECTORY. This checks the inherited organizer pins, runs the unchanged official CLIs through the V164 wrapper and writes comparison.json only after full success. It leaves material_gain_reviewed false. Review its costs and raw receipts before setting that field in a separate approved review file.
+
+
+The standalone Kaggle campaign automates evidence review for its predefined experiments. It creates a fresh /kaggle/working/v217-* directory, records full checks, compares the before and after cost products, and requires a relative reduction of at least 0.0001. It feeds the exact selected bytes and unchanged official receipts to the same gated packager. The user manually reviews any resulting submission.zip. Generated outputs remain private.

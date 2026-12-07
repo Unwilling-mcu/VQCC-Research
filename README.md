@@ -11,10 +11,10 @@ python3.13 scripts/verify_baseline.py /path/to/accepted.zip
 python3.13 -m src.dqi.native_series '/path/to/archive (4).zip'
 ```
 
-The first five commands use the standard library. The last requires NumPy, the hash-pinned Rithvik release and the Linux x86-64 CPython 3.13 ABI. The V217 notebook runs standalone and optionally runs the same native experiment with VQCC_RITHVIK_ZIP set. Launch from a clean kernel. Local code and source modules are run from the repository root.
+Install NumPy for the chemistry tests (python3.13 -m pip install numpy). The portable arithmetic experiment and intake tools use the standard library. The last requires NumPy, the hash-pinned Rithvik release and the Linux x86-64 CPython 3.13 ABI. The V217 notebook runs standalone and optionally runs the same native experiment with VQCC_RITHVIK_ZIP set. Launch from a clean kernel. Local code and source modules are run from the repository root.
 
 See RESEARCH_STATE.md for evidence, incoming/README.md for source intake, ATTRIBUTION.md for rights, and submissions/README.md for the verification gate. Receipts are machine-readable and small enough for source control.
 
 [Competition and organizer announcements](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/)
 
-For an immutable run record, use python scripts/track.py. For a full native Kaggle comparison, the notebook supports the four paths documented in its first cell. The public invsqrt comparison and the V217 DQI component experiment are independent. The native comparison requires the full original competition data and the accepted ZIP.
+For an immutable run record, use python scripts/track.py. For a full native Kaggle comparison, attach the official competition data and your accepted portfolio output or dataset and select Run All. The notebook discovers the protected members by SHA-256 and bundles the reproduced public invsqrt text circuit and its notices. The public invsqrt comparison and the V217 DQI component experiment are independent. The native comparison requires the full original competition data and the accepted ZIP.

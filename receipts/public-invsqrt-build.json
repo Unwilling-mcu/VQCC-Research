@@ -1,0 +1,12 @@
+{
+  "sha256": "50f0140e0b6f37d4728047fc0791cc85958ee40977a54d84ad597f94ee5c0e19",
+  "bytes": 216693,
+  "generator_final_stage_seconds": 440,
+  "inputs_in_generator_check": 3133452,
+  "generator_observed_toffoli_like": 1378.876,
+  "official_invsqrt_verified": false,
+  "lifetime_experiment": {
+    "original_qubits": 39,
+    "candidate_qubits": 39
+  }
+}

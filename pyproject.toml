@@ -7,3 +7,6 @@ description = "Reproducible verifiable quantum circuit compilation experiments"
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["src*"]
+
+[project.optional-dependencies]
+chemistry = ["numpy>=2"]
