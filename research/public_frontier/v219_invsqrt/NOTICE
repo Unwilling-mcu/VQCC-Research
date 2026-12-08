@@ -1,0 +1,28 @@
+VQCC 33.62344 submission and research notes
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Lineage notice (carried as required by the upstream NOTICE files, Apache-2.0 Section 4(d)):
+- Syed Asad Ali (Kaggle: syed3000; dataset syed3000/vqcc-own-circuit-portfolio) is the original builder of the
+  inverse-square-root generator and DQI decoder generator lines that the circuits in this submission descend from.
+  Any redistribution of these files, or of works derived from them, must carry this notice and name Syed Asad Ali as
+  the original builder in its credit or lineage line, before any later contributors.
+
+Components of submission_zip.bin (all Apache-2.0, unchanged unless stated):
+- invsqrt.kmb (sha256 19ac00a3...): from Aaron Flouro's bundle (aaronflouro/vqcc-33-62172-bundle): Elias T.-H. Shieh's
+  deferred-phase-repair passes on maoxin123's 36-qubit circuit c52e0b94, plus Aaron Flouro's edit; family-C lineage
+  from Syed Asad Ali and Team ThemBones.
+- dqi.kmb (sha256 3fb3bafb...): konrad (The Loose Goose), dataset konradbhopenottaken/qcc-light-mu-selector-dqi:
+  six-anchor light MU selector on Tony Li's 900-qubit decoder 4b572141 (Entangled Team), with public gate rewrites by
+  goodpjw2008, evgendvorkin and ozertuu; upstream credits as in that dataset's NOTICE (Syed Asad Ali, Team ThemBones,
+  Atakan Aldemir, SomeJoint, James Day).
+- dfthcsos/angle_k_*.kmb: Aaron Flouro's 15 chemistry loaders (building on goodpjw2008's dead-word block synthesis
+  and maoxin123's loader layout).
+- dfthcsos/submission.npz (sha256 e0543158...): Aaron Flouro's words/tree/U with weights W and H2_I refit by us,
+  starting from goodpjw2008's public V4 refit ("Past the One-Norm Kink"), which in turn continues refits by
+  Atakan Aldemir, ozertuu, zhuangbility, evgendvorkin and others.
+
+Source code:
+- src/chem/run_owlqn_polish.py: ours (gate-margin restoration, Givens gauge sweep, OWL-QN one-norm cycles).
+- src/chem/cell_8.py, src/chem/cell_11.py: cells of goodpjw2008's Apache-2.0 notebook, used unchanged as helpers.
+- src/dqi_clean_room/: ours, written from the problem statement and textbook Reed-Solomon decoding.
+The official verifiers and kickmix are competition data and are not included.

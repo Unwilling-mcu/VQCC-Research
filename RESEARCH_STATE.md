@@ -45,3 +45,7 @@ The rebuilt public parent matches the published circuit byte for byte. The spars
 ### Protected portfolio replay on Kaggle
 
 The owner-supplied V218 run completed with NO_MATERIAL_GAIN. Both default DQI checks passed 102,400 shots. The protected cost was 306,423,123,329.58777 and the V218 cost was 334,950,049,088.1497, a 9.31% increase. Kaggle reproduced the local sparse decoder cost exactly at the precision reported. The console transcript omits the paired holdout numbers. The full JSON receipt remains in the Kaggle run output. The accepted public score remains 33.61999. [Kaggle transcript summary](receipts/v218-kaggle-transcript.json)
+
+## V219
+
+All 18 accepted members were recovered byte for byte and all three protected costs reproduced locally. The accepted decoder uses 900 qubits, 316,111.134805 mean Toffolis and default repetition factor 1.196731499. V219's original compiler passes produced no eligible replacement on the protected circuits. The fixed-word rank-44 refit remained outside the two-body 20 mHa budget. See the [V219 report](experiments/V219.md) for the public control and verification receipts.

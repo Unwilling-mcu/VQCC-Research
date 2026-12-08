@@ -1,0 +1,23 @@
+VQCC 33.62172 bundle (Kaggle submission ref 59261581, public score 33.62172), released under Apache-2.0.
+
+submission.zip SHA-256 8ad8ecbd7ce0f61abeaaae849d93c7ce86a9a7ac509bf2d6f2321f3eca1a5d01
+
+Components and credits:
+
+invsqrt  19ac00a3 (36 qubits, J 60,127.79 on the shipped verifier, default and s1):
+  Elias T.-H. Shieh's (b05204047elias) deferred phase repair and second pass ("VQCC 33.40 SOTA | Deferred Phase-Repair via
+  Clifford Repayment", Apache-2.0) on maoxin123's 36-qubit c52e0b94 (Apache-2.0), re-implemented from the edits published in
+  goodpjw2008's notebook "QCC | Shorter Chemistry Loaders" (Apache-2.0), plus our own Win A edit (H1-return pre-block CCZ fold).
+  Upstream credits: Syed Asad Ali, Team ThemBones, Rithvik Redrouthu, varianceofx, evgendvorkin.
+
+dqi  4b572141 (900 qubits):
+  Tony Li (tonylica, "Quantum AI 32.85306 ready"), built with his task generators on Team ThemBones' designs (upstream Syed Asad Ali),
+  as shipped in alex chilton's Apache-2.0 portfolio notebook "Which circuits survive private salt".
+
+dfthcsos chemistry  (3,225 loaders/pass, lambda_eff 46.865644, Q 405, T 12,872; score 244,318,102.78 on the shipped verifier):
+  Our own table (69 relations, ThemBones-lineage parent) and loaders: our re-implementation of the dead-word block synthesis described
+  publicly by goodpjw2008 ("QCC | Shorter Chemistry Loaders", Apache-2.0), extended with piggybacked-hi4 / d=3 three-point / progressive
+  loader compilers, a D_pts-window invariance search, and a native-W re-solve at frozen words.
+
+Licensed under the Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). Third-party components keep their
+original Apache-2.0 notices and attributions above.
