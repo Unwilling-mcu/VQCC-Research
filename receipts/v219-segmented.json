@@ -1,0 +1,52 @@
+[
+  {
+    "segments": 8,
+    "degree": 2,
+    "worst_error_over_tolerance": 273.473054677248,
+    "worst_x": 2097153,
+    "checked_inputs": 3133452,
+    "numeric_pass": false,
+    "peak_width_lower_bound": 86,
+    "dense_fixed_width_partial_products_per_full_precision_path": 738
+  },
+  {
+    "segments": 16,
+    "degree": 3,
+    "worst_error_over_tolerance": 0.5348980128765106,
+    "worst_x": 2116345,
+    "checked_inputs": 3133452,
+    "numeric_pass": true,
+    "peak_width_lower_bound": 86,
+    "dense_fixed_width_partial_products_per_full_precision_path": 1020
+  },
+  {
+    "segments": 32,
+    "degree": 2,
+    "worst_error_over_tolerance": 4.838283218443394,
+    "worst_x": 2097154,
+    "checked_inputs": 3133452,
+    "numeric_pass": false,
+    "peak_width_lower_bound": 86,
+    "dense_fixed_width_partial_products_per_full_precision_path": 624
+  },
+  {
+    "segments": 64,
+    "degree": 2,
+    "worst_error_over_tolerance": 0.6558080557733774,
+    "worst_x": 2121774,
+    "checked_inputs": 3133452,
+    "numeric_pass": true,
+    "peak_width_lower_bound": 86,
+    "dense_fixed_width_partial_products_per_full_precision_path": 570
+  },
+  {
+    "segments": 128,
+    "degree": 1,
+    "worst_error_over_tolerance": 47.70747833326459,
+    "worst_x": 524288,
+    "checked_inputs": 3133452,
+    "numeric_pass": false,
+    "peak_width_lower_bound": 86,
+    "dense_fixed_width_partial_products_per_full_precision_path": 259
+  }
+]
