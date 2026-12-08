@@ -62,6 +62,13 @@ def chemistry(official, source, target, baseline):
             path = target.with_name('refit.npz')
             np.savez(path,**params)
             tables.append((min(r['screening_cost'] for r in refit['attempts'] if r['feasible']),path))
+    from ..chemistry.v219_tangent import refit as fixed_rank
+    params, fixed = fixed_rank(official, family/'submission.npz', load_circuits(family), charged)
+    report['fixed_rank'] = fixed
+    if params is not None:
+        path = target.with_name('fixed_rank.npz')
+        np.savez(path, **params)
+        tables.append((fixed['screening_cost'], path))
     if tables:
         if not target.exists():
             shutil.copytree(source,target)

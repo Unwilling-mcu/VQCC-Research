@@ -10,7 +10,7 @@ MODULES = [f'src/verification/{name}.py' for name in
 MODULES += ['src/dqi/v219.py','src/dqi/v219_slots.cpp','src/dqi/v219_cse.cpp',
             'src/chemistry/v219.py','src/chemistry/v219_channels.py','src/chemistry/v219_rank.py',
             'src/invsqrt/v219.py','src/invsqrt/v219_phase.py','baseline/members.json','configs/official-pins.json']
-MODULES += ['src/invsqrt/v219_segmented.py'] + ['research/public_frontier/v219_invsqrt/'+name
+MODULES += ['src/invsqrt/v219_segmented.py','src/chemistry/v219_tangent.py'] + ['research/public_frontier/v219_invsqrt/'+name
            for name in ('NOTICE','Flouro-NOTICE.txt','LICENSE','invsqrt.kmx')]
 INTRO = """# V219 · Full portfolio compiler
 

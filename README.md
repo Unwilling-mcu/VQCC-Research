@@ -1,6 +1,6 @@
 # VQCC Research
 
-[V219 Kaggle notebook](notebooks/V219_Breakthrough_Compiler.ipynb) · [Experiments](experiments/V219.md) · [Measured resources](receipts/v219-research.json). Attach the official data and the accepted portfolio. The notebook includes the compilers, a credited public inverter comparison and all notices.
+[V219 Kaggle notebook](notebooks/V219_Breakthrough_Compiler.ipynb) · [Experiments](experiments/V219.md) · [Selected portfolio and holdout receipts](receipts/v219-verified-portfolio.json). Attach the official data and the accepted portfolio. The notebook includes the compilers, a credited public inverter comparison and all notices.
 
 [Download the standalone V218 decoder notebook](notebooks/V218_Full_Decoder_Integration.ipynb). For an offline run, attach [V218_decoder_fixtures.bin](research/public_frontier/v218/V218_decoder_fixtures.bin) as a Kaggle dataset file. With Internet enabled the notebook fetches that file automatically. Attach the official competition data and the accepted 33.61999 portfolio to a CPU Kaggle notebook and select **Run All**. The compiled challenger passed full local DQI verification but exceeded the public parent cost. See [the experiment report](experiments/V218.md) and [verifier receipts](receipts/v218-full-decoder.json).
 

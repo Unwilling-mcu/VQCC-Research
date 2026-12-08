@@ -48,4 +48,6 @@ The owner-supplied V218 run completed with NO_MATERIAL_GAIN. Both default DQI ch
 
 ## V219
 
-All 18 accepted members were recovered byte for byte and all three protected costs reproduced locally. The accepted decoder uses 900 qubits, 316,111.134805 mean Toffolis and default repetition factor 1.196731499. V219's original compiler passes produced no eligible replacement on the protected circuits. The fixed-word rank-44 refit remained outside the two-body 20 mHa budget. See the [V219 report](experiments/V219.md) for the public control and verification receipts.
+All 18 accepted members were recovered byte for byte and all three protected costs reproduced locally. The accepted decoder uses 900 qubits, 316,111.134805 mean Toffolis and default repetition factor 1.196731499. The circuit passes found no charged reduction. A subsequent original fixed-rank chemistry refit lowered the verified cost by 0.11187. The fixed-word rank-44 refit remained outside the two-body 20 mHa budget. See the [V219 report](experiments/V219.md) for the public control and verification receipts.
+
+V219 verified a local portfolio score of 33.5720522864. Nearly all of the improvement is attributable to a separately credited public invsqrt member. All 18 archived hashes matched the verified selection. The confirmed public score remains 33.61999. [Paired verification](receipts/v219-verified-portfolio.json)
