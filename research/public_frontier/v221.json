@@ -1,0 +1,70 @@
+{
+  "title": "V221 public source and architecture audit",
+  "date_utc": "2026-12-09",
+  "source": {
+    "dataset": "https://www.kaggle.com/datasets/manwithacat/vqcc-own-circuit-generators/versions/7",
+    "author": "James Barlow (Kaggle manwithacat)",
+    "license": "Apache-2.0, explicitly granted for the generator source and circuits by the author in NOTICE",
+    "license_evidence_sha256": "ce9a99822697c3bd9853e043648ff97e989777e5fb65b6aad68d633298f3a1ff",
+    "public_metadata_sha256": "1ec46a0c6bbf6d448b0d1640c87baa94bb80bdb156ac8d31b790bc55cb47f9c6",
+    "generator_manifest_sha256": "7411081594083e8abf115dfa1d3e429cee45068217691b57c00052cb12371804",
+    "SHA256SUMS_sha256": "cbad090f63df3a69cbf10339ecf74b3c4e339501515d6bd1e5e06c3b951262b2"
+  },
+  "complete_generator_comparisons": [
+    {
+      "task": "dqi",
+      "architecture": "OB-D9 rung 4: rung 3 with the J/T controlled word swaps halved (2k per slot instead of 4k) and the classified one-bit zero/counter test flags cleared by X-measurement with an outcome-conditioned phase fix.",
+      "generator": "dqi/ob-d9-r4/generate.py",
+      "generator_sha256": "470d43a8c53ce5ddaa4bb8896e86be11cf99fb84dbe549386798719641ba2a69",
+      "expected_kmb_sha256": "d84e277961387bcac8b91f86b8d87ac20c4281d8d6ad8d1600de5558c4a42d4b",
+      "qubits": 903,
+      "mean_toffolis": 1305850.4460742187,
+      "upstream_default_verifier_cost": 1268456771308.1316,
+      "upstream_shots": 102400,
+      "upstream_failed_shots": 0,
+      "upstream_to_v220_cost_ratio": 4.1395595656264605
+    },
+    {
+      "task": "invsqrt",
+      "architecture": "Newton iteration for 1/sqrt(x): in-place normalisation (binary-search leading-zero count, CSWAP shifts), 7-bit table seed by unary iteration, two Newton steps in residual form with schoolbook truncated products of Cuccaro adders, CSWAP barrel shifter, one Z_POW per output bit, exact reverse.",
+      "generator": "invsqrt/kr-nr0235-newton/generate.py",
+      "generator_sha256": "28955a56091e66b8d7c39a4eca4121b8d66114dbb02ae7f55735051fbc0af9d6",
+      "expected_kmb_sha256": "381085eb2eb41ce9593a320636644e949147a660d017f4d2c312d61c622a4f96",
+      "qubits": 219,
+      "mean_toffolis": 14948.0,
+      "upstream_default_verifier_cost": 3329606.3577828603,
+      "upstream_shots": 200540928,
+      "upstream_failed_shots": 0,
+      "upstream_to_v220_cost_ratio": 55.37550204278271
+    },
+    {
+      "task": "dqi",
+      "architecture": "Gu et al.'s rescaled one-update Berlekamp-Massey step on our L1 layout: one shear per round between two equal word rings, a flag-controlled ring swap before every non-replace round, locator normalised once after the solver; OB-D7's evaluator, scan and mask projection unchanged. First ruled out on a price estimate.",
+      "generator": "dqi/kr-nr0567-rescaled-bm/generate.py",
+      "generator_sha256": "d5f3314b7596e8a4bb20cfb9f9cade35d25e1ef7582eb3730240595a32fc83a7",
+      "expected_kmb_sha256": "28042e6cbfa37dc3c0f7505840432c964f510ba03d5ad8feb1b0d91b2f6c4d2a",
+      "qubits": 1386,
+      "mean_toffolis": 684665.0,
+      "upstream_default_verifier_cost": 1573987612737.6733,
+      "upstream_shots": 102400,
+      "upstream_failed_shots": 1,
+      "upstream_to_v220_cost_ratio": 5.136647638189815
+    }
+  ],
+  "interpretation": "Upstream native measurements were screened against measured V220 task costs. The lowest-cost listed DQI build still needs more than four times the V220 cost. The available Newton source exceeds the inverter cost by more than fifty times. These releases offer byte-identifiable architecture controls. No circuit was adopted or reverified here.",
+  "jackvd": {
+    "queries": [
+      "JackVD DQI",
+      "JackVD 301.529B",
+      "DQI dual-moment decoder"
+    ],
+    "public_search_endpoint": "https://www.kaggle.com/api/i/search.SearchContentService/ListSearchContent",
+    "result_counts": [
+      3,
+      0,
+      2
+    ],
+    "author_discussion": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/discussion/753607#3546436",
+    "finding": "The indexed JackVD comment contains no implementation, source grant, circuit digest or 301.529B resource receipt. No attributable reproducible dual-moment release was located in these searches. The claimed cost remains unverified."
+  }
+}
