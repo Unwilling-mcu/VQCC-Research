@@ -1,0 +1,71 @@
+{
+  "rules_content_sha256": "b7de2522e951a91021e9c1ff1601ef56c8e763904c869fdbc9f00a5cd65a1d3c",
+  "competition_id": 161954,
+  "rules_url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/rules",
+  "family": "45433fa553d960a14fa72a88fa072a9152e0124b52fbf36a48344752b268a612",
+  "license_evidence": "https://www.kaggle.com/code/dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction: notebook public; page footer read 2026-12-09: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)",
+  "public_reference_score_reported": 33.62521,
+  "leader_reported": 35.60678,
+  "references": {
+    "ozertuu": [
+      "ozertuu/quantum-sim-linalg-cache"
+    ],
+    "alexchilton": [
+      "alexchilton/qcc-llm-gauge",
+      "alexchilton/qcc-schur-dqi-rebuild",
+      "alexchilton/uncompute-dqi-port"
+    ],
+    "areebbb": [],
+    "asteriospanoras": [
+      "asteriospanoras/qcc-circuit-atlas"
+    ],
+    "jackvd": []
+  },
+  "jackvd_reported_dqi_cost": 301529000000,
+  "jackvd_reproduction": "No released generator located in the inspected dataset and circuit registries.",
+  "linked_public_notebooks": [
+    {
+      "url": "https://www.kaggle.com/code/kozykappa/vqcc-33-62521-sota-apex-tightness-audit",
+      "best_linked_public_score": 33.62521
+    },
+    {
+      "url": "https://www.kaggle.com/code/areebbb/qai-trim-the-loader-tune-the-circuit-33-62524",
+      "best_linked_public_score": 33.62524
+    },
+    {
+      "url": "https://www.kaggle.com/code/alexchilton/33-63-lb-which-circuits-survive-private-salt",
+      "best_linked_public_score": 33.62524
+    },
+    {
+      "url": "https://www.kaggle.com/code/goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62524",
+      "best_linked_public_score": 33.62524
+    }
+  ],
+  "source_notebook_inspected": {
+    "ref": "dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction",
+    "pulled_version": 94,
+    "source_sha256": "bd8f5128bf9c0818d8daf294cd1070a107a3ac8dc1a4b59ca812373b24005b8a",
+    "component_version": 90
+  },
+  "atlas": {
+    "url": "https://www.kaggle.com/datasets/asteriospanoras/qcc-circuit-atlas",
+    "role": "Circuit index and provenance cross-check; native results determine selection."
+  },
+  "rules_review": "Competition-specific rules require public accessibility or reasonable access for external data, Apache-2.0 licensing of winning submissions and their generation code, and reproducible documentation. Winner obligations include delivering the code that generated the submission.",
+  "dqi_comparison": [
+    {
+      "sha12": "0af13d330e75",
+      "source_notebook_url": "https://www.kaggle.com/code/goodpjw2008/qcc-past-the-one-norm-kink-lb-33-62347",
+      "dqi_zero_failure_cost": "305026837208.251",
+      "dqi_expected_cost": "",
+      "core_design": "byte variant of 6f292c66cf0b: same 900 qubits and 318,962 static Toffolis, 97,652 fewer operations (non-Toffoli) in two stream patches (our diff); notebook text not read"
+    },
+    {
+      "sha12": "3fb3bafb43fe",
+      "source_notebook_url": "https://www.kaggle.com/datasets/konradbhopenottaken/qcc-light-mu-selector-dqi",
+      "dqi_zero_failure_cost": "305022264877.43475",
+      "dqi_expected_cost": "",
+      "core_design": ""
+    }
+  ]
+}

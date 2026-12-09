@@ -1,0 +1,20 @@
+{
+  "scanned_ccx": 311850,
+  "saved_static_ccx": 0,
+  "mandatory_input_qubits": 840,
+  "classical_mask_registers": 4095,
+  "full_decoder_qubits": 900,
+  "measured_mean_t": 316111.1348046875,
+  "measured_q2t": 256050019191.7969,
+  "official_default_R": 1.1967314991687559,
+  "target_fixed_q2t_break_even": {
+    "850": {
+      "work_qubits": 10,
+      "max_mean_t_at_equal_q2t": 354394.49023086077
+    },
+    "870": {
+      "work_qubits": 30,
+      "max_mean_t_at_equal_q2t": 338287.7780311757
+    }
+  }
+}
