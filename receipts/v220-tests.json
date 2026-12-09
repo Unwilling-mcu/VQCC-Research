@@ -1,0 +1,9 @@
+{
+  "unittest_passed": 27,
+  "command": "python -m unittest discover -v",
+  "notebook_bytes": 637598,
+  "notebook_sha256": "39b3b123f1a7ce2ff9e51dc2409e2683ea1e984c3208da6b2e3868b235eabfce",
+  "full_kaggle_replay": "pending",
+  "public_family_round_trip_byte_exact": true,
+  "exhaustive_forward_reverse_columns_per_loader": 2438
+}

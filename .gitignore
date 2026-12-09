@@ -19,3 +19,4 @@ baseline/*
 submissions/*
 !submissions/README.md
 experiments/runs/
+!research/public_frontier/v220/angle_k_11.kmx

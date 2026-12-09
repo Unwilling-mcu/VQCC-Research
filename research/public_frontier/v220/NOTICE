@@ -1,0 +1,4 @@
+The slot-11 KMX is a format conversion of the public circuit. W and H2_I are verbatim fitted NumPy entries from the public factorization, losslessly compressed. The remaining template arrays match the protected table. The original architecture and refinements are credited to Ertuğrul Özer, maoxin123 (slot-11 loader trim), goodpjw2008 (weights lineage), and 奶龙 / dennis6886 (weight refit).
+Source notebook version 90: https://www.kaggle.com/code/dennis6886/quantum-circuits-21-37712-fused-dqi-reproduction
+Distribution: manwithacat/vqcc-apache-public-circuits, version 241, chemistry 45433fa553d9. See manifest-row.json for the registry's per-notebook Apache-2.0 license evidence. Apache License, Version 2.0 is included in LICENSE.
+V220 reassembles these components and verifies them. It preserves the inherited V219 inverter and DQI. Complete prize-level regeneration of the inherited and public lineages remains unestablished.
