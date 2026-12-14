@@ -14,7 +14,7 @@ Two original Euclidean decoder models check the syndrome, values and phase again
 def generate():
     names=['src/verification/'+n+'.py' for n in ('official_runner_v164','discovery','intake','package','portfolio','publication','v222_campaign','v222_runner')]
     names+=['src/dqi/v222.py','src/chemistry/v222.py','baseline/members.json','configs/official-pins.json',
-            'receipts/v220-verified.json','receipts/v222-verified.json','receipts/v222-euclid.json',
+            'receipts/v220-verified.json','receipts/v222-verified.json','receipts/v222-euclid.json','receipts/v222-stages.json','receipts/v222-sample.json',
             'research/public_frontier/v219_invsqrt/NOTICE','research/public_frontier/v219_invsqrt/Flouro-NOTICE.txt',
             'research/public_frontier/v220/NOTICE']
     names+=sorted(str(f.relative_to(ROOT)) for f in (ROOT/'research/public_frontier/v222').glob('*'))
