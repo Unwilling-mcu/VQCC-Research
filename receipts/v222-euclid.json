@@ -1,0 +1,64 @@
+{
+  "normalized": [
+    {
+      "cases": 1079,
+      "degree": 3,
+      "full_weight_max": {
+        "batch": 8,
+        "dense_mul_ccx": 1764,
+        "inv": 5,
+        "pseudodiv": 10,
+        "quotient": 4,
+        "record_count": 4,
+        "restore": 14,
+        "transpose": 6
+      },
+      "full_weight_min_mul_ccx": 1218
+    },
+    {
+      "cases": 53,
+      "degree": 12,
+      "full_weight_max": {
+        "batch": 140,
+        "dense_mul_ccx": 370440,
+        "inv": 71,
+        "pseudodiv": 3640,
+        "quotient": 70,
+        "record_count": 70,
+        "restore": 3710,
+        "transpose": 1260
+      },
+      "full_weight_min_mul_ccx": 363594
+    }
+  ],
+  "projective": [
+    {
+      "cases": 1079,
+      "degree": 3,
+      "full_weight_max": {
+        "batch": 8,
+        "dense_mul_ccx": 3024,
+        "inv": 5,
+        "pseudodiv": 22,
+        "record_count": 4,
+        "restore": 30,
+        "transpose": 12
+      },
+      "full_weight_min_mul_ccx": 2100
+    },
+    {
+      "cases": 53,
+      "degree": 12,
+      "full_weight_max": {
+        "batch": 140,
+        "dense_mul_ccx": 732060,
+        "inv": 71,
+        "pseudodiv": 7315,
+        "record_count": 70,
+        "restore": 7455,
+        "transpose": 2520
+      },
+      "full_weight_min_mul_ccx": 718536
+    }
+  ]
+}

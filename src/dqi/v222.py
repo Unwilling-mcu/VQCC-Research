@@ -8,7 +8,8 @@ import numpy as np
 
 
 class Decoder:
-    def __init__(self,tables):
+    def __init__(self,tables,normalized=False):
+        self.normalized=normalized
         self.order=tables.order
         self.log=tables.log.tolist()
         self.exp=tables.antilog.tolist()
@@ -40,7 +41,12 @@ class Decoder:
         while len(right)>len(syndrome)//2:
             a,b=left[-1],right[-1]
             d=len(left)-len(right)
-            left=[self.product(x,b,'pseudodiv') for x in left[:-1]]
+            if self.normalized:
+                a=self.product(a,self.inverse(b),'quotient')
+                b=1
+                left.pop()
+            else:
+                left=[self.product(x,b,'pseudodiv') for x in left[:-1]]
             for i,x in enumerate(right[:-1]):
                 left[i+d]^=self.product(a,x,'pseudodiv')
             while left and not left[-1]:
@@ -63,20 +69,22 @@ class Decoder:
             v.extend([0]*max(0,len(u)+d-len(v)))
             for i,x in enumerate(u):
                 v[i+d]^=self.product(a,x,'transpose')
-            u=[self.product(b,x,'transpose') for x in u]
+            if not self.normalized:
+                u=[self.product(b,x,'transpose') for x in u]
         return v
 
     def restore(self,left,right,trace,n):
         for a,b,d,swap in reversed(trace):
             if swap:
                 left,right=right,left
-            if b!=right[-1]:
+            if not self.normalized and b!=right[-1]:
                 raise ValueError('Damaged pivot record')
             left=left+[0]*(len(right)+d-len(left))
             for i,x in enumerate(right):
                 left[i+d]^=self.product(a,x,'restore')
-            inv=self.inverse(b)
-            left=[self.product(x,inv,'restore') for x in left]
+            if not self.normalized:
+                inv=self.inverse(b)
+                left=[self.product(x,inv,'restore') for x in left]
         if left!=[0]*n+[1]:
             raise ValueError('Modulus not restored')
         return right+[0]*(n-len(right))
@@ -118,7 +126,7 @@ class Decoder:
         return bool(phase),errors,restored
 
 
-def screen():
+def screen(normalized=False):
     import kickmix as km
     from dqi.verify_submission_dqi import FieldTables
     from itertools import combinations,product
@@ -126,7 +134,7 @@ def screen():
     results=[]
     for degree,t in [(3,2),(12,35)]:
         field=km.GF2Field(degree)
-        decoder=Decoder(FieldTables(field))
+        decoder=Decoder(FieldTables(field),normalized)
         m=decoder.order
         def cases():
             if degree==3:
@@ -150,6 +158,10 @@ def screen():
             if out!=errors or phase!=reference or restored!=syndrome:
                 raise ValueError('Failed phase, error or restoration check')
             if len(errors)==t:
-                costs.append(dict(decoder.work))
-        results.append(dict(degree=degree,cases=count,full_weight_max={k:max(x[k] for x in costs) for k in costs[0]}))
+                ops=dict(decoder.work)
+                # Fixed dense 42-CCX field multiplier model. Excludes inversions,
+                # mask routing, branch controls, root discovery and cleanup.
+                ops['dense_mul_ccx']=42*sum(v for k,v in ops.items() if k not in ('record_count','inv'))
+                costs.append(ops)
+        results.append(dict(degree=degree,cases=count,full_weight_min_mul_ccx=min(x["dense_mul_ccx"] for x in costs),full_weight_max={k:max(x[k] for x in costs) for k in costs[0]}))
     return results
