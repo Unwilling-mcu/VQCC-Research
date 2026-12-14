@@ -1,0 +1,14 @@
+{
+  "normalized": {
+    "phase_and_restoration_checks": 256,
+    "mean_dense_product_ccx": 332470.8515625,
+    "min_dense_product_ccx": 234612,
+    "max_dense_product_ccx": 370440
+  },
+  "projective": {
+    "phase_and_restoration_checks": 256,
+    "mean_dense_product_ccx": 657146.765625,
+    "min_dense_product_ccx": 463932,
+    "max_dense_product_ccx": 732060
+  }
+}

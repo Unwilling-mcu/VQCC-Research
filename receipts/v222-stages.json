@@ -1,0 +1,11 @@
+{
+  "width": 889,
+  "static": 349844,
+  "stages": {
+    "key": 90647,
+    "convert": 43632,
+    "scan": 60390,
+    "undo_convert": 49032,
+    "undo_key": 106143
+  }
+}
