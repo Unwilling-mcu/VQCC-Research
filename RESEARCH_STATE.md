@@ -53,3 +53,5 @@ All 18 accepted members were recovered byte for byte and all three protected cos
 V219 verified a local portfolio score of 33.5720522864. Nearly all of the improvement is attributable to a separately credited public invsqrt member. All 18 archived hashes matched the verified selection. The confirmed public score remains 33.61999. [Paired verification](receipts/v219-verified-portfolio.json)
 
 V220 recovered both protected portfolios and packaged a paired-verifier improvement through the credited public chemistry family. Local score 33.5738728519. Confirmed public score 33.61999. The original compiler screens did not reduce the cost of any selected task. [Experiment and open architectural targets](experiments/V220.md)
+
+The owner confirmed V219's public leaderboard score of 33.62335 and rank 1143. V220's verified local score is 33.573872851890606. The owner's conditional V220 public projection is 33.62516. Keep the earlier accepted 33.61999 artifact and V220 separately pinned.

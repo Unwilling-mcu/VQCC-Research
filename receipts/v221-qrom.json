@@ -1,0 +1,91 @@
+{
+  "max_orbital_drift": 8.049116928532385e-16,
+  "native_per_pass": 10728,
+  "trials": [
+    {
+      "low_bits": 4,
+      "sorted_basis": false,
+      "tree_layout": 0,
+      "per_pass": 24225
+    },
+    {
+      "low_bits": 5,
+      "sorted_basis": false,
+      "tree_layout": 0,
+      "per_pass": 20221
+    },
+    {
+      "low_bits": 6,
+      "sorted_basis": false,
+      "tree_layout": 0,
+      "per_pass": 10729
+    },
+    {
+      "low_bits": 4,
+      "sorted_basis": true,
+      "tree_layout": 0,
+      "per_pass": 24225
+    },
+    {
+      "low_bits": 5,
+      "sorted_basis": true,
+      "tree_layout": 0,
+      "per_pass": 20236
+    },
+    {
+      "low_bits": 6,
+      "sorted_basis": true,
+      "tree_layout": 0,
+      "per_pass": 10728,
+      "loader_peak": 108
+    },
+    {
+      "low_bits": 4,
+      "sorted_basis": false,
+      "tree_layout": 1,
+      "per_pass": 24225
+    },
+    {
+      "low_bits": 5,
+      "sorted_basis": false,
+      "tree_layout": 1,
+      "per_pass": 20784
+    },
+    {
+      "low_bits": 6,
+      "sorted_basis": false,
+      "tree_layout": 1,
+      "per_pass": 11702
+    },
+    {
+      "low_bits": 4,
+      "sorted_basis": true,
+      "tree_layout": 1,
+      "per_pass": 24225
+    },
+    {
+      "low_bits": 5,
+      "sorted_basis": true,
+      "tree_layout": 1,
+      "per_pass": 20733
+    },
+    {
+      "low_bits": 6,
+      "sorted_basis": true,
+      "tree_layout": 1,
+      "per_pass": 11661
+    }
+  ],
+  "selected": {
+    "low_bits": 6,
+    "sorted_basis": true,
+    "tree_layout": 0,
+    "per_pass": 10728,
+    "loader_peak": 108
+  },
+  "source_per_pass": 3224,
+  "all_addresses": 1219,
+  "projected_total_t": 27878,
+  "target_per_pass": 2824,
+  "eligible": false
+}

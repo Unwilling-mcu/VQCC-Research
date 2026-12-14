@@ -1,5 +1,6 @@
 import hashlib,json,tempfile,unittest,zipfile
 from pathlib import Path
+from src.verification.publication import submission_run, verify_archive
 from src.verification.package import package,MEMBERS,TASKS
 from src.verification import official_runner_v164 as runner
 
@@ -38,6 +39,24 @@ class Packaging(unittest.TestCase):
             package(root,receipt,output)
             with zipfile.ZipFile(output) as z:
                 self.assertEqual(set(z.namelist()),MEMBERS)
+            working=root/'working'
+            working.mkdir()
+            previous=working/'submission.zip'
+            previous.write_bytes(b'previous')
+            with submission_run(working) as publication:
+                self.assertFalse(previous.exists())
+                self.assertEqual((publication.logs/'previous-portfolio.zip').read_bytes(),b'previous')
+                publication.prepare(root,receipt)
+                self.assertFalse(previous.exists())
+            self.assertEqual(verify_archive(previous,proof['members']),runner.sha(output))
+            with self.assertRaises(RuntimeError):
+                with submission_run(working) as publication:
+                    publication.prepare(root,receipt)
+                    raise RuntimeError('Interrupted after staging')
+            self.assertFalse(previous.exists())
+            with submission_run(working):
+                pass
+            self.assertFalse(previous.exists())
             proof['after']['invsqrt']=0.5
             receipt.write_text(json.dumps(proof))
             with self.assertRaises(ValueError):

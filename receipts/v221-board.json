@@ -1,0 +1,49 @@
+{
+  "retrieved_utc": "2026-12-14T21:59:09.748890+00:00",
+  "source": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard",
+  "competition_id": 161954,
+  "public": [
+    {
+      "team": "Entangled Team",
+      "rank": 1,
+      "score": 36.40105
+    },
+    {
+      "team": "Z\u00b3C\u00b9oherence",
+      "rank": 2,
+      "score": 36.06093
+    },
+    {
+      "team": "Qitsune",
+      "rank": 3,
+      "score": 35.67606
+    },
+    {
+      "team": "VAGO Superposition",
+      "rank": 4,
+      "score": 35.59467
+    },
+    {
+      "team": "Md Boktiar Mahbub Murad",
+      "rank": 5,
+      "score": 35.29081
+    },
+    {
+      "team": "Cat with 2 Qubits",
+      "rank": 6,
+      "score": 35.03188
+    },
+    {
+      "team": "Sanchayan Garai",
+      "rank": 1590,
+      "score": 33.62335
+    }
+  ],
+  "conditional_cost_product_reduction": {
+    "34.00000": 0.03286702068087344,
+    "35.00000": 0.11341820130241509,
+    "36.00000": 0.18526674770321183,
+    "35.03189": 0.11583719987714303,
+    "36.40106": 0.2119008617181649
+  }
+}
