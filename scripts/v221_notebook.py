@@ -29,7 +29,7 @@ def generate():
     assigns=ast.parse(''.join(original['cells'][2]['source'])).body
     capsule={a.targets[0].id:ast.literal_eval(a.value) for a in assigns}
     names=['src/verification/'+n+'.py' for n in ['official_runner_v164','intake','portfolio','package','discovery','publication','v221_campaign']]
-    names+=['src/invsqrt/v221.py','src/chemistry/v221_qrom.py','src/dqi/v221_pebble.py','src/dqi/v221_check.py',
+    names+=['src/invsqrt/v221.py','src/invsqrt/v221_digits.py','src/chemistry/v221_qrom.py','src/dqi/v221_pebble.py','src/dqi/v221_check.py',
             'baseline/members.json','configs/official-pins.json','receipts/v220-verified.json','receipts/v221-board.json',
             'receipts/v221-decoder.json','research/public_frontier/v221.json','research/public_frontier/v220/NOTICE',
             'research/public_frontier/v220/LICENSE','research/public_frontier/v219_invsqrt/NOTICE']

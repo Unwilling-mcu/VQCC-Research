@@ -116,31 +116,82 @@ def assemble(delta, low):
     return '\n'.join(rows)+'\n'
 
 
+def tree_layout(words,edges):
+    """Use sign freedom of intermediate branches and commute disjoint rotations.
+
+    At a split the child starts at zero. Changing the incoming sign and the
+    two desired outgoing signs only reflects the angle or adds a half turn.
+    The 7-bit angular lattice is closed under both operations.
+    """
+    seen={0}
+    parent_of={}
+    for i,(a,b) in enumerate(edges):
+        if a not in seen or b in seen:
+            raise ValueError('Expected a rooted splitting tree')
+        seen.add(b)
+        parent_of[a]=i
+    pending=np.zeros((len(words),len(edges)+1),dtype=bool)
+    adjusted=words.copy()
+    last={}
+    levels=[]
+    for i,(a,b) in enumerate(edges):
+        angle=words[:,i].astype(np.int64)
+        incoming=pending[:,a].copy()
+        left=((angle+32)%128>=64) if parent_of[a]>i else np.zeros(len(words),bool)
+        right=((angle%128)>=64) if parent_of.get(b,-1)>i else np.zeros(len(words),bool)
+        adjusted[:,i]=(np.where(left^right,-angle,angle)+64*(incoming^left))%128
+        pending[:,a]=left
+        pending[:,b]=right
+        level=1+max(last.get(a,-1),last.get(b,-1))
+        levels.append(level)
+        last[a]=last[b]=level
+    if pending.any():
+        raise ValueError('Unresolved orbital signs')
+    permutation=np.argsort(levels,kind='stable')
+    return adjusted[:,permutation],edges[permutation]
+
+
+def family_cost(table,low):
+    # Each high address selects one block. One product per independent
+    # direction and a clean prefix ladder suffice within the block.
+    total=15*((1<<low)-1-low)
+    for k in range(15):
+        delta=table[:,5*k:5*k+5]^(table[:,5*k-5:5*k] if k else 0)
+        packed=(delta.astype(np.int64)<<(7*np.arange(5))).sum(axis=1).tolist()
+        for start in range(0,len(table),1<<low):
+            block=packed[start:start+(1<<low)]
+            total+=10-low+len(factors([v^block[0] for v in block[1:]]))
+    return total
+
+
 def compile_family(source,target):
-    """Emit every loader for the cheapest of four deterministic full-family layouts."""
+    """Emit every loader for the cheapest of twelve deterministic full-family layouts."""
     import kickmix as km
     from dfthcsos.scoreinfra.circuits import load_circuits,recover_words_from_circuits
     with np.load(source/'submission.npz',allow_pickle=False) as z:
         params={k:z[k] for k in z.files}
     original,_,_=recover_words_from_circuits(load_circuits(source),num_vectors=1219,num_angles=75,
                                                shots_per_address=1,seed=0)
+    from dfthcsos.scoreinfra.dfthc_math import reconstruct_u_vectors
+    edges=params['tree_edges']
+    transformed,alternate=tree_layout(original,edges)
+    error=float(np.max(np.abs(reconstruct_u_vectors(original/64,edges)-
+                              reconstruct_u_vectors(transformed/64,alternate))))
+    if error>1e-12:
+        raise ValueError('Givens gauge changed orbital vectors')
     trials=[]
-    for low in (4,5):
+    layouts=[(original,edges),(transformed,alternate)]
+    for layout,(words,tree) in enumerate(layouts):
         for sort in (False,True):
-            order=row_order(original,sort)
-            table=original[order]
-            total=0
-            peak=0
-            for k in range(15):
-                group=table[:,5*k:5*k+5]
-                delta=group^(table[:,5*k-5:5*k] if k else 0)
-                c=km.Circuit(assemble(delta,low))
-                total+=int(c.operation_statistics().num_toffoli_like)
-                peak=max(peak,c.num_qubits)
-            trials.append(dict(low_bits=low,sorted_basis=sort,per_pass=total,loader_peak=peak))
+            order=row_order(words,sort)
+            table=words[order]
+            for low in (4,5,6):
+                trials.append(dict(low_bits=low,sorted_basis=sort,tree_layout=layout,
+                                   per_pass=family_cost(table,low)))
     best=min(trials,key=lambda row:row['per_pass'])
-    order=row_order(original,best['sorted_basis'])
-    table=original[order]
+    words,params['tree_edges']=layouts[best['tree_layout']]
+    order=row_order(words,best['sorted_basis'])
+    table=words[order]
     target.mkdir()
     for k in range(15):
         delta=table[:,5*k:5*k+5]^(table[:,5*k-5:5*k] if k else 0)
@@ -152,11 +203,16 @@ def compile_family(source,target):
             params[key][r]=params[key][r,local]
     params['angle_words']=table
     np.savez(target/'submission.npz',**params)
-    check,_,_=recover_words_from_circuits(load_circuits(target),num_vectors=len(table),num_angles=75,
+    circuits=load_circuits(target)
+    charged=sum(int(c.operation_statistics().num_toffoli_like) for c in circuits)
+    if charged!=best['per_pass']:
+        raise ValueError('Native loader counts disagree with predicted binary ranks')
+    best['loader_peak']=max(c.num_qubits for c in circuits)
+    check,_,_=recover_words_from_circuits(circuits,num_vectors=len(table),num_angles=75,
                                             shots_per_address=1,seed=0)
     if not np.array_equal(table,check):
         raise ValueError('Complete native forward/reverse word replay failed')
-    report=dict(trials=trials,selected=best,source_per_pass=3224,all_addresses=len(table),
+    report=dict(max_orbital_drift=error,native_per_pass=charged,trials=trials,selected=best,source_per_pass=3224,all_addresses=len(table),
                 projected_total_t=6422+2*best['per_pass'],target_per_pass=2824,
                 eligible=best['per_pass']<=2824)
     return report

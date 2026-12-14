@@ -1,0 +1,10 @@
+{
+  "fraction_bits": 35,
+  "checked": 3133452,
+  "worst_numeric_ratio": 0.8637381680309772,
+  "rigorous_truncation_ratio_bound": 0.8643339479176722,
+  "input_plus_result": 57,
+  "clean_product_architecture_width": 219,
+  "dense_forward_product_ands": 53900,
+  "status": "REJECTED_DENSE_RECURRENCE"
+}

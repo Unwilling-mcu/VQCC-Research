@@ -84,6 +84,7 @@ def run(mount,official,working,rebuild=False):
             sys.path[:0]=[str(official/'kickmix'),str(official/'verifiers')]
             from ..invsqrt.v221 import compile_candidate
             from ..chemistry.v221_qrom import compile_family
+            from ..invsqrt.v221_digits import screen as digits
             from ..dqi.v221_pebble import build_candidate
             import kickmix as km
             with tempfile.TemporaryDirectory(dir=working) as tmp:
@@ -95,6 +96,7 @@ def run(mount,official,working,rebuild=False):
                     raise ValueError('Protected V220 mismatch')
                 save()
                 changes={}
+                state['digit_recurrence']=digits()
                 inv=tmp/'invsqrt.kmb'
                 info=state['invsqrt']=compile_candidate(official,old/inv.name,inv)
                 if info['generated']:
