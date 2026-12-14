@@ -1,0 +1,94 @@
+{
+  "build_stdout": "NARROW_CONVERTER {'extra_window': 11, 'extra_transpose': False, 'forward_frames': [17, 14, 11], 'transpose_frames': [17, 14]}\nBUILT {\"mode\": \"full\", \"closing_census\": {\"fused_crt_synthesis.py:emit_closing:unguarded\": 33}, \"np\": 1, \"num_qubits\": 889, \"static_toffoli_like\": 349844, \"seconds\": 148.2}",
+  "unretained_sha256": "517d12dff7b2fec5922cf2a8534b48c3798756f5670c7d9fcb5ddd1e96b294ac",
+  "build_seconds": 148.9,
+  "andmerge": {
+    "census": {
+      "all_blocked_same": 433,
+      "all_blocked": 3451,
+      "all_t2free": 3,
+      "chosen_t2free": 3,
+      "all_t1free": 1,
+      "chosen_t1free": 1
+    },
+    "toffolis_removed": 4
+  },
+  "rankmerge": {
+    "census": {},
+    "toffolis_removed": 0
+  },
+  "unretained_qubits": 889,
+  "unretained_static_toffoli_like": 349844,
+  "retention": {
+    "duplicate_pairs": 3940,
+    "pairs_considered": 3940,
+    "hosted": 52,
+    "hops": 0,
+    "on_extra": 0,
+    "extra_qubits": 0,
+    "toffolis_saved": 52,
+    "new_bits": 52
+  },
+  "qubits": 889,
+  "static_toffoli_like": 349788,
+  "output_sha256": "aa0338953a64fc35d51f54781dd151aa9099a71947a8ef56d6adf9f6e96c9753",
+  "seconds": 343.2,
+  "cell": {
+    "status": "PASS",
+    "phase_and_restore_shots": 32768,
+    "static_charged": 15,
+    "num_qubits": 30,
+    "hypotheses": [
+      {
+        "checkpoint_bits": 2,
+        "peak_clean_helpers": 10,
+        "charged_per_nonzero_mask": 11
+      },
+      {
+        "checkpoint_bits": 3,
+        "peak_clean_helpers": 9,
+        "charged_per_nonzero_mask": 12
+      },
+      {
+        "checkpoint_bits": 4,
+        "peak_clean_helpers": 8,
+        "charged_per_nonzero_mask": 13
+      },
+      {
+        "checkpoint_bits": 5,
+        "peak_clean_helpers": 7,
+        "charged_per_nonzero_mask": 14
+      },
+      {
+        "checkpoint_bits": 6,
+        "peak_clean_helpers": 6,
+        "charged_per_nonzero_mask": 15
+      },
+      {
+        "checkpoint_bits": 7,
+        "peak_clean_helpers": 6,
+        "charged_per_nonzero_mask": 16
+      },
+      {
+        "checkpoint_bits": 8,
+        "peak_clean_helpers": 7,
+        "charged_per_nonzero_mask": 17
+      },
+      {
+        "checkpoint_bits": 9,
+        "peak_clean_helpers": 8,
+        "charged_per_nonzero_mask": 18
+      },
+      {
+        "checkpoint_bits": 10,
+        "peak_clean_helpers": 9,
+        "charged_per_nonzero_mask": 19
+      }
+    ]
+  },
+  "static_q2t": 276444801948,
+  "parent_static_t": 333684,
+  "v220_static_t": 318962,
+  "v220_static_q2t": 258359220000,
+  "official_verification": "skipped after structural rejection"
+}
