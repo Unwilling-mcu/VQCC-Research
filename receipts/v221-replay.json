@@ -1,0 +1,11 @@
+{
+  "status": "NO_STRUCTURAL_GAIN",
+  "tests_passed": 34,
+  "verified_inputs": 18,
+  "local_notebook_replay": true,
+  "kaggle_hosted_replay": false,
+  "root_archive_after_rejection": false,
+  "publication_test_using_v220_evidence": "bdbe33615365e0702cdb2f3acdb7ffcf76323a8889357fa8c0298bb7ee1ac32b",
+  "notebook_sha256": "6ca642c9601a8686ae36ea2bb223d21ab22c14edf11c2469b5d01ea9399ab4ae",
+  "compatibility_warning": "Installed SciPy requested NumPy <2.5. Runtime used NumPy 2.5.5 for the functional replay. No SciPy optimization was invoked."
+}
