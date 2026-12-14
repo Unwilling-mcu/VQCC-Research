@@ -1,0 +1,39 @@
+{
+  "trials": [
+    {
+      "low_bits": 4,
+      "sorted_basis": false,
+      "per_pass": 24225,
+      "loader_peak": 64
+    },
+    {
+      "low_bits": 4,
+      "sorted_basis": true,
+      "per_pass": 24225,
+      "loader_peak": 64
+    },
+    {
+      "low_bits": 5,
+      "sorted_basis": false,
+      "per_pass": 20221,
+      "loader_peak": 78
+    },
+    {
+      "low_bits": 5,
+      "sorted_basis": true,
+      "per_pass": 20236,
+      "loader_peak": 78
+    }
+  ],
+  "selected": {
+    "low_bits": 5,
+    "sorted_basis": false,
+    "per_pass": 20221,
+    "loader_peak": 78
+  },
+  "source_per_pass": 3224,
+  "all_addresses": 1219,
+  "projected_total_t": 46864,
+  "target_per_pass": 2824,
+  "eligible": false
+}
