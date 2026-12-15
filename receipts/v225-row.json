@@ -1,0 +1,69 @@
+{
+  "seed": 225103,
+  "cases": 64,
+  "results": [
+    {
+      "projective": false,
+      "cutoff": 8,
+      "mean": {
+        "products": 1789.0625,
+        "inversions": 62.40625,
+        "saved": 274.765625,
+        "left_with_suffix": 108,
+        "join_inputs": 101.4375
+      },
+      "minimum_peak_for_stored_children": 1308,
+      "optimistic_charged": 287231.25,
+      "screen_Q2T": 491413605300.0,
+      "budget_at_R_one": 179104.31415330953
+    },
+    {
+      "projective": false,
+      "cutoff": 16,
+      "mean": {
+        "products": 1651.109375,
+        "inversions": 62.40625,
+        "saved": 260.9375,
+        "left_with_suffix": 108,
+        "join_inputs": 101.4375
+      },
+      "minimum_peak_for_stored_children": 1308,
+      "optimistic_charged": 275643.1875,
+      "screen_Q2T": 471588006339.0,
+      "budget_at_R_one": 179104.31415330953
+    },
+    {
+      "projective": true,
+      "cutoff": 8,
+      "mean": {
+        "products": 2157.828125,
+        "inversions": 0,
+        "saved": 274.796875,
+        "left_with_suffix": 108,
+        "join_inputs": 101.4375
+      },
+      "minimum_peak_for_stored_children": 1308,
+      "optimistic_charged": 318207.5625,
+      "screen_Q2T": 544409863209.0,
+      "budget_at_R_one": 179104.31415330953
+    },
+    {
+      "projective": true,
+      "cutoff": 16,
+      "mean": {
+        "products": 2230.90625,
+        "inversions": 0,
+        "saved": 260.953125,
+        "left_with_suffix": 108,
+        "join_inputs": 101.4375
+      },
+      "minimum_peak_for_stored_children": 1308,
+      "optimistic_charged": 324346.125,
+      "screen_Q2T": 554912108802.0,
+      "budget_at_R_one": 179104.31415330953
+    }
+  ],
+  "status": "REJECT_STORED_CHILDREN",
+  "official_verification": null,
+  "score": null
+}
