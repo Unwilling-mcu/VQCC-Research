@@ -7,6 +7,8 @@ This is a research compiler, not a native verifier or a submission generator.
 """
 from functools import lru_cache
 from random import Random
+from operator import index
+from copy import deepcopy
 
 
 class Reject(ValueError):
@@ -14,6 +16,8 @@ class Reject(ValueError):
 
 
 def bits(x):
+    if x < 0:
+        raise Reject("Negative mask")
     while x:
         lo = x & -x
         yield lo.bit_length() - 1
@@ -201,8 +205,34 @@ def field_terms(f):
     return tuple(terms)
 
 
+def certify(f):
+    """Commutative associative unital algebra with bijective Frobenius
+    and only GF(2) fixed points is a field (no nilpotents or idempotents)."""
+    e = [1 << i for i in range(f.n)]
+    if any(f.mul(f.one,x) != x for x in e):
+        raise Reject("Identity")
+    squares = [f.mul(x,x) for x in e]
+    if len(Span(squares).basis)!=f.n or len(Span([x^s for x,s in zip(e,squares)]).basis)!=f.n-1:
+        raise Reject("Frobenius test")
+    for i,x in enumerate(e):
+        for j,y in enumerate(e):
+            if f.t[i][j] != f.t[j][i]:
+                raise Reject("Noncommutative")
+            for k,z in enumerate(e):
+                if linear(f.t[k],f.t[i][j]) != linear(f.t[i],f.t[j][k]):
+                    raise Reject("Nonassociative")
+
+
+def synthesize(terms,n,m,k):
+    rows = tuple(tuple(map(index,row)) for row in terms)
+    if min(n,m,k)<1 or any(len(row)!=3 for row in rows):
+        raise Reject("Invalid tensor dimensions")
+    candidate, audit = _cached(rows,n,m,k)
+    return candidate, deepcopy(audit)
+
+
 @lru_cache(maxsize=512)
-def synthesize(terms, n, m, k):
+def _cached(terms, n, m, k):
     """Return (candidate, audit). Never return an inequivalent tensor.
 
     The exact bilinear identity on all original basis pairs is sufficient
@@ -221,12 +251,10 @@ def synthesize(terms, n, m, k):
     dims = (len(left.basis), len(right.basis), len(output.basis))
     audit = {"shape": [n,m,k], "effective": list(dims),
              "original_terms": len(terms), "selected_terms": len(terms)}
-    if not dims[0] == dims[1] == dims[2] or dims[0] not in (4,6,12,24):
+    if not dims[0] == dims[1] == dims[2] or dims[0] not in (2,3,4,6,12,24):
         return terms, dict(audit, status="unsupported_effective_shape")
     d = dims[0]
-    expected = {4:9, 6:15, 12:42, 24:99}[d]
-    if expected >= len(terms):
-        return terms, dict(audit, status="already_at_or_below_target")
+    expected = {2:3, 3:6, 4:9, 6:15, 12:42, 24:99}[d]
     try:
         tab = [[output.coord(original[i][j]) for j in right.indices]
                for i in left.indices]
@@ -246,6 +274,10 @@ def synthesize(terms, n, m, k):
             raise Reject("Invalid identity")
         if any(t[i][j] != t[j][i] for i in range(d) for j in range(i)):
             raise Reject("Not a commutative field isotope")
+        certify(f)
+        audit["field_degree"] = d
+        if expected >= len(terms):
+            return terms, dict(audit, status="already_at_or_below_target")
         local = field_terms(f)
         lc = [linear(L, left.coord(v)) for v in left_cols]
         rc = [linear(R, right.coord(v)) for v in right_cols]
@@ -268,5 +300,5 @@ def screen(terms, left, right, target):
     preserve disjoint register checks, and verify the complete native circuit.
     No native generator has been patched automatically by this module.
     """
-    return synthesize(tuple(tuple(map(int,row)) for row in terms),
+    return synthesize(terms,
                       len(left), len(right), len(target))

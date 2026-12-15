@@ -89,3 +89,16 @@ class V224Tensor(unittest.TestCase):
         new,a=synthesize(old,6,6,6)
         self.assertEqual(new,old)
         self.assertEqual(a["status"],"rejected")
+
+    def test_native_lists_and_small_field(self):
+        rows = list(map(list,dense(3)))
+        new, info = synthesize(rows,3,3,3)
+        self.assertEqual(len(new),6)
+        info['effective'][0] = -1
+        self.assertEqual(synthesize(rows,3,3,3)[1]['effective'],[3]*3)
+        with self.assertRaises(TypeError):
+            synthesize([(1.2,1,1)],3,3,3)
+
+    def test_nonfield_at_target(self):
+        diagonal = [(1<<i,1<<i,1<<i) for i in range(3)]
+        self.assertEqual(synthesize(diagonal,3,3,3)[1]['status'],'rejected')
