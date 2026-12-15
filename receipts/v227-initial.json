@@ -1,0 +1,63 @@
+{
+  "status": "STATIC_NORMALIZED_RECIPROCAL_SCREEN_ONLY",
+  "rows": [
+    {
+      "words": 8,
+      "stages": 4,
+      "old_distinct_only_42": 378,
+      "old_same_source_products": 3,
+      "planned_ccx": 462,
+      "linear_terms": 48
+    },
+    {
+      "words": 16,
+      "stages": 10,
+      "old_distinct_only_42": 2604,
+      "old_same_source_products": 8,
+      "planned_ccx": 2058,
+      "linear_terms": 120
+    },
+    {
+      "words": 24,
+      "stages": 23,
+      "old_distinct_only_42": 7182,
+      "old_same_source_products": 12,
+      "planned_ccx": 4620,
+      "linear_terms": 204
+    },
+    {
+      "words": 35,
+      "stages": 31,
+      "old_distinct_only_42": 16842,
+      "old_same_source_products": 19,
+      "planned_ccx": 8568,
+      "linear_terms": 324
+    },
+    {
+      "words": 48,
+      "stages": 49,
+      "old_distinct_only_42": 33684,
+      "old_same_source_products": 26,
+      "planned_ccx": 14574,
+      "linear_terms": 432
+    },
+    {
+      "words": 70,
+      "stages": 65,
+      "old_distinct_only_42": 75306,
+      "old_same_source_products": 40,
+      "planned_ccx": 25368,
+      "linear_terms": 660
+    }
+  ],
+  "exclusions": [
+    "nonunit scale",
+    "block matrix production",
+    "coherent pivots",
+    "controlled emission",
+    "full decoder",
+    "CX/runtime",
+    "official verification"
+  ],
+  "new_score": null
+}

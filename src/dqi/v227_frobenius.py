@@ -119,6 +119,16 @@ def power_plan(n,s):
 def run_plan(words,stages,reverse=False):
     if not words or words[0]!=1 or any(not 0<=x<4096 for x in words):
         raise ValueError("normalized unit series required")
+    stages=tuple(stages)
+    for stage in stages:
+        src=dst=0
+        for u,v,w in stage:
+            if min(u,v,w)<=0:
+                raise ValueError("invalid mask")
+            src|=u|v
+            dst|=w
+        if src&dst or dst&4095 or (src|dst).bit_length()>12*len(words):
+            raise ValueError("invalid stage partition")
     x=pack(words)
     for terms in reversed(stages) if reverse else stages:
         x^=replay(terms,x,x)
@@ -126,6 +136,8 @@ def run_plan(words,stages,reverse=False):
 
 
 def reciprocal_plan(n):
+    if type(n)!=int or n<1:
+        raise ValueError("positive precision required")
     stages=[]
     s=2
     while s<n:
@@ -138,8 +150,13 @@ def emit_stage(builder,register,terms):
     """Emit shared-input quadratic parities with existing wires only.
     Equal masks are linear; distinct nonzero masks have rank two.
     Caller must provide the complete disjoint-target stage contract.
-    No native validation of this new adapter has been performed here.
+    See V227 native phase and restoration diagnostics.
     """
+    if len(register)!=len(set(register)):
+        raise ValueError("physical wire alias")
+    terms=tuple(terms)
+    if any(type(x)!=int or x<=0 for t in terms for x in t):
+        raise ValueError("positive masks required")
     src=dst=0
     for u,v,w in terms:
         src|=u|v
@@ -207,6 +224,8 @@ def prefix_tape(f,head,delta=-1,label=0,stick=True):
 
 def block_matrix(f,tape,flags,head):
     """Return matrix (a,u;c,v) for the suffix, det=1 and c(0)=0."""
+    if len(tape)!=len(flags) or len(head)!=len(tape):
+        raise ValueError("inconsistent tape lengths")
     M=I
     for q,flip in zip(tape,flags):
         top,bottom=M[::-1] if flip else M
@@ -237,6 +256,8 @@ def block_forward(f,words,size,delta=-1,label=0,stick=True):
 
 def block_inverse(f,words,flags):
     n=len(flags)
+    if not 1<=n<=len(words):
+        raise ValueError("invalid inverse block")
     q=tuple(words[:n])
     head=list(q)
     work=Counter()
