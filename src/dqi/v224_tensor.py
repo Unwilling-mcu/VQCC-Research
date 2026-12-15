@@ -254,7 +254,6 @@ def _cached(terms, n, m, k):
     if not dims[0] == dims[1] == dims[2] or dims[0] not in (2,3,4,6,12,24):
         return terms, dict(audit, status="unsupported_effective_shape")
     d = dims[0]
-    expected = {2:3, 3:6, 4:9, 6:15, 12:42, 24:99}[d]
     try:
         tab = [[output.coord(original[i][j]) for j in right.indices]
                for i in left.indices]
@@ -276,8 +275,6 @@ def _cached(terms, n, m, k):
             raise Reject("Not a commutative field isotope")
         certify(f)
         audit["field_degree"] = d
-        if expected >= len(terms):
-            return terms, dict(audit, status="already_at_or_below_target")
         local = field_terms(f)
         lc = [linear(L, left.coord(v)) for v in left_cols]
         rc = [linear(R, right.coord(v)) for v in right_cols]
@@ -285,8 +282,9 @@ def _cached(terms, n, m, k):
                           for a,b,c in local)
         if table_of(candidate, n, m, k) != original:
             raise Reject("Exact basis-pair comparison failed")
+        audit.update(interpolated_terms=len(candidate),verified_pairs=n*m)
         if len(candidate) >= len(terms):
-            raise Reject("No rank reduction")
+            return terms, dict(audit, status="already_at_or_below_target")
         return candidate, dict(audit, status="exact_reduction",
                                selected_terms=len(candidate), basis_pairs=n*m)
     except Reject as exc:

@@ -1,0 +1,1132 @@
+[
+  {
+    "hash": "38ad54721267d51a2bb5cae6487294c88b16a563086fd877020ee4f162d5a839",
+    "shape": [
+      3,
+      3,
+      3
+    ],
+    "incumbent": 6,
+    "nnz": 12,
+    "bco_nnz": 12,
+    "sge": 9,
+    "fgs": 6
+  },
+  {
+    "hash": "1d771cfe3db12455fdc55ece2492cba62a03150c11deb8ee3bae4c016e2c0cca",
+    "shape": [
+      4,
+      4,
+      4
+    ],
+    "incumbent": 9,
+    "nnz": 22,
+    "bco_nnz": 21,
+    "sge": 16,
+    "fgs": 9
+  },
+  {
+    "hash": "8aadb8fc849adf1dcd33422dbe42b2d2daf0a385e473e79967ae1a6f7cd288b3",
+    "shape": [
+      6,
+      6,
+      6
+    ],
+    "incumbent": 15,
+    "nnz": 51,
+    "bco_nnz": 47,
+    "sge": 34,
+    "fgs": 15
+  },
+  {
+    "hash": "162cac63b6ec5dadde36d1b15ea4cde922f57f5555a404200c6cc9ce1cf3a727",
+    "shape": [
+      12,
+      12,
+      12
+    ],
+    "incumbent": 42,
+    "nnz": 153,
+    "bco_nnz": 139,
+    "sge": 101,
+    "fgs": 42
+  },
+  {
+    "hash": "61e5908dbe758b5797df56f3af83ec7fc071aebd745cbdceb8efe6391b7a5894",
+    "shape": [
+      12,
+      12,
+      12
+    ],
+    "incumbent": 42,
+    "fgs": 42
+  },
+  {
+    "hash": "4a3b49d9237671324b1db3dc7887b696f7e963fa1243c2ce59ae99dd9c582638",
+    "shape": [
+      24,
+      24,
+      24
+    ],
+    "incumbent": 84,
+    "nnz": 6809,
+    "bco_nnz": 3780,
+    "sge": 475,
+    "fgs": 84
+  },
+  {
+    "hash": "9d1421a011820870dced7eeb7ae49750e6b9ea37ea7892c5f32b58848d666d25",
+    "shape": [
+      24,
+      24,
+      24
+    ],
+    "incumbent": 84,
+    "fgs": 84
+  },
+  {
+    "hash": "d0fee04ffb8db6a172ff1bfe4ac332584d324b1fb4f7e753d9d64a5fe26fa3be",
+    "shape": [
+      24,
+      24,
+      24
+    ],
+    "incumbent": 84,
+    "fgs": 84
+  },
+  {
+    "hash": "d7c879b09c46d3f3e6a055ba76527307a88359b1968400ce114e32ec23e07e49",
+    "shape": [
+      24,
+      24,
+      24
+    ],
+    "incumbent": 84,
+    "fgs": 84
+  },
+  {
+    "hash": "e2d35a5bc57a0be2e79ab47fefda2688fc3dff3aee9a178d0494052bc2c5af3e",
+    "shape": [
+      24,
+      24,
+      24
+    ],
+    "incumbent": 84,
+    "fgs": 84
+  },
+  {
+    "hash": "129498634f7e0ff682f42be2b004647fa99a8ee1d57ab5c5cab4a789a46bf4c9",
+    "shape": [
+      24,
+      24,
+      24
+    ],
+    "incumbent": 99,
+    "nnz": 6593,
+    "bco_nnz": 3556,
+    "sge": 550,
+    "fgs": 99
+  },
+  {
+    "hash": "26e5d197b0dfde30fb957cbd26b624e8cac83de7b954f284475d71dd7684d0c1",
+    "shape": [
+      24,
+      24,
+      24
+    ],
+    "incumbent": 99,
+    "fgs": 99
+  },
+  {
+    "hash": "481473a0cb1ee847e8722f3165fa9ffdd565dfc0ef03296044a62914f4e78e41",
+    "shape": [
+      24,
+      24,
+      24
+    ],
+    "incumbent": 99,
+    "fgs": 99
+  },
+  {
+    "hash": "6c0b4d3ff671a9cd6ab2887fce995e3350da74faadc7a7e3efcc79893f6a7297",
+    "shape": [
+      24,
+      24,
+      24
+    ],
+    "incumbent": 99,
+    "fgs": 99
+  },
+  {
+    "hash": "0a6e9e0f2b8ca52b221bdd4a368a0c59b5cf5a2c96a1a2b6e595f236b14a14f8",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "nnz": 9284,
+    "bco_nnz": 6813,
+    "sge": 575,
+    "fgs": 166
+  },
+  {
+    "hash": "0d08d1410ab7421863f9f9779a507a5a3b5e9db7ec73dffebef58b5c310423e7",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "11baa4760aa832956cb1a3faea934403eda0fbf4e24010586aeb1047952e0ca3",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "1927fffc5d61f86ff3e439d29b8d784bf07f1caf6cd756c768af20f2c54d5352",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "1bc565493174e45171a279f1fad929171087ff6cd638caa51841ea71acd4bc35",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "1e5b0d9cf395ef945868a988fb6282304629a9875babb8813f1538521c47c467",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "2165a1f66d8ad91ed77cca247f75afa263e0e059eb957c0b6d967920c292d643",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "235c9bacf4ff298c7ce3df424cef9cd56f2c333364fa51eb4b2776c276325130",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "23c95d6b3fac6579311359e3c8fd68e4fbea29175124c7c2eb8f98a9e58697b4",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "247214ee862658f6f7d440c2b91c13dd5c288312fad7aaff857fd5ccefc6a3e0",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "27322bfea1b755318d957e8dede307070a4c149f201557f0c4d9d9208e497ae4",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "2780cb29ba0860c263ffe2689cf823c872fb0c1f6c2da1699e6ef8ee46d745a0",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "297746a888583cdb860daf250f5ab38bffdcee3ef3e3166bbccae49b555e4d15",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "2c1f84ddeab5313c19eb54484acc3795b881dbe8d9f43a1a8f50141eb0e20669",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "2d18af2b36b0ec76dcc45a2022e7789afaac90c7a290fa0098d13e5e80505ad9",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "30c33e7816b5462a81d9be6798eae6c5159ade5b12a917805e29e24993b005e8",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "30f5f59d025675bad5230603f1adea0785c7bb1e76b6c5ea5ee010f6bc05da40",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "3f4540310466c642a80d8cf8a8c5fbcfdab64cbe843be154f785373e103bc0e3",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "404a5ceebe8f3023cc0587f6e7e5c9615e188ef03b8c96a23cd2e49bfaa64f02",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "40dd2f43784dd92402c4ffd14f7f9bb3d1569579f3035effa3d21fb499a87748",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "43e78e1446958f64ce6a504b6b7810c7e849ccb687b8b34ad7a8e41565e4b7e7",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "44694d0d2548f498a73ffaff33a781cbadf46295c9ba01431fb6906bc61bfbe6",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "46a126bdc5e3a509f340faed48cd9773704eb286b1651864f57599046778d4e2",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "512160b3316dd78bb1f534f3d4146407c10237c7fd1e579b7379f65bad2e4d5d",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "5412b281718a49098ef19dcde2fb9a33339af379b417fbdccf02a4de39062c10",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "5cab30bbfb38a643956bffd88dfd6a78132143379fc8ede0b0e698146e0ff2f9",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "5d9f2b41598d89a1bd76f41a3951545bd62c3c63b7cea27a3cbf1be59abc6cd3",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "643a9d0fa2a2947b584747e5285cabbcc45597916c777f02663b67dd24e50a4c",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "65aee4c100554f100e262ecf4ac88ecabc7be24941e74ce3994fb94e1900236f",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "664e7811ccc2b7ba5aa40073ac6c4c440a1f8a2d2dbd693e0f30bd622cd29fa3",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "6a861b4bf78ab2504305d90db18f5ef1ead53efa1ae99154b28e2158f186b10a",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "6d367a04aed5f2ca4341bbf8164a3bd455f3e866f10578aa4e1e4eb0663bd212",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "73d06d92017ffe0d4efa16af22ede6cc3068a85ba9af596c833ba7f350cf3376",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "777fb3daa41b2f711aca575e70f838c335b0e8829ebe8107518ac44f1fe5cd2f",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "7a4d052caf597cf28a4b276702f054c5b0e4f9df63c851de083a8cbaf3e485a7",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "7fbb7b6843996063b8a112dc9b52339de52103dcc6457918273d673fbd99ca7c",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "800b26395432be125b55ac54b923563a250a64324a75a570bda05303bc36405d",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "80de3e8391971749cec344ffe3bf087dba7cb3f1e557ab07c5c4533fc0a86990",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "81a7752bcde51a2dab9e2ba95490601bcbfff7de6478750cfc901d2fca96a8f9",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "83c0a46a1901704fe94a6729a01d9c455aa66969bd3464c7ee340a30adabbaeb",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "84aec38a017e3dc31c179fc73adcd7c4ebea16ddc1dc49b53d2a22dce2988131",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "85c48ca3513b94554723d6b1a7eb8c0fd68d07204c42f47552c3761aee4b0a79",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "86a64d98e5b4b0386677c3ea2b761a7b36e2ef9f6958a5287c225a841a2857cf",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "91957d973c5515f434807932ee44e543dff0b6411b4d337995c5f5a281b71d34",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "9249dba890aee9690559a16ad19997b2956cedcceff27e2a83157a6648894498",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "96478af984497c6551434577122bcf3294c8e1c23c4b4704f2ceedf2731c2bcd",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "9b5a71d31b66c30df17fbbf4832241cb98e66ed9fee651be7fa2fd4d24d8fac2",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "9cfa7229e44af0024888e72bcea004630b113378963f71d5d137b56818c0bfcb",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "9f264ac22b2c2b9ce12ce9193bacad8a98dc7784274587961701f62a2d800e74",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "a10afcf5c0ff40b8c0ba2fe83f3d15a0053ff3e01ddde5c2b20be0692f98ccb4",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "a3cbb958d3524695015af41ccd1bf2ee57798ebf91a471aa65c69a890f013026",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "a7457ae3fff65fbab59c6ec914ba2d8521157bc523c59c8a2d8bccfad23ca88b",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "a8e7294d73f38ed93a81bc4abc8afeaec226aa56de37f321227f81e80be20ee3",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "abd3baa080dce4ff1ec4d3f75cd97851452e2541b2df5f2b716c9081ca6e2e5f",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "acf29abea4099c82a1e357f05a75710df9e10903924a08ffbc6263bd97b5708e",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "ae2e5bcc0b774773366f404c139a0b40cbf7364e46057140f3ad6210b210d14c",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "afcd551ee867d647998c48a417526afce44ec7b64af99a1d921d1aa362506fa4",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "b08826227236425040d2c6aaff27fa3bedc82d9aeae1b5af664b1f1f8c54c502",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "b30a575c7939340fff0619b6ab44b067f46822395afe93efee07f54277cc572e",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "b4009a1363ba2eae93ab58eca47288a28866b8beda6c2fa04b317c42c67071ac",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "b6e3e1fde58e08b80fbb45e298540d429d8065def133d1498e984d6c4399a7a9",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "bd22f542e8e27a6cf556516bec15b76e1c6cc535366ed49e67666cba1bdbc221",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "c2179eda69e5cb0e60b7751fbe17ecbfed0b6ff18281634fd08a3df83d657c24",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "c27c409691654a81d137c3d3cc08633cc512b371c9ed28d79dc49840be394b06",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "c42922b5f1e678024c0d2da673789e232d7840796177043311e552047eaddf4b",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "c50e080c95535e308fc5d92f68d6fa496bc84ec195fa85d0117b5c5ae001db59",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "ca39e4a40222f9b6b9de7207c68913f90543a19bf88a722734de00cfac51f61a",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "ca9795b5bfc95a85576cb79884ba2e2273de8ea3ed6fc4c19a4c749579b849f4",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "d1c7165c07d9785e28f4b87222a5325ed6592be5d063544b9e8e2d90aad8ef19",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "d919d1747898b96357b604ff48b5ccd46dedaf08cd36f0018a5afa1be6cffe91",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "da7bdc600edb54bc98437fd2aa936ae7379f7ed7b383bfeda1604c9ad5f9adf8",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "de29c8287d5737c7d7be91c93c2f7e94c3e1877eb1f205c1167a97bff90e3ed7",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "e1a2f7bcc94946333705d033a4e3fd68823e14166b1d8e448859ef63284620f0",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "e2db7d614813354823ebe5b0439aa8bf4342d0e68be4c95aa716c1c2b721158b",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "e730c750c7cb044bd5148aa707ad445aa394dd2f3a2f5513cbe962db2bc70322",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "e746a39934ad1ed34ac1ff9c822da3d2039484bc38d8567eff9691443265ef58",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "ea6dbf89a185c652f556cb8dd5428401f88ebc31c36f47def3d3b4d59859d158",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "ec5aad81c87cb0e5e55539a520a86ae9986af6f4ff1470aec2e1abd2b51ef0f8",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "f10fc2733c0ebc2882b6d64b8d9b91f61bba4975c4a3f63e262aa6cfd6a3d11a",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "f353b3142933cf873fe1f4f84b40dea2e871f73906bff9ef5164f0fef946ce06",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "f41f04d4b9e5970303614066d784b6418ad5eef1d2c1a66bf325a9e6ff92e0ff",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "f5df2b58bec15963ff88958e79f3e48405d119b22beac46d413ae4e64d3c13ff",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "f7a26e3a8dd2756b7e623f33c320af787178ddb7f20b1d4182fedb3ceaac2fbb",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "f7b797ef9636cbef8aadaa8191f247776e89627ec94c21e9159215540272c86f",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "f9a399c6b43ff0bae9188b6d795cae93a224dc00bb888e808a5431f074b81732",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "fa859ff4444b4d1b50a26bc977a8adbea3b48b0cd376b78668b2170b3bb6c6ea",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "fb46d2b2283e861164cdee2627bd99760fe1e477ac3da6077413c6e2a374ec6a",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 166,
+    "fgs": 166
+  },
+  {
+    "hash": "26c207885c702829d144289ac4d746a79c16633e7db645721a2080724a237426",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 173,
+    "nnz": 3122,
+    "bco_nnz": 2467,
+    "sge": 560,
+    "fgs": 173
+  },
+  {
+    "hash": "5f3c729254bdb80c63063a79adec9e5c188b206ab88587ab4f2e022f1ddce973",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 186,
+    "nnz": 6161,
+    "bco_nnz": 5237,
+    "sge": 576,
+    "fgs": 186
+  },
+  {
+    "hash": "9faaf85b809c73feeb945cdb26cad16f71c70958b9f4c128e2155a90de5aea25",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 186,
+    "fgs": 186
+  },
+  {
+    "hash": "a957bc6c3a8ba720c074e622a2ef016cb19aa87ccfb506210f3a45b16e83e650",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 186,
+    "fgs": 186
+  },
+  {
+    "hash": "b2bca5cdab12916e9528abe748ab316a54eb2ab77e65b1cbf29a6586b327d09c",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 186,
+    "fgs": 186
+  },
+  {
+    "hash": "b9f818fb671dcb7e0f360b97d85ff019f3d1ef43fc838e7c42d8d9fd4eff28f2",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 186,
+    "fgs": 186
+  },
+  {
+    "hash": "ea1de4478d4a7934c65b8b67c9dbccb4d8fab7007fb27d7689bb0711054b8e8e",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 186,
+    "fgs": 186
+  },
+  {
+    "hash": "f682fa12a49eb2e98044f3da3ab235cd58e7d6b7e6ca8735e658b1266c3fb281",
+    "shape": [
+      24,
+      24,
+      48
+    ],
+    "incumbent": 186,
+    "fgs": 186
+  },
+  {
+    "hash": "e148530c89df6454ce7313af44d43b3d56c6e98dc7219be5ab504d51eda05f4a",
+    "shape": [
+      48,
+      48,
+      24
+    ],
+    "incumbent": 153,
+    "nnz": 9194,
+    "bco_nnz": 6848,
+    "sge": 1135,
+    "fgs": 153
+  }
+]
