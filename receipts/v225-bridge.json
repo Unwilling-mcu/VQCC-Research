@@ -1,0 +1,295 @@
+{
+  "status": "CLASSICAL_BRIDGE_ONLY",
+  "seed": 225064,
+  "cases": 64,
+  "weights": {
+    "33": 11,
+    "31": 11,
+    "29": 8,
+    "30": 8,
+    "32": 13,
+    "27": 4,
+    "34": 5,
+    "26": 1,
+    "28": 3
+  },
+  "verified_identities": [
+    "matrix inverse",
+    "locator and complete converted root phase",
+    "recovered syndromes"
+  ],
+  "rows": [
+    {
+      "cutoff": 2,
+      "direct_only": true,
+      "means": {
+        "products": 2334.8125,
+        "inversions": 30.9375,
+        "strassen": 0,
+        "pruned": 2157.1875,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 318153.75
+    },
+    {
+      "cutoff": 2,
+      "direct_only": false,
+      "means": {
+        "products": 2292.21875,
+        "inversions": 30.9375,
+        "strassen": 5.875,
+        "pruned": 2138.53125,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 316586.625
+    },
+    {
+      "cutoff": 4,
+      "direct_only": true,
+      "means": {
+        "products": 2325.046875,
+        "inversions": 30.9375,
+        "strassen": 0,
+        "pruned": 2147.421875,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 317333.4375
+    },
+    {
+      "cutoff": 4,
+      "direct_only": false,
+      "means": {
+        "products": 2282.453125,
+        "inversions": 30.9375,
+        "strassen": 5.875,
+        "pruned": 2128.765625,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 315766.3125
+    },
+    {
+      "cutoff": 8,
+      "direct_only": true,
+      "means": {
+        "products": 2201.0625,
+        "inversions": 30.9375,
+        "strassen": 0,
+        "pruned": 2023.4375,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 306918.75
+    },
+    {
+      "cutoff": 8,
+      "direct_only": false,
+      "means": {
+        "products": 2158.46875,
+        "inversions": 30.9375,
+        "strassen": 5.875,
+        "pruned": 2004.78125,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 305351.625
+    },
+    {
+      "cutoff": 12,
+      "direct_only": true,
+      "means": {
+        "products": 2201.0625,
+        "inversions": 30.9375,
+        "strassen": 0,
+        "pruned": 2023.4375,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 306918.75
+    },
+    {
+      "cutoff": 12,
+      "direct_only": false,
+      "means": {
+        "products": 2158.46875,
+        "inversions": 30.9375,
+        "strassen": 5.875,
+        "pruned": 2004.78125,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 305351.625
+    },
+    {
+      "cutoff": 16,
+      "direct_only": true,
+      "means": {
+        "products": 2203.4375,
+        "inversions": 30.9375,
+        "strassen": 0,
+        "pruned": 2025.8125,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 307118.25
+    },
+    {
+      "cutoff": 16,
+      "direct_only": false,
+      "means": {
+        "products": 2161.84375,
+        "inversions": 30.9375,
+        "strassen": 4.875,
+        "pruned": 2008.15625,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 305635.125
+    },
+    {
+      "cutoff": 18,
+      "direct_only": true,
+      "means": {
+        "products": 2232.4375,
+        "inversions": 30.9375,
+        "strassen": 0,
+        "pruned": 2054.8125,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 309554.25
+    },
+    {
+      "cutoff": 18,
+      "direct_only": false,
+      "means": {
+        "products": 2192.84375,
+        "inversions": 30.9375,
+        "strassen": 2.875,
+        "pruned": 2039.15625,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 308239.125
+    },
+    {
+      "cutoff": 24,
+      "direct_only": true,
+      "means": {
+        "products": 2232.4375,
+        "inversions": 30.9375,
+        "strassen": 0,
+        "pruned": 2054.8125,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 309554.25
+    },
+    {
+      "cutoff": 24,
+      "direct_only": false,
+      "means": {
+        "products": 2192.84375,
+        "inversions": 30.9375,
+        "strassen": 2.875,
+        "pruned": 2039.15625,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 308239.125
+    },
+    {
+      "cutoff": 35,
+      "direct_only": true,
+      "means": {
+        "products": 2762.8125,
+        "inversions": 30.9375,
+        "strassen": 0,
+        "pruned": 2585.1875,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 354105.75
+    },
+    {
+      "cutoff": 35,
+      "direct_only": false,
+      "means": {
+        "products": 2738.875,
+        "inversions": 30.9375,
+        "strassen": 1,
+        "pruned": 2585.1875,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 354105.75
+    },
+    {
+      "cutoff": 70,
+      "direct_only": true,
+      "means": {
+        "products": 4423.0625,
+        "inversions": 30.9375,
+        "strassen": 0,
+        "pruned": 4423.0625,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 508487.25
+    },
+    {
+      "cutoff": 70,
+      "direct_only": false,
+      "means": {
+        "products": 4423.0625,
+        "inversions": 30.9375,
+        "strassen": 0,
+        "pruned": 4423.0625,
+        "quotient_words": 61.875,
+        "materialized_words": 194.734375
+      },
+      "explicit_peak_at_least": 2484,
+      "history_and_scan_words": 139,
+      "optimistic_graft": 508487.25
+    }
+  ],
+  "native_verification": null,
+  "score": null
+}

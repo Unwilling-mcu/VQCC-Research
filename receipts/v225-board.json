@@ -1,5 +1,5 @@
 {
-  "retrieved_utc": "2026-12-15T09:59:33.600473+00:00",
+  "retrieved_utc": "2026-12-15T13:53:04.981368+00:00",
   "source": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation/leaderboard",
   "competition_id": 161954,
   "public": [
@@ -21,7 +21,7 @@
     {
       "team": "VAGO Superposition",
       "rank": 4,
-      "score": 35.71148
+      "score": 35.75786
     },
     {
       "team": "Md Boktiar Mahbub Murad",
@@ -35,7 +35,7 @@
     },
     {
       "team": "Sanchayan Garai",
-      "rank": 1182,
+      "rank": 1208,
       "score": 33.63194
     }
   ],

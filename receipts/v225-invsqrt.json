@@ -1,0 +1,115 @@
+{
+  "inputs": 3133452,
+  "fraction_bits": 30,
+  "control": 60127.786384860774,
+  "status": "SCREEN_ONLY",
+  "official_verification": null,
+  "results": [
+    {
+      "base_prefix": 11,
+      "budget": 25,
+      "entries": 24544,
+      "worst_ratio": 1.364081522603315,
+      "worst_input": 2097407,
+      "margin_ticks": -276412137,
+      "violations": 127
+    },
+    {
+      "base_prefix": 12,
+      "budget": 25,
+      "entries": 24544,
+      "worst_ratio": 1.364081522603315,
+      "worst_input": 2097407,
+      "margin_ticks": -276412137,
+      "violations": 127
+    },
+    {
+      "base_prefix": 12,
+      "budget": 26,
+      "entries": 32704,
+      "worst_ratio": 0.6540712426686334,
+      "worst_input": 2162687,
+      "margin_ticks": 258636407,
+      "violations": 0,
+      "diagnostics": [
+        {
+          "checked": 1024,
+          "seed": 225511,
+          "qubits": 71,
+          "mean_ccx": 66884.0,
+          "mean_t": 1.0,
+          "mean_general_rotations": 235.0,
+          "eps": 1.8743554197420197e-13,
+          "estimated_cost": 4869648.121858524,
+          "factor_vs_control": 80.98831529717889,
+          "phase_and_restoration": "PASS"
+        },
+        {
+          "checked": 1024,
+          "seed": 225512,
+          "qubits": 71,
+          "mean_ccx": 66884.0,
+          "mean_t": 1.0,
+          "mean_general_rotations": 235.0,
+          "eps": 1.8743554197420197e-13,
+          "estimated_cost": 4869648.121858524,
+          "factor_vs_control": 80.98831529717889,
+          "phase_and_restoration": "PASS"
+        }
+      ]
+    },
+    {
+      "base_prefix": 13,
+      "budget": 26,
+      "entries": 32704,
+      "worst_ratio": 0.6540712426686334,
+      "worst_input": 2162687,
+      "margin_ticks": 258636407,
+      "violations": 0,
+      "diagnostics": [
+        {
+          "checked": 1024,
+          "seed": 225511,
+          "qubits": 72,
+          "mean_ccx": 66750.0,
+          "mean_t": 1.0,
+          "mean_general_rotations": 209.0,
+          "eps": 2.1075288212410267e-13,
+          "estimated_cost": 4914669.552959473,
+          "factor_vs_control": 81.73707778799768,
+          "phase_and_restoration": "PASS"
+        },
+        {
+          "checked": 1024,
+          "seed": 225512,
+          "qubits": 72,
+          "mean_ccx": 66750.0,
+          "mean_t": 1.0,
+          "mean_general_rotations": 209.0,
+          "eps": 2.1075288212410267e-13,
+          "estimated_cost": 4914669.552959473,
+          "factor_vs_control": 81.73707778799768,
+          "phase_and_restoration": "PASS"
+        }
+      ]
+    },
+    {
+      "base_prefix": 13,
+      "budget": 27,
+      "entries": 49024,
+      "worst_ratio": 0.3351027925400072,
+      "worst_input": 2130047,
+      "margin_ticks": 500910046,
+      "violations": 0
+    },
+    {
+      "base_prefix": 14,
+      "budget": 27,
+      "entries": 49024,
+      "worst_ratio": 0.3351027925400072,
+      "worst_input": 2130047,
+      "margin_ticks": 500910046,
+      "violations": 0
+    }
+  ]
+}
