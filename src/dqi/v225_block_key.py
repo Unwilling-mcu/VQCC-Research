@@ -17,6 +17,8 @@ class GF:
         self.q = 1 << bits
 
     def mul(self, a, b):
+        if not (0<=a<self.q and 0<=b<self.q):
+            raise ValueError("out-of-field operand")
         z = 0
         while b:
             if b & 1:
@@ -28,6 +30,8 @@ class GF:
         return z
 
     def pow(self, a, n):
+        if n<0:
+            raise ValueError("negative exponent")
         z = 1
         while n:
             if n & 1:
@@ -141,25 +145,47 @@ def compile_product_terms(a,b,c=None):
     c = n if c is None else c
     if not isinstance(c,int) or not 1<=c<=n or n>4096:
         raise ValueError("invalid public target length")
+    return compile_window(a,b,0,c)
+
+
+@lru_cache(maxsize=64)
+def compile_window(a,b,start,c):
+    """XOR c consecutive product words, evaluating the two shortest axes.
+
+    For output reversed in its window, the scalar tensor is i+j+k=H.
+    Interpolate along the longest axis, pushing field constants through
+    the multiplication before expanding to binary forms.
+    """
+    if any(type(v) is not int for v in (a,b,start,c)) or min(a,b,c)<1 or start<0 or start+c>a+b-1:
+        raise ValueError("invalid product window")
+    H=start+c-1
+    sizes=(a,b,c)
+    lo=[max(0,H-sum(sizes)+s+2) for s in sizes]
+    axes=[range(low,min(H+1,size)) for low,size in zip(lo,sizes)]
+    order=sorted(range(3),key=lambda i:len(axes[i]))
+    i,j,k=order
+    n=len(axes[i])+len(axes[j])-1
     f, terms = GF(), field42()
     out = {}
     def emit(x,y,z):
         if x and y and z:
             out[x,y] = out.get((x,y),0)^z
-    if a*b <= n:
-        for i in range(a):
-            for j in range(b):
-                if i+j<c:
-                    for u,v,w in terms:
-                        emit(u<<(12*i),v<<(12*j),w<<(12*(i+j)))
-    else:
-        for x,wts in enumerate(lagrange(12,0x1053,n)):
-            ap = tuple(f.pow(x,i) for i in range(a))
-            bp = tuple(f.pow(x,i) for i in range(b))
-            for u,v,w in terms:
-                emit(pack([pull(f,u,p) for p in ap]),
-                     pack([pull(f,v,p) for p in bp]),
-                     pack([f.mul(w,t) for t in wts[:c]]))
+    if n>4096:
+        raise ValueError("too many evaluation points")
+    for x,wts in enumerate(lagrange(12,0x1053,n)):
+        forms=[[0]*s for s in sizes]
+        for d in (i,j):
+            for r in axes[d]:
+                forms[d][r]=f.pow(x,r-lo[d])
+        for r in axes[k]:
+            t=H-r-lo[i]-lo[j]
+            if 0<=t<n:
+                forms[k][r]=wts[t]
+        forms[2].reverse()
+        for u,v,w in terms:
+            emit(pack([pull(f,u,p) for p in forms[0]]),
+                 pack([pull(f,v,p) for p in forms[1]]),
+                 pack([f.mul(w,t) for t in forms[2]]))
     return tuple((u,v,w) for (u,v),w in sorted(out.items()) if w)
 
 

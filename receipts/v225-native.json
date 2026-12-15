@@ -1,0 +1,102 @@
+[
+  {
+    "kind": "hmr",
+    "a": 4,
+    "b": 7,
+    "start": 3,
+    "c": 4,
+    "qubits": 180,
+    "charged": 294,
+    "ops": {
+      "BIT_INVERT": 12566,
+      "Z": 1,
+      "HMR": 48,
+      "CX": 61198,
+      "CZ": 294,
+      "CCX": 294
+    },
+    "tests_per_seed": 256,
+    "seeds": [
+      225040,
+      225041
+    ],
+    "phase_and_values": "PASS"
+  },
+  {
+    "kind": "dirty",
+    "a": 8,
+    "b": 15,
+    "start": 7,
+    "c": 8,
+    "qubits": 372,
+    "charged": 630,
+    "ops": {
+      "CX": 129192,
+      "CCX": 630
+    },
+    "tests_per_seed": 256,
+    "seeds": [
+      225040,
+      225041
+    ],
+    "phase_and_values": "PASS"
+  },
+  {
+    "kind": "dirty",
+    "a": 16,
+    "b": 16,
+    "start": 0,
+    "c": 31,
+    "qubits": 756,
+    "charged": 1302,
+    "ops": {
+      "CX": 481764,
+      "CCX": 1302
+    },
+    "tests_per_seed": 256,
+    "seeds": [
+      225040,
+      225041
+    ],
+    "phase_and_values": "PASS"
+  },
+  {
+    "kind": "shear",
+    "a": 2,
+    "b": 17,
+    "start": 0,
+    "c": 17,
+    "qubits": 432,
+    "charged": 756,
+    "ops": {
+      "CX": 154434,
+      "SWAP": 204,
+      "CCX": 756
+    },
+    "tests_per_seed": 256,
+    "seeds": [
+      225040,
+      225041
+    ],
+    "phase_and_values": "PASS"
+  },
+  {
+    "kind": "dirty",
+    "a": 16,
+    "b": 16,
+    "start": 0,
+    "c": 4,
+    "qubits": 432,
+    "charged": 294,
+    "ops": {
+      "CX": 18404,
+      "CCX": 294
+    },
+    "tests_per_seed": 256,
+    "seeds": [
+      225040,
+      225041
+    ],
+    "phase_and_values": "PASS"
+  }
+]

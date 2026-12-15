@@ -58,3 +58,22 @@ class BlockKeyTests(unittest.TestCase):
         self.assertLessEqual(len(terms),42*31)
         self.assertEqual(replay(terms,pack(a),pack(b)),
                          pack(school(f,a,b)))
+
+    def test_window_dual_axes(self):
+        from src.dqi.v225_block_key import compile_window
+        f=GF()
+        for a,b in [(1,4),(3,5),(5,2),(4,4)]:
+            for lo in range(a+b-1):
+                for size in range(1,a+b-lo):
+                    terms=compile_window(a,b,lo,size)
+                    for _ in range(2):
+                        rng=Random(1234+a*b+size+lo+_)
+                        x=[rng.randrange(4096) for _ in range(a)]
+                        y=[rng.randrange(4096) for _ in range(b)]
+                        z=pack([rng.randrange(4096) for _ in range(size)])
+                        self.assertEqual(replay(terms,pack(x),pack(y),z),
+                                         z^pack(school(f,x,y)[lo:lo+size]))
+        self.assertEqual(len(compile_window(8,15,7,8)),15*42)
+        self.assertEqual(len(compile_product_terms(8,15,2)),3*42)
+        with self.assertRaises(ValueError): f.mul(1,-1)
+        with self.assertRaises(ValueError): f.pow(1,-1)
