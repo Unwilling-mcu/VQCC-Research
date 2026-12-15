@@ -105,3 +105,24 @@ class Validation(unittest.TestCase):
                 x=list(s)
                 flags,d,l,_=encode(F,x,stick=True)
                 self.assertEqual(chain(F,s,k,True,True)[0],(tuple(x),tuple(flags),d,l))
+
+    def test_invalid_stride_and_foreign_plan(self):
+        from src.dqi.v227_frobenius import rectangle
+        with self.assertRaises(ValueError):
+            rectangle(1,2,1,2,3,5,3)
+        with self.assertRaises(ValueError):
+            run_plan((1,0),reciprocal_plan(8))
+
+    def test_matrix_inverse_and_zero_run(self):
+        from src.dqi.v227_suffix import suffix
+        from src.dqi.v227_frobenius import prefix_tape,block_matrix
+        for head in ((0,)*16,(3,)+(0,)*15,(0,)*15+(5,)):
+            tape,flags,_,_=prefix_tape(F,head)
+            matrix=block_matrix(F,tape,flags,head)
+            x=[105,10,2,63,197,0,0]
+            initial=x.copy()
+            r=suffix(F,x,matrix)
+            self.assertEqual(r,len(head)-max(i for i,b in enumerate(flags) if b) if any(flags) else 0)
+            self.assertEqual(tuple(x),block_forward(F,head+tuple(initial),16)[0][16:])
+            suffix(F,x,matrix,True)
+            self.assertEqual(x,initial)

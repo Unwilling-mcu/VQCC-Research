@@ -1,0 +1,78 @@
+[
+  {
+    "k": 16,
+    "tail": 54,
+    "r": 2,
+    "ops": {
+      "X": 184,
+      "Z": 1,
+      "CX": 7302104,
+      "CCX": 36540
+    },
+    "qubits": 672,
+    "constant_head": true,
+    "phase_and_restore": true,
+    "seeds": [
+      227081,
+      227082
+    ],
+    "shots_per_seed": 64
+  },
+  {
+    "k": 8,
+    "tail": 62,
+    "r": 2,
+    "ops": {
+      "X": 118,
+      "Z": 1,
+      "CX": 9839366,
+      "CCX": 43932
+    },
+    "qubits": 768,
+    "constant_head": true,
+    "phase_and_restore": true,
+    "seeds": [
+      227081,
+      227082
+    ],
+    "shots_per_seed": 64
+  },
+  {
+    "k": 4,
+    "tail": 66,
+    "r": 2,
+    "ops": {
+      "X": 62,
+      "Z": 1,
+      "CX": 11057736,
+      "CCX": 48384
+    },
+    "qubits": 816,
+    "constant_head": true,
+    "phase_and_restore": true,
+    "seeds": [
+      227081,
+      227082
+    ],
+    "shots_per_seed": 64
+  },
+  {
+    "k": 2,
+    "tail": 68,
+    "r": 2,
+    "ops": {
+      "X": 16,
+      "Z": 1,
+      "CX": 11587992,
+      "CCX": 50736
+    },
+    "qubits": 840,
+    "constant_head": true,
+    "phase_and_restore": true,
+    "seeds": [
+      227081,
+      227082
+    ],
+    "shots_per_seed": 64
+  }
+]

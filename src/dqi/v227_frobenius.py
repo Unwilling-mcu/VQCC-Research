@@ -45,6 +45,8 @@ def charge(terms):
 
 def rectangle(ilo,ihi,jlo,jhi,lo,hi,s):
     """Only i+s*j in [lo,hi); both operands must precede lo."""
+    if type(s)!=int or s<2 or s&(s-1) or min(ilo,jlo)<1 or hi<lo:
+        raise ValueError("positive nonlinear axes and Frobenius stride required")
     if ilo>=ihi or jlo>=jhi:
         return ()
     if max(ihi,jhi)>lo:
@@ -244,7 +246,7 @@ def block_matrix(f,tape,flags,head):
 
 
 def block_forward(f,words,size,delta=-1,label=0,stick=True):
-    if not 1<=size<=len(words):
+    if type(size)!=int or not 1<=size<=len(words):
         raise ValueError("invalid block")
     head=tuple(words[:size])
     tail=tuple(words[size:])
@@ -256,7 +258,7 @@ def block_forward(f,words,size,delta=-1,label=0,stick=True):
 
 def block_inverse(f,words,flags):
     n=len(flags)
-    if not 1<=n<=len(words):
+    if not 1<=n<=len(words) or any(flag not in (0,1) for flag in flags):
         raise ValueError("invalid inverse block")
     q=tuple(words[:n])
     head=list(q)
