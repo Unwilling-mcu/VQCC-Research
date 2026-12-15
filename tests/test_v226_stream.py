@@ -48,3 +48,22 @@ class Stream(unittest.TestCase):
             self.assertEqual(x,z)
         with self.assertRaises(ValueError):
             solve(f,x,x)
+
+    def test_delayed(self):
+        from src.dqi.v226_batch import delayed
+        from src.dqi.v226_stream import covector
+        f=GF(2,7)
+        for s in product(range(4),repeat=5):
+            x=list(s)
+            gen=delayed(f,x,3)
+            prefix,z=next(gen)
+            b=list(s)
+            encode(f,b,3,True)
+            self.assertEqual(prefix+z,b)
+            tape,state=next(gen)
+            a=list(s)
+            st=encode(f,a,stick=True)
+            self.assertEqual(a,tape)
+            self.assertEqual(list(covector(f,tape,state)),[pull_row(f,a,st)])
+            self.assertEqual(list(gen),[])
+            self.assertEqual(tuple(x),s)
