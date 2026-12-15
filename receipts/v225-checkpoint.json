@@ -1,0 +1,116 @@
+{
+  "seed": 225103,
+  "cases": 64,
+  "rows": [
+    {
+      "order": 29,
+      "mean": {
+        "words": 31,
+        "quotient": 1,
+        "recover_products": 1101.71875,
+        "recover_inversions": 16.984375,
+        "encode_products": 16
+      },
+      "peak_payload_bits_including_suffix": 864,
+      "single_recovery_ccx": 46272.1875
+    },
+    {
+      "order": 31,
+      "mean": {
+        "words": 33,
+        "quotient": 1,
+        "recover_products": 1248,
+        "recover_inversions": 18,
+        "encode_products": 17
+      },
+      "peak_payload_bits_including_suffix": 864,
+      "single_recovery_ccx": 52416
+    },
+    {
+      "order": 33,
+      "mean": {
+        "words": 35,
+        "quotient": 1,
+        "recover_products": 1402.71875,
+        "recover_inversions": 19,
+        "encode_products": 18
+      },
+      "peak_payload_bits_including_suffix": 864,
+      "single_recovery_ccx": 58914.1875
+    },
+    {
+      "order": 34,
+      "mean": {
+        "words": 37,
+        "quotient": 2,
+        "recover_products": 1444.71875,
+        "recover_inversions": 20,
+        "encode_products": 36
+      },
+      "peak_payload_bits_including_suffix": 876,
+      "single_recovery_ccx": 60678.1875
+    },
+    {
+      "order": 35,
+      "mean": {
+        "words": 37,
+        "quotient": 1,
+        "recover_products": 1566.515625,
+        "recover_inversions": 20,
+        "encode_products": 19
+      },
+      "peak_payload_bits_including_suffix": 864,
+      "single_recovery_ccx": 65793.65625
+    },
+    {
+      "order": 36,
+      "mean": {
+        "words": 39,
+        "quotient": 2,
+        "recover_products": 1610.578125,
+        "recover_inversions": 21,
+        "encode_products": 38
+      },
+      "peak_payload_bits_including_suffix": 876,
+      "single_recovery_ccx": 67644.28125
+    },
+    {
+      "order": 37,
+      "mean": {
+        "words": 39,
+        "quotient": 1,
+        "recover_products": 1740,
+        "recover_inversions": 21,
+        "encode_products": 20
+      },
+      "peak_payload_bits_including_suffix": 864,
+      "single_recovery_ccx": 73080
+    },
+    {
+      "order": 39,
+      "mean": {
+        "words": 41,
+        "quotient": 1,
+        "recover_products": 1921.671875,
+        "recover_inversions": 22,
+        "encode_products": 21
+      },
+      "peak_payload_bits_including_suffix": 864,
+      "single_recovery_ccx": 80710.21875
+    },
+    {
+      "order": 41,
+      "mean": {
+        "words": 43,
+        "quotient": 1,
+        "recover_products": 2113,
+        "recover_inversions": 23,
+        "encode_products": 22
+      },
+      "peak_payload_bits_including_suffix": 864,
+      "single_recovery_ccx": 88746
+    }
+  ],
+  "status": "ALGEBRAIC_ONLY",
+  "official_verification": null
+}

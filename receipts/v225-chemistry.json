@@ -1,0 +1,92 @@
+{
+  "dictionary_condition": 384.07799218620113,
+  "full_span_residual": 0.0123806457737501,
+  "group_deletion_error_floors": [
+    0.15217728625409724,
+    0.0955693072633321,
+    0.24472058012185963,
+    0.12615278262852775,
+    0.15625125812000412,
+    0.134268201338196,
+    0.14897397702036239,
+    0.12224798615565156,
+    0.036050577775249316
+  ],
+  "best_deletion_crosscheck": 0.036050577775249414,
+  "single_row_eligible": 957,
+  "dual_witness_norm_bound": 23.923121334519525,
+  "selected_equal_deletions_per_group": {
+    "1": 0.014284376131856312,
+    "2": 0.016621714908968466,
+    "4": 0.021881034376197584,
+    "8": 0.03252758665480678,
+    "16": 0.05550161157301278,
+    "22": 0.07468413983468936
+  },
+  "any_k_deletion_relaxed_floor": {
+    "36": 0.012574002298669893,
+    "72": 0.01293519904499061,
+    "127": 0.013675265719567085,
+    "195": 0.0148240558216751,
+    "198": 0.014880348803426192
+  },
+  "symmetric_cap": 0.8385748524652875,
+  "first_infeasible_count": 126,
+  "symmetric_all_rows_floors": {
+    "127": 0.020060565898639256,
+    "195": 0.02366220638552329,
+    "198": 0.023814109382478677
+  },
+  "any_195_floor": 0.02366220638552329,
+  "min_psd_rank": 290,
+  "threshold": 0.02,
+  "decoded_error": 0.019999999962014084,
+  "official_metric": 0.019999999962014,
+  "address_count": 1219,
+  "diagnostic_shots_per_address": 1,
+  "baseline_loader_per_pass": 3220.0,
+  "layouts": [
+    {
+      "groups": 9,
+      "bases": 127,
+      "selection_bits": 11,
+      "min_qubits_at_J5": 405,
+      "prep_plus_givens": 6422,
+      "max_loader_per_pass_if_lambda_unchanged": 3027
+    },
+    {
+      "groups": 8,
+      "bases": 127,
+      "selection_bits": 11,
+      "min_qubits_at_J5": 404,
+      "prep_plus_givens": 6024,
+      "max_loader_per_pass_if_lambda_unchanged": 3241
+    },
+    {
+      "groups": 7,
+      "bases": 127,
+      "selection_bits": 10,
+      "min_qubits_at_J5": 404,
+      "prep_plus_givens": 5628,
+      "max_loader_per_pass_if_lambda_unchanged": 3439
+    },
+    {
+      "groups": 9,
+      "bases": 105,
+      "selection_bits": 10,
+      "min_qubits_at_J5": 405,
+      "prep_plus_givens": 5973,
+      "max_loader_per_pass_if_lambda_unchanged": 3251
+    },
+    {
+      "groups": 8,
+      "bases": 118,
+      "selection_bits": 10,
+      "min_qubits_at_J5": 404,
+      "prep_plus_givens": 6006,
+      "max_loader_per_pass_if_lambda_unchanged": 3250
+    }
+  ],
+  "status": "RELAXED_NUMERICAL_SCREEN",
+  "new_score": null
+}

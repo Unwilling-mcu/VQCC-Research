@@ -1,0 +1,22 @@
+{
+  "status": "NO_QUALIFYING_CANDIDATE",
+  "parent": "e30914deb32b9c28777b77bdfc821241d55d7274",
+  "local_tests_passed": 51,
+  "full_official_verification": null,
+  "new_score": null,
+  "archive_generated": false,
+  "notebook_generated": false,
+  "receipt_sha256": {
+    "v225-baseline.json": "c330d17f38c4f020e5a4f42b05b40f58867da13d6b947002317c4745072b32f6",
+    "v225-board.json": "3ab7ad028b8be179f593c3b600f0863ea14d3e59cf936bcc4151c642266860e9",
+    "v225-bridge.json": "1a634970ec1293f961b24573ac1309e470a467d3882b551c1a7d292ba121f601",
+    "v225-checkpoint.json": "74e632e3d6a52e3a6987ab03e07601a7dff862ec48f8d86d9a17a120361cef86",
+    "v225-chemistry.json": "b95f92c90b1d08f552c153d63011173e583f58a4fb4e7aa05bc3b72defaf34aa",
+    "v225-invsqrt.json": "6122e1640d609b02037fcc995e0325c812717a7fd50330a617c720bcf3cf6c62",
+    "v225-native.json": "2d951cf83164f272fdb8ffe9543a17db8371a667ec86e9a4515e21e9c16c03b6",
+    "v225-original.json": "b77cc3a00e344f2e243e3100b130e8a239b481c4642278daf74f360495426937",
+    "v225-projective.json": "2273b11bc8a15f76a6584feb66d5e9ae5c529a9dcbda5543ad55967b8d6e842c",
+    "v225-row.json": "8361ab520e8290fb2dcca1896028298a6c1897db9dc88d837b180774147265bd",
+    "v225-sources.json": "36b1619be37065ce60dde0b4592780a1ee81cded2a7213185b8e707f60ca8d99"
+  }
+}
