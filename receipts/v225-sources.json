@@ -1,0 +1,240 @@
+{
+  "inputs": {
+    "2510.10967": {
+      "url": "https://arxiv.org/abs/2510.10967",
+      "post": null,
+      "sha256": "3c384c252d1e85c94d74459d3ee0ceb925b6b4b06b7b5390b1676133b4bd3e97",
+      "bytes": 44692,
+      "utc": "2026-12-15T09:59:20.097736+00:00"
+    },
+    "2408.08292": {
+      "url": "https://arxiv.org/abs/2408.08292",
+      "post": null,
+      "sha256": "ace67e307eab6c8a373f23410190ad41d9a8e98a24571081a9ed4d4b5f5d28e7",
+      "bytes": 43765,
+      "utc": "2026-12-15T09:59:20.254760+00:00"
+    },
+    "2602.15285": {
+      "url": "https://arxiv.org/abs/2602.15285",
+      "post": null,
+      "sha256": "9695b6b4a2b252f74b45d43ee2c03cd5b2f21fa540453fb3d97855bf832ecbd5",
+      "bytes": 40148,
+      "utc": "2026-12-15T09:59:20.205804+00:00"
+    },
+    "flint": {
+      "url": "https://flintlib.org/doc/algorithms/polynomials/half-gcd.html",
+      "post": null,
+      "sha256": "f61dad7a26178cfcfa634d36d1a95602f7b7d4a0642025eee9af1d228d4a9b03",
+      "bytes": 329340,
+      "utc": "2026-12-15T09:59:23.659512+00:00"
+    },
+    "acc": {
+      "url": "https://api.github.com/repos/Acceleratorer/quantum-circuit-compilation-clean/commits/main",
+      "post": null,
+      "sha256": "ecfa9f3a6584686c2582d509534e145d877d451c9e476149b0c04ab26b845d96",
+      "bytes": 9194,
+      "utc": "2026-12-15T09:59:22.525717+00:00"
+    },
+    "poly": {
+      "url": "https://api.github.com/repos/ZIB-IOL/polytof/commits/main",
+      "post": null,
+      "sha256": "13bc178507fe0e3e9cbc2085b826f0f1318724061d5c3d89e199ca8eaebf7430",
+      "bytes": 3873,
+      "utc": "2026-12-15T09:59:22.898992+00:00"
+    },
+    "acc182": {
+      "url": "https://raw.githubusercontent.com/Acceleratorer/quantum-circuit-compilation-clean/5dff168c7059390e3b74d9383f528c23986901a4/experiments/exp-182/README.md",
+      "post": null,
+      "sha256": "cbc8f4f2f21bd5bdff09f5d3ae850da531b098cf5e386195fbacdea09292e9b7",
+      "bytes": 793,
+      "utc": "2026-12-15T10:00:04.450583+00:00"
+    },
+    "1709.06648": {
+      "url": "https://arxiv.org/abs/1709.06648",
+      "post": null,
+      "sha256": "1ba7377b2dcf56435574e20002ccc1e34cc42dab0b7f370b48ad7aea173fca42",
+      "bytes": 42745,
+      "utc": "2026-12-15T09:59:20.099330+00:00"
+    },
+    "1904.02121": {
+      "url": "https://arxiv.org/abs/1904.02121",
+      "post": null,
+      "sha256": "ef21bd96d5dfda725c5fb639b2686cdec963ace31693ff6ba377302f51ef54a4",
+      "bytes": 41726,
+      "utc": "2026-12-15T09:59:20.256434+00:00"
+    },
+    "2011.03494": {
+      "url": "https://arxiv.org/abs/2011.03494",
+      "post": null,
+      "sha256": "dcdab3a054a62fbac172602d408683097e5df328af89ba2161c950d48b670aea",
+      "bytes": 45476,
+      "utc": "2026-12-15T10:00:03.108814+00:00"
+    },
+    "1812.00954": {
+      "url": "https://arxiv.org/abs/1812.00954",
+      "post": null,
+      "sha256": "00ee0205a3d870c951f8181910fd4cd9986bd7cc369ad34c9d53087c374e0e6a",
+      "bytes": 42602,
+      "utc": "2026-12-15T09:59:21.582607+00:00"
+    },
+    "phase": {
+      "url": "https://arxiv.org/abs/1306.3991",
+      "post": null,
+      "sha256": "5c2170dda92ae7080aebc577bf114e83754d5cf9a3dea77fb6ccc42df1af199e",
+      "bytes": 41364,
+      "utc": "2026-12-15T10:00:42.306987+00:00"
+    },
+    "topic": {
+      "url": "https://www.kaggle.com/api/i/discussions.DiscussionsService/GetForumTopicById?forumTopicId=767978",
+      "post": null,
+      "sha256": "7bb6f6e32204a27a8954a095ada5789a172aa0115b5baac90bb3c2d6e94c8b74",
+      "bytes": 808,
+      "utc": "2026-12-15T10:00:03.554044+00:00"
+    },
+    "pages": {
+      "url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages?competitionId=161954",
+      "post": null,
+      "sha256": "293278c8ee0841603fbbb9311a8754da071e271fe1f2b212b048c5cee7db8218",
+      "bytes": 67197,
+      "utc": "2026-12-15T10:00:41.738700+00:00"
+    },
+    "manifest": {
+      "url": "https://api.kaggle.com/v1/datasets/download/manwithacat/vqcc-apache-public-picks/manifest.csv?datasetVersionNumber=30",
+      "post": null,
+      "sha256": "e4512b84f8fbf95b5d5d761fcce6b01bb262a507c9a5cbb69ad8f50532b4b5af",
+      "bytes": 1168866,
+      "utc": "2026-12-15T10:00:46.508843+00:00"
+    },
+    "publicpicks": {
+      "url": "https://api.kaggle.com/v1/datasets/view/manwithacat/vqcc-apache-public-picks",
+      "post": null,
+      "sha256": "20d441b3cfdaffac40eab36ed3a087102684ffd8933cc74979a7cabdc3beff4c",
+      "bytes": 10315,
+      "utc": "2026-12-15T10:00:04.082317+00:00"
+    },
+    "bltc": {
+      "url": "https://api.kaggle.com/v1/datasets/view/manwithacat/bltc-kit",
+      "post": null,
+      "sha256": "2e5a2809ba87b886b3476d57381fb792f009e0578042daecbf0ee71dbb3c9caa",
+      "bytes": 15180,
+      "utc": "2026-12-15T10:00:04.041375+00:00"
+    },
+    "vqcc-chemistry-negative-results": {
+      "url": "https://api.kaggle.com/v1/datasets/view/manwithacat/vqcc-chemistry-negative-results",
+      "post": null,
+      "sha256": "5b67823fdb2793552e12e8040bf495bb5cb1c9322156cb9dcbaca3d6ccce80db",
+      "bytes": 12926,
+      "utc": "2026-12-15T09:59:22.185229+00:00"
+    },
+    "vqcc-own-circuit-generators": {
+      "url": "https://api.kaggle.com/v1/datasets/view/manwithacat/vqcc-own-circuit-generators",
+      "post": null,
+      "sha256": "cab570478d89a667149c68e43942da565c7bf0953057e7c7312b15e294430838",
+      "bytes": 11654,
+      "utc": "2026-12-15T09:59:22.186619+00:00"
+    },
+    "VQCC": {
+      "url": "https://www.kaggle.com/api/i/search.SearchContentService/ListSearchContent",
+      "post": {
+        "filters": {
+          "query": "VQCC"
+        },
+        "pageSize": 50
+      },
+      "sha256": "eecc3474161f3d8938a36ec51053589a4b36887610946af8eb0e88dd18976f0b",
+      "bytes": 69702,
+      "utc": "2026-12-15T09:59:22.251111+00:00"
+    },
+    "VQCC generator": {
+      "url": "https://www.kaggle.com/api/i/search.SearchContentService/ListSearchContent",
+      "post": {
+        "filters": {
+          "query": "VQCC generator"
+        },
+        "pageSize": 50
+      },
+      "sha256": "76f83c79001f11cfaf843a36af68225ca309480bab8257c5118b214d991783eb",
+      "bytes": 135928,
+      "utc": "2026-12-15T09:59:23.656154+00:00"
+    }
+  },
+  "scope": "Reference and public metadata only. No integration.",
+  "public_manifest_picks": [
+    {
+      "task": "dqi",
+      "sha256": "de246c6aac93e971d46258b0a556933ad56beb9ef889d8310aa628b28a2ac470",
+      "source_notebook_url": "https://www.kaggle.com/code/kalidenaiarys/vqcc-33-63287-lb-apex-adaptive-invsqrt-dqi",
+      "source_notebook_version": "10",
+      "local_task_score": "307598800549.546",
+      "licence": "Apache-2.0"
+    },
+    {
+      "task": "invsqrt",
+      "sha256": "c9d357ce3e74b29902c83176d1340640a8a434407e785663de4cce1bbf8758c3",
+      "source_notebook_url": "https://www.kaggle.com/code/varianceofx/vqcc-quadratic-exponent-filter",
+      "source_notebook_version": "1",
+      "local_task_score": "60096.2643990046",
+      "licence": "Apache-2.0"
+    },
+    {
+      "task": "chemistry",
+      "sha256": "2aa24095f43e9f7be2ba532039196f3956343b116f556c5e443ed00241f22da3",
+      "source_notebook_url": "https://www.kaggle.com/code/avazaku/gauge-prox-sign-copy-qrom",
+      "source_notebook_version": "23",
+      "local_task_score": "244110464.14047393",
+      "licence": "Apache-2.0"
+    }
+  ],
+  "kernel_search": [
+    {
+      "url": "https://www.kaggle.com/code/ozertuu/google-quantum-ai-vqcc-33-63565-sota-apex",
+      "session": 382852575,
+      "reported": 33.63554
+    },
+    {
+      "url": "https://www.kaggle.com/code/kozykappa/vqcc-quadratic-flag-parity-optimization",
+      "session": 383171714,
+      "reported": 33.63554
+    },
+    {
+      "url": "https://www.kaggle.com/code/boristown/vqcc-33-102-lb-dag-splicing-visual-guide",
+      "session": 372118559,
+      "reported": 33.10185
+    },
+    {
+      "url": "https://www.kaggle.com/code/heliosli/public-dataset-pipeline-v2-updated",
+      "session": 369903884,
+      "reported": 27.31541
+    },
+    {
+      "url": "https://www.kaggle.com/code/heliosli/baseline-pipeline-v1-starter",
+      "session": 365290725,
+      "reported": 24.43253
+    },
+    {
+      "url": "https://www.kaggle.com/code/alexchilton/24-94-lb-verified-three-task-portfolio",
+      "session": 369763055,
+      "reported": 27.31513
+    },
+    {
+      "url": "https://www.kaggle.com/code/evgendvorkin/google-quantum-ai-deep-eda-with-analogies",
+      "session": 382658258,
+      "reported": 33.63509
+    },
+    {
+      "url": "https://www.kaggle.com/code/areebbb/qai-beyond-the-quantum-frontier-33-63890",
+      "session": 383167472,
+      "reported": 33.63554
+    },
+    {
+      "url": "https://www.kaggle.com/code/alexchilton/33-64-lb-which-circuits-survive-private-salt",
+      "session": 383136246,
+      "reported": 33.63848
+    },
+    {
+      "url": "https://www.kaggle.com/code/prvsiyan/verifier-guided-quantum-circuit-optimization",
+      "session": 380840189,
+      "reported": 33.63202
+    }
+  ]
+}
