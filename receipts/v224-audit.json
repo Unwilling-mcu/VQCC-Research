@@ -1,0 +1,4097 @@
+{
+  "calls": 6150,
+  "stages": {
+    "key": 90647,
+    "convert": 43632,
+    "scan": 44286,
+    "undo_convert": 49032,
+    "undo_key": 106143
+  },
+  "guarded": {
+    "undo_convert": 130,
+    "undo_key": 377
+  },
+  "adjacent": {
+    "61e5908dbe758b5797df56f3af83ec7fc071aebd745cbdceb8efe6391b7a5894:1:61e5908dbe758b5797df56f3af83ec7fc071aebd745cbdceb8efe6391b7a5894:1": 130,
+    "61e5908dbe758b5797df56f3af83ec7fc071aebd745cbdceb8efe6391b7a5894:1:61e5908dbe758b5797df56f3af83ec7fc071aebd745cbdceb8efe6391b7a5894:0": 1,
+    "61e5908dbe758b5797df56f3af83ec7fc071aebd745cbdceb8efe6391b7a5894:0:61e5908dbe758b5797df56f3af83ec7fc071aebd745cbdceb8efe6391b7a5894:1": 2
+  },
+  "maps": {
+    "61e5908dbe758b5797df56f3af83ec7fc071aebd745cbdceb8efe6391b7a5894": {
+      "shape": [
+        12,
+        12,
+        12
+      ],
+      "effective": [
+        12,
+        12,
+        12
+      ],
+      "original_terms": 42,
+      "selected_terms": 42,
+      "field_degree": 12,
+      "status": "already_at_or_below_target",
+      "structure": "GF(2^12) isotope",
+      "basis_pairs": 144,
+      "calls": 3652,
+      "guarded": 228,
+      "stages": {
+        "key": 922,
+        "convert": 752,
+        "undo_convert": 872,
+        "undo_key": 1106
+      },
+      "sites": {
+        "xor_product:138": 2398,
+        "emit_prefix:119": 660,
+        "emit_closing:148": 594
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 143808,
+      "classical_calls": 228,
+      "unconditional_per_shot": 3424,
+      "verified_pairs": 144,
+      "interpolated_terms": 42,
+      "table_sha256": "0512b814d9e559e782450c057b67c8cdcec431ff6644489bf076b4c44e1b0fb9",
+      "observed_calls": 3694556,
+      "observed_charged": 147259392,
+      "mean_calls": 3607.96484375,
+      "mean_charged": 143808.0
+    },
+    "8aadb8fc849adf1dcd33422dbe42b2d2daf0a385e473e79967ae1a6f7cd288b3": {
+      "shape": [
+        6,
+        6,
+        6
+      ],
+      "effective": [
+        6,
+        6,
+        6
+      ],
+      "original_terms": 15,
+      "selected_terms": 15,
+      "field_degree": 6,
+      "status": "already_at_or_below_target",
+      "structure": "GF(2^6) isotope",
+      "basis_pairs": 36,
+      "calls": 880,
+      "guarded": 178,
+      "stages": {
+        "key": 105,
+        "convert": 78,
+        "undo_convert": 153,
+        "undo_key": 544
+      },
+      "sites": {
+        "xor_product:138": 880
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 11040,
+      "classical_calls": 144,
+      "unconditional_per_shot": 702,
+      "verified_pairs": 36,
+      "interpolated_terms": 15,
+      "table_sha256": "7df4213e833533926b1a85e8ab648a313ff7d685add9a301c35ad0f5fb6304c6",
+      "observed_calls": 899012,
+      "observed_charged": 11304960,
+      "mean_calls": 877.94140625,
+      "mean_charged": 11040.0
+    },
+    "38ad54721267d51a2bb5cae6487294c88b16a563086fd877020ee4f162d5a839": {
+      "shape": [
+        3,
+        3,
+        3
+      ],
+      "effective": [
+        3,
+        3,
+        3
+      ],
+      "original_terms": 6,
+      "selected_terms": 6,
+      "field_degree": 3,
+      "status": "already_at_or_below_target",
+      "structure": "GF(2^3) isotope",
+      "basis_pairs": 9,
+      "calls": 624,
+      "guarded": 51,
+      "stages": {
+        "key": 99,
+        "convert": 78,
+        "undo_convert": 153,
+        "undo_key": 294
+      },
+      "sites": {
+        "xor_product:138": 624
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 3744,
+      "classical_calls": 0,
+      "unconditional_per_shot": 573,
+      "verified_pairs": 9,
+      "interpolated_terms": 6,
+      "table_sha256": "a985d148445d47a79b80721d2b0dbe0d48be654fbe35738961904cf95b368103",
+      "observed_calls": 638976,
+      "observed_charged": 3833856,
+      "mean_calls": 624.0,
+      "mean_charged": 3744.0
+    },
+    "b9f818fb671dcb7e0f360b97d85ff019f3d1ef43fc838e7c42d8d9fd4eff28f2": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 186,
+      "selected_terms": 186,
+      "status": "unsupported_effective_shape",
+      "structure": "J_A",
+      "basis_pairs": 576,
+      "calls": 6,
+      "guarded": 0,
+      "stages": {
+        "key": 3,
+        "undo_key": 3
+      },
+      "sites": {
+        "joint_half:440": 3,
+        "joint_half:444": 3
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 1116,
+      "classical_calls": 0,
+      "unconditional_per_shot": 6,
+      "table_sha256": "3b0090dbfe1662db61ead31086f3a84decbec91909cbf4524e57f580a2b5ccc1",
+      "observed_calls": 6144,
+      "observed_charged": 1142784,
+      "mean_calls": 6.0,
+      "mean_charged": 1116.0
+    },
+    "481473a0cb1ee847e8722f3165fa9ffdd565dfc0ef03296044a62914f4e78e41": {
+      "shape": [
+        24,
+        24,
+        24
+      ],
+      "effective": [
+        24,
+        24,
+        24
+      ],
+      "original_terms": 99,
+      "selected_terms": 99,
+      "field_degree": 24,
+      "status": "already_at_or_below_target",
+      "structure": "GF(2^24) isotope",
+      "basis_pairs": 576,
+      "calls": 474,
+      "guarded": 0,
+      "stages": {
+        "key": 120,
+        "convert": 92,
+        "undo_convert": 108,
+        "undo_key": 154
+      },
+      "sites": {
+        "product:47": 474
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 46926,
+      "classical_calls": 0,
+      "unconditional_per_shot": 474,
+      "verified_pairs": 576,
+      "interpolated_terms": 99,
+      "table_sha256": "da6e14fda40ad68cfa4bb7bda664f2c7b89aa3286b53111abf8d7be2ab17ba5b",
+      "observed_calls": 485376,
+      "observed_charged": 48052224,
+      "mean_calls": 474.0,
+      "mean_charged": 46926.0
+    },
+    "26c207885c702829d144289ac4d746a79c16633e7db645721a2080724a237426": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 173,
+      "selected_terms": 173,
+      "status": "unsupported_effective_shape",
+      "structure": "J_B",
+      "basis_pairs": 576,
+      "calls": 20,
+      "guarded": 0,
+      "stages": {
+        "key": 10,
+        "undo_key": 10
+      },
+      "sites": {
+        "joint_half:427": 10,
+        "joint_half:431": 10
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 3460,
+      "classical_calls": 0,
+      "unconditional_per_shot": 20,
+      "table_sha256": "e3c0396c68619a1305f3c54b04c1cfd28920711c14d88e231376cae1b0775acc",
+      "observed_calls": 20480,
+      "observed_charged": 3543040,
+      "mean_calls": 20.0,
+      "mean_charged": 3460.0
+    },
+    "9faaf85b809c73feeb945cdb26cad16f71c70958b9f4c128e2155a90de5aea25": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 186,
+      "selected_terms": 186,
+      "status": "unsupported_effective_shape",
+      "structure": "J_A",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "joint_half:440": 2,
+        "joint_half:444": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 744,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "78031a18324cad3fe6247469da17c339062ab689cd7f181e2a66af5fd09e05c1",
+      "observed_calls": 4096,
+      "observed_charged": 761856,
+      "mean_calls": 4.0,
+      "mean_charged": 744.0
+    },
+    "ea1de4478d4a7934c65b8b67c9dbccb4d8fab7007fb27d7689bb0711054b8e8e": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 186,
+      "selected_terms": 186,
+      "status": "unsupported_effective_shape",
+      "structure": "J_A",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "joint_half:440": 2,
+        "joint_half:444": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 744,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "7327644f29e745a0aad1d7ed78fd5cc41f3ef5bd59bc5a41cb4a80dc5c3f7bb9",
+      "observed_calls": 4096,
+      "observed_charged": 761856,
+      "mean_calls": 4.0,
+      "mean_charged": 744.0
+    },
+    "f682fa12a49eb2e98044f3da3ab235cd58e7d6b7e6ca8735e658b1266c3fb281": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 186,
+      "selected_terms": 186,
+      "status": "unsupported_effective_shape",
+      "structure": "J_A",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "joint_half:440": 1,
+        "joint_half:444": 1
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 372,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "9037b2585b163f865b20adfc9f5f9f613273aeafe6ccce41949fc7efae036dcc",
+      "observed_calls": 2048,
+      "observed_charged": 380928,
+      "mean_calls": 2.0,
+      "mean_charged": 372.0
+    },
+    "a957bc6c3a8ba720c074e622a2ef016cb19aa87ccfb506210f3a45b16e83e650": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 186,
+      "selected_terms": 186,
+      "status": "unsupported_effective_shape",
+      "structure": "J_A",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "joint_half:440": 1,
+        "joint_half:444": 1
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 372,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "7fe441ff0ba7ff23f0eb17da44bd431f9342023231335c4b7ed841ca1bb344b1",
+      "observed_calls": 2048,
+      "observed_charged": 380928,
+      "mean_calls": 2.0,
+      "mean_charged": 372.0
+    },
+    "b2bca5cdab12916e9528abe748ab316a54eb2ab77e65b1cbf29a6586b327d09c": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 186,
+      "selected_terms": 186,
+      "status": "unsupported_effective_shape",
+      "structure": "J_A",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "joint_half:440": 1,
+        "joint_half:444": 1
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 372,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "af300079271f9dd856910ce6f1583051732a48831f2e494c549779f34281c6ab",
+      "observed_calls": 2048,
+      "observed_charged": 380928,
+      "mean_calls": 2.0,
+      "mean_charged": 372.0
+    },
+    "5f3c729254bdb80c63063a79adec9e5c188b206ab88587ab4f2e022f1ddce973": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 186,
+      "selected_terms": 186,
+      "status": "unsupported_effective_shape",
+      "structure": "J_A",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "joint_half:440": 1,
+        "joint_half:444": 1
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 372,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "507931537c70ec063cb804449131f791d94d7a8dfeea7935da3838f3d2c542f6",
+      "observed_calls": 2048,
+      "observed_charged": 380928,
+      "mean_calls": 2.0,
+      "mean_charged": 372.0
+    },
+    "9d1421a011820870dced7eeb7ae49750e6b9ea37ea7892c5f32b58848d666d25": {
+      "shape": [
+        24,
+        24,
+        24
+      ],
+      "effective": [
+        24,
+        24,
+        12
+      ],
+      "original_terms": 84,
+      "selected_terms": 84,
+      "status": "unsupported_effective_shape",
+      "structure": "projected carry update",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "update:45": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 336,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "bff6fc9ce0ab943032c9fbee53c3e83d0d0b47cbac7c5081cafe7b0e842e620d",
+      "observed_calls": 4096,
+      "observed_charged": 344064,
+      "mean_calls": 4.0,
+      "mean_charged": 336.0
+    },
+    "1927fffc5d61f86ff3e439d29b8d784bf07f1caf6cd756c768af20f2c54d5352": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 10,
+      "guarded": 0,
+      "stages": {
+        "key": 5,
+        "undo_key": 5
+      },
+      "sites": {
+        "altered:48": 10
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 1660,
+      "classical_calls": 0,
+      "unconditional_per_shot": 10,
+      "table_sha256": "932d238033a0438fcacd31e95e33e0a22d07c1ea5859ebc288acadface82a367",
+      "observed_calls": 10240,
+      "observed_charged": 1699840,
+      "mean_calls": 10.0,
+      "mean_charged": 1660.0
+    },
+    "a10afcf5c0ff40b8c0ba2fe83f3d15a0053ff3e01ddde5c2b20be0692f98ccb4": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "5e5428156c257e2e3ad196a15d8800336912bac97b52a2e4a8728fb5f8726d37",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "0d08d1410ab7421863f9f9779a507a5a3b5e9db7ec73dffebef58b5c310423e7": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "2db971cd30e8f16c6c9d0015378fa27f8742ec7b7c682f4546960819d5c443b5",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "f7b797ef9636cbef8aadaa8191f247776e89627ec94c21e9159215540272c86f": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "bbd195468a4673008243e647fe96e329e50270d1a54189998688817c4776ca06",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "800b26395432be125b55ac54b923563a250a64324a75a570bda05303bc36405d": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "2145c765e1a95e6a4bec777eadf2c54408f4cd8511d091a3292811d8d41395ee",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "11baa4760aa832956cb1a3faea934403eda0fbf4e24010586aeb1047952e0ca3": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "96f3dff3218911e210ea8c8a561c50475b90a85821e2b7a9eacecd4ad2ee0304",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "4a3b49d9237671324b1db3dc7887b696f7e963fa1243c2ce59ae99dd9c582638": {
+      "shape": [
+        24,
+        24,
+        24
+      ],
+      "effective": [
+        24,
+        24,
+        12
+      ],
+      "original_terms": 84,
+      "selected_terms": 84,
+      "status": "unsupported_effective_shape",
+      "structure": "projected carry update",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "update:45": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 336,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "b8cc7ecb5ad05281232d149cd2f6c5fb5f30b38828c74dad5c1304687c41d780",
+      "observed_calls": 4096,
+      "observed_charged": 344064,
+      "mean_calls": 4.0,
+      "mean_charged": 336.0
+    },
+    "3f4540310466c642a80d8cf8a8c5fbcfdab64cbe843be154f785373e103bc0e3": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 12,
+      "guarded": 0,
+      "stages": {
+        "key": 6,
+        "undo_key": 6
+      },
+      "sites": {
+        "altered:48": 12
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 1992,
+      "classical_calls": 0,
+      "unconditional_per_shot": 12,
+      "table_sha256": "ec63ac660b5fc3cc4e32bf78ecf7dc43fcc4663b5b884f438ecd64b9382d321d",
+      "observed_calls": 12288,
+      "observed_charged": 2039808,
+      "mean_calls": 12.0,
+      "mean_charged": 1992.0
+    },
+    "0a6e9e0f2b8ca52b221bdd4a368a0c59b5cf5a2c96a1a2b6e595f236b14a14f8": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "c7d31ba7940b544d4ada629bd6f4dd218ff3f05cb9bce80f8d78eedb871b5d7b",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "404a5ceebe8f3023cc0587f6e7e5c9615e188ef03b8c96a23cd2e49bfaa64f02": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "d3aaec5ca438339d1c0cd3f473712a260fd8cc0d29b4a5dfaed959f65b0aa056",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "44694d0d2548f498a73ffaff33a781cbadf46295c9ba01431fb6906bc61bfbe6": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "4d375cba33435c7c58c7e80c966ba3ebedc7cf8483e0e5146714c21f012b9894",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "fb46d2b2283e861164cdee2627bd99760fe1e477ac3da6077413c6e2a374ec6a": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "a21d10a1e63f0f9779bcb690214d160a09aa3c443ec32685502c2e527a1fc695",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "c50e080c95535e308fc5d92f68d6fa496bc84ec195fa85d0117b5c5ae001db59": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "45abb4dc43444b93f0049df10120fde6e1bac415bbda845438d09ee0936b5029",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "de29c8287d5737c7d7be91c93c2f7e94c3e1877eb1f205c1167a97bff90e3ed7": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "28c32d55606bd6dd138bf75ff01d1c7105439937dbbdac9c7f739866e6756c17",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "e2d35a5bc57a0be2e79ab47fefda2688fc3dff3aee9a178d0494052bc2c5af3e": {
+      "shape": [
+        24,
+        24,
+        24
+      ],
+      "effective": [
+        24,
+        24,
+        12
+      ],
+      "original_terms": 84,
+      "selected_terms": 84,
+      "status": "unsupported_effective_shape",
+      "structure": "projected carry update",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "update:45": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 336,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "383926709badcba0b14754c90cd0474133dc867086e3f65c78b040447ef11144",
+      "observed_calls": 4096,
+      "observed_charged": 344064,
+      "mean_calls": 4.0,
+      "mean_charged": 336.0
+    },
+    "23c95d6b3fac6579311359e3c8fd68e4fbea29175124c7c2eb8f98a9e58697b4": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 14,
+      "guarded": 0,
+      "stages": {
+        "key": 7,
+        "undo_key": 7
+      },
+      "sites": {
+        "altered:48": 14
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 2324,
+      "classical_calls": 0,
+      "unconditional_per_shot": 14,
+      "table_sha256": "e179f7ec70f043713620ca60e7372c734ada832c72d2c78609f272576726f821",
+      "observed_calls": 14336,
+      "observed_charged": 2379776,
+      "mean_calls": 14.0,
+      "mean_charged": 2324.0
+    },
+    "f7a26e3a8dd2756b7e623f33c320af787178ddb7f20b1d4182fedb3ceaac2fbb": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "0b2e5f46964e56cdcad888e7765cc9db3b1ada97cdfb52b13e262bf4aa9c2754",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "f353b3142933cf873fe1f4f84b40dea2e871f73906bff9ef5164f0fef946ce06": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "313f75d555dbfd8c5251ebcecda7f5aad61a2d0a59d406438d83da86bd9b2480",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "da7bdc600edb54bc98437fd2aa936ae7379f7ed7b383bfeda1604c9ad5f9adf8": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "bb4d9251b147fa13f52f4488654a86ef70ef036ee5eb61d59fc72c614145cb17",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "9f264ac22b2c2b9ce12ce9193bacad8a98dc7784274587961701f62a2d800e74": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "793feb08ce6062079d579b958fb79819b7022582da87d6646754f051aed73a53",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "91957d973c5515f434807932ee44e543dff0b6411b4d337995c5f5a281b71d34": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "97ea50caa43670782753e06596239c735284fe22da4a2a127c379361de8c591d",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "84aec38a017e3dc31c179fc73adcd7c4ebea16ddc1dc49b53d2a22dce2988131": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "ab12511552f2a502bd8df38a5fc10c36eca377eaea65cb1f0251b2f1ff5c5aeb",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "40dd2f43784dd92402c4ffd14f7f9bb3d1569579f3035effa3d21fb499a87748": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "7e1366d794575f1f92fb03123ca66727edd668f088a6224b920c13427942d967",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "d7c879b09c46d3f3e6a055ba76527307a88359b1968400ce114e32ec23e07e49": {
+      "shape": [
+        24,
+        24,
+        24
+      ],
+      "effective": [
+        24,
+        24,
+        12
+      ],
+      "original_terms": 84,
+      "selected_terms": 84,
+      "status": "unsupported_effective_shape",
+      "structure": "projected carry update",
+      "basis_pairs": 576,
+      "calls": 8,
+      "guarded": 0,
+      "stages": {
+        "key": 4,
+        "undo_key": 4
+      },
+      "sites": {
+        "update:45": 8
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 672,
+      "classical_calls": 0,
+      "unconditional_per_shot": 8,
+      "table_sha256": "2e36e8bc53a28dc2f05e3354205eff2e08d09b2daec98589255aa66ef2215c78",
+      "observed_calls": 8192,
+      "observed_charged": 688128,
+      "mean_calls": 8.0,
+      "mean_charged": 672.0
+    },
+    "27322bfea1b755318d957e8dede307070a4c149f201557f0c4d9d9208e497ae4": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 34,
+      "guarded": 0,
+      "stages": {
+        "key": 17,
+        "undo_key": 17
+      },
+      "sites": {
+        "altered:48": 34
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 5644,
+      "classical_calls": 0,
+      "unconditional_per_shot": 34,
+      "table_sha256": "d5e9b233e1fa8cc7d224f58b9d1e5148333a8836b4d2fe34a5c963247165797a",
+      "observed_calls": 34816,
+      "observed_charged": 5779456,
+      "mean_calls": 34.0,
+      "mean_charged": 5644.0
+    },
+    "83c0a46a1901704fe94a6729a01d9c455aa66969bd3464c7ee340a30adabbaeb": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "6353749a951b6be715ab6b1af8ed60c39202b8519da2948860f9f22793a49216",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "ca39e4a40222f9b6b9de7207c68913f90543a19bf88a722734de00cfac51f61a": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "3eecb327a6cf85e8fadf63e17045289b2877399cf7b44f4b29c3c78750a6bbca",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "777fb3daa41b2f711aca575e70f838c335b0e8829ebe8107518ac44f1fe5cd2f": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "9efd108211ea76b9c28256c2b593a0ac89d5cf3f04dc2d55586da39f3522ebc4",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "ae2e5bcc0b774773366f404c139a0b40cbf7364e46057140f3ad6210b210d14c": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "0878ac0728a34202d9d1860e09333cc706a7ffd26d692020a52901b2a2c6bdce",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "e730c750c7cb044bd5148aa707ad445aa394dd2f3a2f5513cbe962db2bc70322": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "a8aa3ddc7851138efd99809380683621809bbac9d9c57be9ceec695fc71d0494",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "85c48ca3513b94554723d6b1a7eb8c0fd68d07204c42f47552c3761aee4b0a79": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "33aa1c9b65ae7495d064f155437ecf15f822747ccb6277a949c2e683894b3cc9",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "5d9f2b41598d89a1bd76f41a3951545bd62c3c63b7cea27a3cbf1be59abc6cd3": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "fa779bd5ff0683947f4e3fd845aa89aa46b0a86dd2d5b79315e12115d3e9e6e2",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "65aee4c100554f100e262ecf4ac88ecabc7be24941e74ce3994fb94e1900236f": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "92df7d01a61241f9b84241306fb67d390f6fd552e2f800aa1a7f7554cb33e281",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "1bc565493174e45171a279f1fad929171087ff6cd638caa51841ea71acd4bc35": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "0daa208bbd04cbfe700e18da23854a396bdb1d2d7d399004a86c964b52fc0516",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "d0fee04ffb8db6a172ff1bfe4ac332584d324b1fb4f7e753d9d64a5fe26fa3be": {
+      "shape": [
+        24,
+        24,
+        24
+      ],
+      "effective": [
+        24,
+        24,
+        12
+      ],
+      "original_terms": 84,
+      "selected_terms": 84,
+      "status": "unsupported_effective_shape",
+      "structure": "projected carry update",
+      "basis_pairs": 576,
+      "calls": 8,
+      "guarded": 0,
+      "stages": {
+        "key": 4,
+        "undo_key": 4
+      },
+      "sites": {
+        "update:45": 8
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 672,
+      "classical_calls": 0,
+      "unconditional_per_shot": 8,
+      "table_sha256": "6d78566e295f6b496f9b1f000f17ba4543ececad87b5efd86e5482afa29a0f88",
+      "observed_calls": 8192,
+      "observed_charged": 688128,
+      "mean_calls": 8.0,
+      "mean_charged": 672.0
+    },
+    "81a7752bcde51a2dab9e2ba95490601bcbfff7de6478750cfc901d2fca96a8f9": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 44,
+      "guarded": 0,
+      "stages": {
+        "key": 22,
+        "undo_key": 22
+      },
+      "sites": {
+        "altered:48": 44
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 7304,
+      "classical_calls": 0,
+      "unconditional_per_shot": 44,
+      "table_sha256": "f4b7d81843d0d56c9299decd9bcab45d002c50940741d857d534cee4b6888960",
+      "observed_calls": 45056,
+      "observed_charged": 7479296,
+      "mean_calls": 44.0,
+      "mean_charged": 7304.0
+    },
+    "ec5aad81c87cb0e5e55539a520a86ae9986af6f4ff1470aec2e1abd2b51ef0f8": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "b78908270e83e89c5ef4f869deebc960e89e3e4a2be5ac3c7f843f1d6986f621",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "2165a1f66d8ad91ed77cca247f75afa263e0e059eb957c0b6d967920c292d643": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "d6667c89abc8ff52052a8c21238fd83c7247981e5e9c6159089f17cdd261b04b",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "e1a2f7bcc94946333705d033a4e3fd68823e14166b1d8e448859ef63284620f0": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "03c4911da6546874f767832f466b7c9dbf401eca546329db250f0ed1455328ee",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "30c33e7816b5462a81d9be6798eae6c5159ade5b12a917805e29e24993b005e8": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "9f6629d8a759e3812d42ba51bd6a77096625b288afa05543b14ed526f62fcdca",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "6d367a04aed5f2ca4341bbf8164a3bd455f3e866f10578aa4e1e4eb0663bd212": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "750dc8b50c64bc5260ceba43289b1e5a73b3e1a5687c9568a09cfe15a5d481b5",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "7a4d052caf597cf28a4b276702f054c5b0e4f9df63c851de083a8cbaf3e485a7": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "a3a58bdc7616063f51bbddf264699eb947b5b6239fe0f602fb87fa9b85355506",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "96478af984497c6551434577122bcf3294c8e1c23c4b4704f2ceedf2731c2bcd": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "ae2c96dd25bd8a4e99dc62cbc0266798ee96173f648bdacb2ce9d78209d71ca4",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "bd22f542e8e27a6cf556516bec15b76e1c6cc535366ed49e67666cba1bdbc221": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "ca136ef83fb2f309aad6fcf4ab0fab9cc4f1d210d7cbc44b48674f42660f75f6",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "b4009a1363ba2eae93ab58eca47288a28866b8beda6c2fa04b317c42c67071ac": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "84055d88fcec0f88a04b6a384a2734a09330f2ac0bbc6e159befc68484b46645",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "e2db7d614813354823ebe5b0439aa8bf4342d0e68be4c95aa716c1c2b721158b": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "altered:48": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 664,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "table_sha256": "e722b55c5cf035cf71d81ce2d2a118ff08b7b72744d411d82951f1fad5826f9c",
+      "observed_calls": 4096,
+      "observed_charged": 679936,
+      "mean_calls": 4.0,
+      "mean_charged": 664.0
+    },
+    "6c0b4d3ff671a9cd6ab2887fce995e3350da74faadc7a7e3efcc79893f6a7297": {
+      "shape": [
+        24,
+        24,
+        24
+      ],
+      "effective": [
+        24,
+        24,
+        24
+      ],
+      "original_terms": 99,
+      "selected_terms": 99,
+      "field_degree": 24,
+      "status": "already_at_or_below_target",
+      "structure": "GF(2^24) isotope",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "update:41": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 396,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "verified_pairs": 576,
+      "interpolated_terms": 99,
+      "table_sha256": "dc7c0415a8ab1cbe35b543e87e26b32babf853b5b88cba989e0357e555fb8d1a",
+      "observed_calls": 4096,
+      "observed_charged": 405504,
+      "mean_calls": 4.0,
+      "mean_charged": 396.0
+    },
+    "6a861b4bf78ab2504305d90db18f5ef1ead53efa1ae99154b28e2158f186b10a": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 22,
+      "guarded": 0,
+      "stages": {
+        "key": 11,
+        "undo_key": 11
+      },
+      "sites": {
+        "altered:48": 22
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 3652,
+      "classical_calls": 0,
+      "unconditional_per_shot": 22,
+      "table_sha256": "f7f0e8013bfc37b830e12ece6f1cabdc4182707300247d1f5e0221c625affd57",
+      "observed_calls": 22528,
+      "observed_charged": 3739648,
+      "mean_calls": 22.0,
+      "mean_charged": 3652.0
+    },
+    "9b5a71d31b66c30df17fbbf4832241cb98e66ed9fee651be7fa2fd4d24d8fac2": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "5c47803cca55178a6008b9a60270d00b98525d3a58de6dc94120dd2d25e5838a",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "fa859ff4444b4d1b50a26bc977a8adbea3b48b0cd376b78668b2170b3bb6c6ea": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "76437d3247fa8903d64f1f5d291559e783c46df157ea6983cefad705be86b45e",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "acf29abea4099c82a1e357f05a75710df9e10903924a08ffbc6263bd97b5708e": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "68f81035dff320c9a8d8c01e4b8dd64ac182582fcd63f91fe5c4c3fe23c72fad",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "46a126bdc5e3a509f340faed48cd9773704eb286b1651864f57599046778d4e2": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "8087b6b9e46d1ee5fa2434ea7d9f3ca4aa7d8ea172eb16b5f9acf37e98352fd7",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "ca9795b5bfc95a85576cb79884ba2e2273de8ea3ed6fc4c19a4c749579b849f4": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "4d64b24cbb984a2b40fe9a518335e445916c0bd444303c84bb8bea105feece6a",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "5cab30bbfb38a643956bffd88dfd6a78132143379fc8ede0b0e698146e0ff2f9": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "cd2c9a5e1b51714943dc562824fd452fef05ca1285542728e493022890510af7",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "80de3e8391971749cec344ffe3bf087dba7cb3f1e557ab07c5c4533fc0a86990": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "90fe4c44ea02aedf6a749f6b7cbf36ff55506f8594e9b9a2bbd4603564a28233",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "a8e7294d73f38ed93a81bc4abc8afeaec226aa56de37f321227f81e80be20ee3": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "7bb0f6604e11568477a1d1e2d039cd4e6561985ea4db2909ed46dd4a97f886a5",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "512160b3316dd78bb1f534f3d4146407c10237c7fd1e579b7379f65bad2e4d5d": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "1f591986e20a0ef919e66cd6963e409b58bd6be40140b4dde70f1f3b99ef8903",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "c2179eda69e5cb0e60b7751fbe17ecbfed0b6ff18281634fd08a3df83d657c24": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "c7e7a003dbca3dddc87c47feacabe195568307050241c128c0ec335f46044673",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "297746a888583cdb860daf250f5ab38bffdcee3ef3e3166bbccae49b555e4d15": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "eb5595b589822c02ee8ff581fb8316f84408d6b7263045752943d66e5d9ce452",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "247214ee862658f6f7d440c2b91c13dd5c288312fad7aaff857fd5ccefc6a3e0": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "696577506cfc6021afceeaa2834e0672c87733a3a6e0875fc9c6d02547794de9",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "a3cbb958d3524695015af41ccd1bf2ee57798ebf91a471aa65c69a890f013026": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "df0e63c3918a1a13f3d68a0a308cb3eacf8909296d4e01746ec1f8a968edb9fc",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "9249dba890aee9690559a16ad19997b2956cedcceff27e2a83157a6648894498": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "159feed1bac600c0b9fd319f7127dba1a2212a29e0aece6dbfa0d70e48c0a537",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "2d18af2b36b0ec76dcc45a2022e7789afaac90c7a290fa0098d13e5e80505ad9": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "f6e375fe5467ac7785cd57b334a360feb91c860f6935c9f95fff31062af35d15",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "26e5d197b0dfde30fb957cbd26b624e8cac83de7b954f284475d71dd7684d0c1": {
+      "shape": [
+        24,
+        24,
+        24
+      ],
+      "effective": [
+        24,
+        24,
+        24
+      ],
+      "original_terms": 99,
+      "selected_terms": 99,
+      "field_degree": 24,
+      "status": "already_at_or_below_target",
+      "structure": "GF(2^24) isotope",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "update:41": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 396,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "verified_pairs": 576,
+      "interpolated_terms": 99,
+      "table_sha256": "b0f2b6cdb53db1f3a8c20e62db0baeb1b72b7d12dfd306ede7eab4960c40d4cf",
+      "observed_calls": 4096,
+      "observed_charged": 405504,
+      "mean_calls": 4.0,
+      "mean_charged": 396.0
+    },
+    "f10fc2733c0ebc2882b6d64b8d9b91f61bba4975c4a3f63e262aa6cfd6a3d11a": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 26,
+      "guarded": 0,
+      "stages": {
+        "key": 13,
+        "undo_key": 13
+      },
+      "sites": {
+        "altered:48": 26
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 4316,
+      "classical_calls": 0,
+      "unconditional_per_shot": 26,
+      "table_sha256": "670cad652bab223f32996cd382ac7f508f37c979c9766ff5a54775b97abcf9b8",
+      "observed_calls": 26624,
+      "observed_charged": 4419584,
+      "mean_calls": 26.0,
+      "mean_charged": 4316.0
+    },
+    "d919d1747898b96357b604ff48b5ccd46dedaf08cd36f0018a5afa1be6cffe91": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "e962afd7fd6ce234898d3283876a7c86646bb7b40c96dec866a01b05d588ad9b",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "b08826227236425040d2c6aaff27fa3bedc82d9aeae1b5af664b1f1f8c54c502": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "fbed3dfa5154f7770877698297a93628ffaf12ce6f136d0365041eb7f3d6cd46",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "9cfa7229e44af0024888e72bcea004630b113378963f71d5d137b56818c0bfcb": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "af74e0a0e2ed13f18800acddd168ed0c13e7cef4a6ef40acedae9219d622b907",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "1e5b0d9cf395ef945868a988fb6282304629a9875babb8813f1538521c47c467": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "b480c9deb2bc0f9b6781ca658d1a54eb571fad0a06fec7702c30945c450f60e6",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "86a64d98e5b4b0386677c3ea2b761a7b36e2ef9f6958a5287c225a841a2857cf": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "393a06acec57ebbf6c7d30141d807bd4203273abc9ea9d8b9207c5f4b250d3db",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "a7457ae3fff65fbab59c6ec914ba2d8521157bc523c59c8a2d8bccfad23ca88b": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "f04c23e7f954dd0949b21b32be6d4871e97f0f5b924ddd4ecf5be46c4e8a34b6",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "abd3baa080dce4ff1ec4d3f75cd97851452e2541b2df5f2b716c9081ca6e2e5f": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "ed781579e30ab1e8afe85f0c7a791c3584f8457b1dba3a7a692a7e4f45218f2e",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "afcd551ee867d647998c48a417526afce44ec7b64af99a1d921d1aa362506fa4": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "71b0d83714b2378a36af749c3e74c7e8bb45f60a32fcfa3bce245c1a409af65b",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "664e7811ccc2b7ba5aa40073ac6c4c440a1f8a2d2dbd693e0f30bd622cd29fa3": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "fd426f43dbdad2bf832ab5875bcef9fc0d544ef5dd1bb12b566294dc9e051a27",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "d1c7165c07d9785e28f4b87222a5325ed6592be5d063544b9e8e2d90aad8ef19": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "ddc5f52c96ce04d7f26d2a6abdd9fa15d9d723675ca2d7e0ee838ddece23cb2d",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "73d06d92017ffe0d4efa16af22ede6cc3068a85ba9af596c833ba7f350cf3376": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "576f1effd4a9b6eef92a1af924b608d63313ffc035562bdeed440039c56984ad",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "643a9d0fa2a2947b584747e5285cabbcc45597916c777f02663b67dd24e50a4c": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "5c1087218287accda96086dca4b2bd6da562b1a4dcacbf7c35cac41524dd100b",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "2780cb29ba0860c263ffe2689cf823c872fb0c1f6c2da1699e6ef8ee46d745a0": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "c27d7fe2364a72d16ae66eaa9df35b1e61e7d9a605fd01a110a15e6a25892218",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "129498634f7e0ff682f42be2b004647fa99a8ee1d57ab5c5cab4a789a46bf4c9": {
+      "shape": [
+        24,
+        24,
+        24
+      ],
+      "effective": [
+        24,
+        24,
+        24
+      ],
+      "original_terms": 99,
+      "selected_terms": 99,
+      "field_degree": 24,
+      "status": "already_at_or_below_target",
+      "structure": "GF(2^24) isotope",
+      "basis_pairs": 576,
+      "calls": 4,
+      "guarded": 0,
+      "stages": {
+        "key": 2,
+        "undo_key": 2
+      },
+      "sites": {
+        "update:41": 4
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 396,
+      "classical_calls": 0,
+      "unconditional_per_shot": 4,
+      "verified_pairs": 576,
+      "interpolated_terms": 99,
+      "table_sha256": "1e52d44df1f7bd676104f3de4569ace0b1a855d0e987ec0b2bc85b9b054f7bd0",
+      "observed_calls": 4096,
+      "observed_charged": 405504,
+      "mean_calls": 4.0,
+      "mean_charged": 396.0
+    },
+    "b6e3e1fde58e08b80fbb45e298540d429d8065def133d1498e984d6c4399a7a9": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 28,
+      "guarded": 0,
+      "stages": {
+        "key": 14,
+        "undo_key": 14
+      },
+      "sites": {
+        "altered:48": 28
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 4648,
+      "classical_calls": 0,
+      "unconditional_per_shot": 28,
+      "table_sha256": "bc558b3218a37be2661e47ceee31098e42cd509a844ed4bf87b23930d5fb30f4",
+      "observed_calls": 28672,
+      "observed_charged": 4759552,
+      "mean_calls": 28.0,
+      "mean_charged": 4648.0
+    },
+    "f9a399c6b43ff0bae9188b6d795cae93a224dc00bb888e808a5431f074b81732": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "5ca7397d6a718403bff9ea3d6b5d1153e75c6e92d498c65eb393e8e7e864b373",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "43e78e1446958f64ce6a504b6b7810c7e849ccb687b8b34ad7a8e41565e4b7e7": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "c6de6533231fbdb67da78e47d4e2c9d74635123d7e2c7e8da16c40238771f288",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "c27c409691654a81d137c3d3cc08633cc512b371c9ed28d79dc49840be394b06": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "a5b99e8e7b6c048005fe39a6002a09d6856738a8124243f421afa45a130e9878",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "f5df2b58bec15963ff88958e79f3e48405d119b22beac46d413ae4e64d3c13ff": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "80c00eb31ba0c865a7dbfe6f0069820d5cca737b7615b5119739d07d9379dfe0",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "5412b281718a49098ef19dcde2fb9a33339af379b417fbdccf02a4de39062c10": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "c1d4185d697564e2b03cd5c29b7cfff91bad3043b173b9f6b260baa62028a850",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "7fbb7b6843996063b8a112dc9b52339de52103dcc6457918273d673fbd99ca7c": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "e07fe7e0aa0b3c048b911ee08a0b2aa5ae1fe59f6d5fa61a5b200b86918da770",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "e746a39934ad1ed34ac1ff9c822da3d2039484bc38d8567eff9691443265ef58": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "34dd63fb6f66705929ba7c0603181a7cf7ffee5df6b8b624f96e5d93df2c7b41",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "b30a575c7939340fff0619b6ab44b067f46822395afe93efee07f54277cc572e": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "85ac451ec81006bb8830d66d39f384183fb4583c847d45d4fd08677b3f261336",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "30f5f59d025675bad5230603f1adea0785c7bb1e76b6c5ea5ee010f6bc05da40": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "8c197db577e727f980c6345531555d894e1b4aa97c7c991f380caac42c6d457e",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "f41f04d4b9e5970303614066d784b6418ad5eef1d2c1a66bf325a9e6ff92e0ff": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "e59c1f05651dace7886e5451696a8fbc45377689dc522fe520181c2cfaf45082",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "ea6dbf89a185c652f556cb8dd5428401f88ebc31c36f47def3d3b4d59859d158": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "a156b790a958ee7211a5208486767bbbc128a0c5be5e04f01dcdf9f90d959138",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "c42922b5f1e678024c0d2da673789e232d7840796177043311e552047eaddf4b": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "b6b4afceaa7066b96bd542bb0a61ae299a6a86e532aeccf45e115714d1bf9544",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "2c1f84ddeab5313c19eb54484acc3795b881dbe8d9f43a1a8f50141eb0e20669": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "5d38f8dc0cbb21b702d029f116eb161b691870b8b3d5c67c6467d873432345a0",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "235c9bacf4ff298c7ce3df424cef9cd56f2c333364fa51eb4b2776c276325130": {
+      "shape": [
+        24,
+        24,
+        48
+      ],
+      "effective": [
+        24,
+        24,
+        48
+      ],
+      "original_terms": 166,
+      "selected_terms": 166,
+      "status": "unsupported_effective_shape",
+      "structure": "aligned Wronskian pair",
+      "basis_pairs": 576,
+      "calls": 2,
+      "guarded": 0,
+      "stages": {
+        "key": 1,
+        "undo_key": 1
+      },
+      "sites": {
+        "altered:48": 2
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 332,
+      "classical_calls": 0,
+      "unconditional_per_shot": 2,
+      "table_sha256": "349e3865012a834ee6f001b7fab43916968b46b7d24faefaf31ab7acd1c639f1",
+      "observed_calls": 2048,
+      "observed_charged": 339968,
+      "mean_calls": 2.0,
+      "mean_charged": 332.0
+    },
+    "e148530c89df6454ce7313af44d43b3d56c6e98dc7219be5ab504d51eda05f4a": {
+      "shape": [
+        48,
+        48,
+        24
+      ],
+      "effective": [
+        48,
+        48,
+        24
+      ],
+      "original_terms": 153,
+      "selected_terms": 153,
+      "status": "unsupported_effective_shape",
+      "structure": "terminal derivative jet",
+      "basis_pairs": 2304,
+      "calls": 8,
+      "guarded": 0,
+      "stages": {
+        "convert": 8
+      },
+      "sites": {
+        "prefix:16": 8
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 1224,
+      "classical_calls": 0,
+      "unconditional_per_shot": 8,
+      "table_sha256": "33d8f838c5f5f253ad443e756582de93977ad506384385fe3cbfbd0e2381cf68",
+      "observed_calls": 8192,
+      "observed_charged": 1253376,
+      "mean_calls": 8.0,
+      "mean_charged": 1224.0
+    },
+    "1d771cfe3db12455fdc55ece2492cba62a03150c11deb8ee3bae4c016e2c0cca": {
+      "shape": [
+        4,
+        4,
+        4
+      ],
+      "effective": [
+        4,
+        4,
+        4
+      ],
+      "original_terms": 9,
+      "selected_terms": 9,
+      "field_degree": 4,
+      "status": "already_at_or_below_target",
+      "structure": "GF(2^4) isotope",
+      "basis_pairs": 16,
+      "calls": 44,
+      "guarded": 44,
+      "stages": {
+        "undo_convert": 26,
+        "undo_key": 18
+      },
+      "sites": {
+        "fixed_inverse_trace12:65": 44
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 396,
+      "classical_calls": 0,
+      "unconditional_per_shot": 0,
+      "verified_pairs": 16,
+      "interpolated_terms": 9,
+      "table_sha256": "ca0e2705feba6d13f8c20f4e444a5ea8edb0a263f8bc0672765342eb1f9bc21b",
+      "observed_calls": 42999,
+      "observed_charged": 386991,
+      "mean_calls": 41.9912109375,
+      "mean_charged": 377.9208984375
+    },
+    "162cac63b6ec5dadde36d1b15ea4cde922f57f5555a404200c6cc9ce1cf3a727": {
+      "shape": [
+        12,
+        12,
+        12
+      ],
+      "effective": [
+        12,
+        12,
+        12
+      ],
+      "original_terms": 42,
+      "selected_terms": 42,
+      "status": "rejected",
+      "reason": "Frobenius test",
+      "structure": "dual numbers over GF(64)",
+      "basis_pairs": 144,
+      "calls": 6,
+      "guarded": 6,
+      "stages": {
+        "undo_key": 6
+      },
+      "sites": {
+        "phase_inverse_trace_twelve:49": 6
+      },
+      "additional_helpers": 0,
+      "static_saving": 0,
+      "static_charged": 252,
+      "classical_calls": 0,
+      "unconditional_per_shot": 0,
+      "table_sha256": "f7effd5de97bac1236fb765fa386afee043fc0fe107ebf37b86d0a3e29ea0e48",
+      "observed_calls": 2048,
+      "observed_charged": 86016,
+      "mean_calls": 2.0,
+      "mean_charged": 84.0
+    }
+  },
+  "diagnostic": {
+    "shots": 1024,
+    "seed": 224031,
+    "simulation_seed": 224032,
+    "probe_matches_control": true,
+    "phase_mismatches": 0,
+    "mean_charged": 333295.93359375
+  },
+  "mean_tensor_charges_by_stage": {
+    "key": 89859.0,
+    "convert": 43554.0,
+    "undo_convert": 46394.9384765625,
+    "undo_key": 101567.982421875
+  },
+  "unique_tables": 110,
+  "charged_static": 281562,
+  "joint": [
+    {
+      "hash": "61e5908dbe758b5797df56f3af83ec7fc071aebd745cbdceb8efe6391b7a5894",
+      "shape": [
+        12,
+        12,
+        12
+      ],
+      "incumbent": 42,
+      "nnz": 363,
+      "bco_nnz": 267,
+      "sge": 142,
+      "fgs": 42,
+      "extended_rank": 42
+    },
+    {
+      "hash": "573ad72e16dc8bacdb9b3d4b5dcf1d5a41ce58379c23a8f1441cd1de348a11e8",
+      "shape": [
+        12,
+        24,
+        24
+      ],
+      "incumbent": 84,
+      "nnz": 726,
+      "bco_nnz": 534,
+      "sge": 269,
+      "fgs": 84,
+      "extended_rank": 84
+    }
+  ],
+  "control_kmx_sha256": "d0bd900601e3507ba9c98654a5eee4c75b2192046b7164b5e934e9198571a0e3",
+  "control": {
+    "Q": 889,
+    "static_Q2T": 263717472564,
+    "inherited": {
+      "default": {
+        "mean_Q2T": 263364999655.19345,
+        "R": 1.2055843238398525,
+        "cost": 317508715032.3894,
+        "conditional_mean_gate_ceiling": {
+          "34": 309849.0390658705,
+          "35": 284042.13717655913,
+          "35.2036": 279142.3122874504,
+          "36.40106": 252490.36679235275
+        }
+      },
+      "paired_seed_218008": {
+        "mean_Q2T": 263365129209.1808,
+        "R": 1.1912604648115832,
+        "cost": 313736466236.89136,
+        "conditional_mean_gate_ceiling": {
+          "34": 313574.7011580194,
+          "35": 287457.4939781876,
+          "35.2036": 282498.7530056127,
+          "36.40106": 255526.3413140974
+        }
+      }
+    }
+  }
+}
