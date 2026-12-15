@@ -90,3 +90,18 @@ class Validation(unittest.TestCase):
                     self.assertEqual(tuple(x),y)
                     self.assertEqual((list(flags),d,l),state[:3])
                     self.assertEqual(block_inverse(f,y,flags),s)
+
+    def test_conjugation(self):
+        from src.dqi.v227_suffix import chain
+        f=GF(2,7)
+        for s in product(range(4),repeat=5):
+            for sticky in (False,True):
+                for k in (2,4):
+                    x=list(s)
+                    flags,d,l,_=encode(f,x,stick=sticky)
+                    self.assertEqual(chain(f,s,k,sticky)[0],(tuple(x),tuple(flags),d,l))
+        for k in (2,4,8,16):
+            for s in ((0,)*18,(3,0,1,7,9,8)*3):
+                x=list(s)
+                flags,d,l,_=encode(F,x,stick=True)
+                self.assertEqual(chain(F,s,k,True,True)[0],(tuple(x),tuple(flags),d,l))

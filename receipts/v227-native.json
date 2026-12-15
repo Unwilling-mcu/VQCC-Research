@@ -1,0 +1,122 @@
+[
+  {
+    "n": 8,
+    "qubits": 96,
+    "forward": {
+      "Z": 1,
+      "CX": 20156,
+      "CCX": 462
+    },
+    "roundtrip": {
+      "Z": 1,
+      "CX": 40312,
+      "CCX": 924
+    },
+    "seeds": [
+      227041,
+      227042
+    ],
+    "cases_per_seed": 128,
+    "phase_and_restoration": true
+  },
+  {
+    "n": 16,
+    "qubits": 192,
+    "forward": {
+      "Z": 1,
+      "CX": 156826,
+      "CCX": 2058
+    },
+    "roundtrip": {
+      "Z": 1,
+      "CX": 313652,
+      "CCX": 4116
+    },
+    "seeds": [
+      227041,
+      227042
+    ],
+    "cases_per_seed": 128,
+    "phase_and_restoration": true
+  },
+  {
+    "n": 24,
+    "qubits": 288,
+    "forward": {
+      "Z": 1,
+      "CX": 448676,
+      "CCX": 4620
+    },
+    "roundtrip": {
+      "Z": 1,
+      "CX": 897352,
+      "CCX": 9240
+    },
+    "seeds": [
+      227041,
+      227042
+    ],
+    "cases_per_seed": 128,
+    "phase_and_restoration": true
+  },
+  {
+    "n": 35,
+    "qubits": 420,
+    "forward": {
+      "Z": 1,
+      "CX": 1161014,
+      "CCX": 8568
+    },
+    "roundtrip": {
+      "Z": 1,
+      "CX": 2322028,
+      "CCX": 17136
+    },
+    "seeds": [
+      227041,
+      227042
+    ],
+    "cases_per_seed": 128,
+    "phase_and_restoration": true
+  },
+  {
+    "n": 48,
+    "qubits": 576,
+    "forward": {
+      "Z": 1,
+      "CX": 2453098,
+      "CCX": 14574
+    },
+    "roundtrip": {
+      "Z": 1,
+      "CX": 4906196,
+      "CCX": 29148
+    },
+    "seeds": [
+      227041,
+      227042
+    ],
+    "cases_per_seed": 128,
+    "phase_and_restoration": true
+  },
+  {
+    "n": 70,
+    "qubits": 840,
+    "forward": {
+      "Z": 1,
+      "CX": 5784000,
+      "CCX": 25368
+    },
+    "roundtrip": {
+      "Z": 1,
+      "CX": 11568000,
+      "CCX": 50736
+    },
+    "seeds": [
+      227041,
+      227042
+    ],
+    "cases_per_seed": 128,
+    "phase_and_restoration": true
+  }
+]
