@@ -1,0 +1,60 @@
+{
+  "protected": "V222 Kaggle version 251, owner-confirmed",
+  "archive": {
+    "members": {
+      "dfthcsos/angle_k_0.kmb": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+      "dfthcsos/angle_k_1.kmb": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+      "dfthcsos/angle_k_10.kmb": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+      "dfthcsos/angle_k_11.kmb": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+      "dfthcsos/angle_k_12.kmb": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+      "dfthcsos/angle_k_13.kmb": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+      "dfthcsos/angle_k_14.kmb": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+      "dfthcsos/angle_k_2.kmb": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+      "dfthcsos/angle_k_3.kmb": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+      "dfthcsos/angle_k_4.kmb": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+      "dfthcsos/angle_k_5.kmb": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+      "dfthcsos/angle_k_6.kmb": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+      "dfthcsos/angle_k_7.kmb": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+      "dfthcsos/angle_k_8.kmb": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+      "dfthcsos/angle_k_9.kmb": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+      "dfthcsos/submission.npz": "29874860b2c1f10fdc15852c5be38464c5ee863e0f0c884b8b7929bfa7cc95f1",
+      "dqi.kmb": "3fb3bafb43fe78f55c2d3f8b8ca996dd20738f177992cef3fca227b481ffcc0f",
+      "invsqrt.kmb": "19ac00a3612d1d20489b842bd9b4796d2a7f8e174d67fe924612db7b58aca7e1"
+    },
+    "sha256": "e1808177bbd65e0a217ca2da65b3fdb9c43e68737184a76cef7173c57a1b8706"
+  },
+  "costs": {
+    "dfthcsos": 244111283.61454204,
+    "dqi": 306423123329.58777,
+    "invsqrt": 60127.786384860774
+  },
+  "local": 33.5806291018148,
+  "public": 33.63194,
+  "organizer_pins_match": true,
+  "hypothetical_12_8_4": 36.579520538281486,
+  "parent_only": {
+    "default": {
+      "R": 1.2055843238398525,
+      "Q": 889,
+      "conditional_local_mean_gates": {
+        "34": 309849.0390658705,
+        "34.5": 296571.640507748,
+        "35": 284042.13717655913,
+        "35.2036": 279142.3122874504,
+        "36.40106": 252490.36679235275
+      }
+    },
+    "paired_seed_218008": {
+      "R": 1.1912604648115832,
+      "Q": 889,
+      "conditional_local_mean_gates": {
+        "34": 313574.7011580194,
+        "34.5": 300137.65356358077,
+        "35": 287457.4939781876,
+        "35.2036": 282498.7530056127,
+        "36.40106": 255526.3413140974
+      }
+    }
+  },
+  "new_score": null
+}

@@ -1,0 +1,59 @@
+{
+  "status": "CLASSICAL_SCREEN_ONLY",
+  "seed": 225019,
+  "rows": [
+    {
+      "cutoff": 2,
+      "cases": 52,
+      "full_weight_cases": 17,
+      "mean_forward_products": 2562.705882352941,
+      "mean_schoolbook_products": 9800.70588235294,
+      "mean_inversions": 35.0,
+      "max_matrix_words": 140,
+      "optimistic_double_pass_ccx": 215267.29411764705
+    },
+    {
+      "cutoff": 4,
+      "cases": 52,
+      "full_weight_cases": 17,
+      "mean_forward_products": 2552.705882352941,
+      "mean_schoolbook_products": 9786.70588235294,
+      "mean_inversions": 35.0,
+      "max_matrix_words": 140,
+      "optimistic_double_pass_ccx": 214427.29411764705
+    },
+    {
+      "cutoff": 8,
+      "cases": 52,
+      "full_weight_cases": 17,
+      "mean_forward_products": 2405.705882352941,
+      "mean_schoolbook_products": 9574.70588235294,
+      "mean_inversions": 35.0,
+      "max_matrix_words": 140,
+      "optimistic_double_pass_ccx": 202079.29411764705
+    },
+    {
+      "cutoff": 16,
+      "cases": 52,
+      "full_weight_cases": 17,
+      "mean_forward_products": 2401.705882352941,
+      "mean_schoolbook_products": 9248.70588235294,
+      "mean_inversions": 35.0,
+      "max_matrix_words": 140,
+      "optimistic_double_pass_ccx": 201743.29411764705
+    },
+    {
+      "cutoff": 70,
+      "cases": 52,
+      "full_weight_cases": 17,
+      "mean_forward_products": 5001.294117647059,
+      "mean_schoolbook_products": 6157.294117647059,
+      "mean_inversions": 35.0,
+      "max_matrix_words": 140,
+      "optimistic_double_pass_ccx": 420108.7058823529
+    }
+  ],
+  "native_verified": false,
+  "score": null,
+  "warning": "Adaptive trimmed lengths; inverse costs, phase scan, coherent routing and storage not included."
+}
