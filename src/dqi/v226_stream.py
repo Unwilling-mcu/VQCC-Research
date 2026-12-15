@@ -71,14 +71,14 @@ def invert(f,x,start,cost):
     cost['scales']+=2*(n-1)
 
 
-def encode(f,x,limit=None):
+def encode(f,x,limit=None,stick=False):
     # First residual divided by second. Denominator always a unit.
     # Label is the identity of the numerator row, resolving equal shifted weights.
     flags=[]
     cost=Counter()
     delta,label=-1,0
     for i in range(len(x) if limit is None else limit):
-        flip=bool(x[i] and (delta<0 or (delta==0 and not label)))
+        flip=bool(x[i] and (delta<0 or (delta==0 and not label and not stick)))
         flags.append(flip)
         if flip:
             invert(f,x,i,cost)
@@ -86,19 +86,24 @@ def encode(f,x,limit=None):
             label^=1
         # Drop the discrepancy by advancing the public cursor. Its old cell is q.
         delta-=1
+    if stick:
+        cost["stick"]=1
     return flags,delta,label,cost
 
 
 def restore(f,x,state):
-    flags,delta,label,_=state
+    flags,delta,label,settings=state
     cost=Counter()
+    stick=settings["stick"]
+    if stick:
+        cost["stick"]=1
     for i in reversed(range(len(flags))):
         delta+=1
         if flags[i]:
             delta=-delta
             label^=1
             invert(f,x,i,cost)
-        bit=bool(x[i] and (delta<0 or (delta==0 and not label)))
+        bit=bool(x[i] and (delta<0 or (delta==0 and not label and not stick)))
         flags[i]^=bit
     assert not any(flags) and (delta,label)==(-1,0)
     return cost
@@ -107,7 +112,7 @@ def restore(f,x,state):
 def pull_row(f,x,state,second=False):
     # Replay only a covector. The elementary matrix in the reordered coordinates
     # is [[1,q],[0,z]] P. A cyclic shift with a clean top word realizes z.
-    flags,delta,label,_=state
+    flags,delta,label,settings=state
     bottom=(delta>0 or (delta==0 and label)) ^ second
     u,v=((),(1,)) if bottom else ((1,),())
     for i in reversed(range(len(flags))):
@@ -148,3 +153,40 @@ def phase(f,row,masks):
             if d:
                 sign^=(mask&f.mul(evaluate(f,b,y),f.inv(f.mul(d,d)))).bit_count()&1
     return sign
+
+
+def covector(f,x,state):
+    """Compute and uncompute both polynomial outputs on fixed cyclic buffers."""
+    flags,delta,label,_=state
+    n=len(x)
+    bottom=bool(delta>0 or (delta==0 and label))
+    u,v=[0]*(n+1),[0]*(n+1)
+    (v if bottom else u)[0]=1
+    def shear(q):
+        for j in range(n+1):
+            v[j]^=f.mul(q,u[j])
+    for i in reversed(range(n)):
+        assert not v[-1]
+        v.insert(0,v.pop())
+        shear(x[i])
+        if flags[i]:
+            u,v=v,u
+    yield trim(u),trim(v)
+    for i in range(n):
+        if flags[i]:
+            u,v=v,u
+        shear(x[i])
+        v.append(v.pop(0))
+    (v if bottom else u)[0]^=1
+    assert not any(u+v)
+
+
+def missing(f,x,state,g):
+    """Apply the second row to (g,0) modulo z^m by streaming factors."""
+    w=len(g)
+    lhs,rhs=tuple(g),()
+    for i,flip in enumerate(state[0]):
+        if flip:
+            lhs,rhs=rhs,lhs
+        lhs,rhs=add(lhs,school(f,(x[i],),rhs)),((0,)+rhs)[:w]
+    return trim(rhs)
