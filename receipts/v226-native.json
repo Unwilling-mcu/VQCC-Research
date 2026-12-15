@@ -1,0 +1,30 @@
+[
+  {
+    "words": 35,
+    "degree": 18,
+    "split": false,
+    "roundtrip_ccx": 38556,
+    "qubits": 636,
+    "windows": 34,
+    "seeds": [
+      226071,
+      226072
+    ],
+    "per_seed": 256,
+    "phase_and_restoration": true
+  },
+  {
+    "words": 35,
+    "degree": 18,
+    "split": true,
+    "roundtrip_ccx": 12348,
+    "qubits": 636,
+    "windows": 34,
+    "seeds": [
+      226071,
+      226072
+    ],
+    "per_seed": 256,
+    "phase_and_restoration": true
+  }
+]

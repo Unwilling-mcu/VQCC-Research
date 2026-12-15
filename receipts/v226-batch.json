@@ -1,0 +1,11 @@
+{
+  "seed": 226001,
+  "shots": 64,
+  "midpoint": 35,
+  "restored": true,
+  "payload_and_controls": 1759,
+  "forward_inverse_lower_shear_schedule": 202860,
+  "partial_Q2T": 627665271660,
+  "swaps_and_head_scaling_included": false,
+  "status": "REJECT_DELAYED"
+}

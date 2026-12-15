@@ -1,0 +1,9 @@
+{
+  "cube_bits": 16,
+  "max_input": 131071,
+  "tolerance_sum": 397595437665606,
+  "minimum_modular_distance": 1931769235643057,
+  "minimum_general_rotations": 65535,
+  "required_t_per_rotation_to_tie": 0.16681658346299555,
+  "status": "REJECT_AFFINE_PARITY_PHASE"
+}

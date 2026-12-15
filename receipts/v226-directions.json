@@ -1,0 +1,36 @@
+{
+  "status": "REJECT_THIS_BANK",
+  "layout": [
+    8,
+    118
+  ],
+  "new_quantized_atoms": 92,
+  "threshold": 0.02,
+  "history": [
+    {
+      "atoms": 852,
+      "address_bits": 10,
+      "unconstrained_error": 0.10145457399840528
+    },
+    {
+      "atoms": 875,
+      "address_bits": 10,
+      "unconstrained_error": 0.07481554402464206
+    },
+    {
+      "atoms": 898,
+      "address_bits": 10,
+      "unconstrained_error": 0.0630049938896461
+    },
+    {
+      "atoms": 921,
+      "address_bits": 10,
+      "unconstrained_error": 0.05592392369394594
+    },
+    {
+      "atoms": 944,
+      "address_bits": 10,
+      "unconstrained_error": 0.05149559751702081
+    }
+  ]
+}
