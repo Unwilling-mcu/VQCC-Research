@@ -1,0 +1,26 @@
+{
+  "status": "PRESERVE_V222",
+  "parent": "2cd2127a363e3eac042c7f86d279b5b20b1112fc",
+  "tests_passed": 61,
+  "baseline_matched": true,
+  "measured_full_candidate": null,
+  "official_holdout": null,
+  "new_score": null,
+  "submission_generated": false,
+  "oracle_with_control_scan_convert_Q2T": 349302123975.0,
+  "source_sha256": {
+    "confluent_ext.py": "5a8a1bc7b721024c5f83080425d3dd839931f78ba653d852430c758d3fb7d738",
+    "reciprocal_scalar_handoffs.py": "cac8c30e6bc04d5f367221185107f863aad968983dfc95e09c80a3d2ff940dc0"
+  },
+  "receipt_sha256": {
+    "v227-campaign.json": "d768d27645927ecf7738664baea1a249d8b7e39c1f12d563dc521b1449e5c10c",
+    "v227-fixed.json": "b49da6e1f2a7a4000a4c26ad1e47c3d1c710f726227fb3fda66e1ac541cd3d5d",
+    "v227-initial.json": "6dac82337768b9aecd6eef8b10414f57321ef6b193ffbeda32612dad1b0f42e0",
+    "v227-native.json": "f9272f4cc772ddf5bed5427af575fa3a372863e91003f773ed2aceeadf265a03",
+    "v227-patterns.json": "ecc8d9eed326501600079d8407fd3301376d713b523cdc1b8c9cb4272c812bce",
+    "v227-plans.json": "3e42a9383581d37bacb7a98de1c617939cd40f0ca16a9b838f004a601418d750",
+    "v227-public.json": "8e2772d84edde1525a4e2e297686bd0e5bad2c22863c1a104802eae8e187fd93",
+    "v227-shared.json": "ef3fd7a2acb68b25923c2ac1b057b2bf13a721bc3e6799adc1067756b152f49b",
+    "v227-tree.json": "0b45d82fbb4afd469e6e62fb4e244a007b80d37ceaf3dccc3621a5fc579297d0"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "public": [
+    {
+      "rank": 1,
+      "score": "36.40105"
+    },
+    {
+      "rank": 6,
+      "score": "35.20359"
+    },
+    {
+      "rank": 1237,
+      "score": "33.63194"
+    }
+  ],
+  "registry_minima_only": [
+    {
+      "task": "invsqrt",
+      "sha256": "339c232546dc31bb70d689ee07b884105f74f724380a2f524885ec743a977678",
+      "source_notebook_url": "https://www.kaggle.com/code/kalidenaiarys/vqcc-33-63554-lb-seven-controls-dqi-audit",
+      "source_notebook_version": "4",
+      "author": "Kaliden Aiarys",
+      "local_task_score": "60094.02180711832",
+      "local_score_tier": "local official verifier, default salt",
+      "licence": "Apache-2.0",
+      "source_kind": "unclassified",
+      "generator_ref": "",
+      "rebuild": ""
+    },
+    {
+      "task": "dqi",
+      "sha256": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+      "source_notebook_url": "https://www.kaggle.com/code/atakanaldemir/qcc-cost-surface-and-phase-checks",
+      "source_notebook_version": "24",
+      "author": "Atakan Aldemir",
+      "local_task_score": "305001512320.1086",
+      "local_score_tier": "local official verifier, default salt",
+      "licence": "Apache-2.0",
+      "source_kind": "unclassified",
+      "generator_ref": "",
+      "rebuild": ""
+    },
+    {
+      "task": "chemistry",
+      "sha256": "2aab1f54d0af5f618bafaba0b1976b8a30bc3baaf951af41a7c6169a22e109da",
+      "source_notebook_url": "https://www.kaggle.com/code/kozykappa/vqcc-33-63898-lb-l1-kink-refinement-6-83e-11",
+      "source_notebook_version": "31",
+      "author": "Kydyrbek Kozykorpesh",
+      "local_task_score": "244110463.54135984",
+      "local_score_tier": "local official verifier, default salt",
+      "licence": "Apache-2.0",
+      "source_kind": "unclassified",
+      "generator_ref": "",
+      "rebuild": ""
+    }
+  ],
+  "entries": 981,
+  "sources": {
+    "board": {
+      "url": "https://www.kaggle.com/api/i/competitions.LeaderboardService/GetLeaderboard?competitionId=161954",
+      "sha256": "4999601dbafacfa6a7a6bf05622f6aa4f5ec5e6a4b88bc7fa1201ff3a28e8474",
+      "utc": "2026-12-15T17:11:26.116304+00:00"
+    },
+    "manifest": {
+      "url": "https://api.kaggle.com/v1/datasets/download/manwithacat/vqcc-apache-public-picks/manifest.csv?datasetVersionNumber=33",
+      "sha256": "4b12a273d57b61f127e63c032c86b6d3c2e40608003b3b35a27abcea920ca888",
+      "utc": "2026-12-15T17:12:31.684965+00:00"
+    },
+    "generators": {
+      "url": "https://www.kaggle.com/api/v1/datasets/view/manwithacat/vqcc-own-circuit-generators",
+      "sha256": "fe4833055edf6cf15e49067d0906aa6a406c0038aa49a0524859f0db35dde55d",
+      "utc": "2026-12-15T17:05:45.240850+00:00"
+    },
+    "other": {
+      "url": "https://api.github.com/repos/Acceleratorer/quantum-circuit-compilation-clean/commits/main",
+      "sha256": "24d5a06e72d6b4348c571160c0e8c32e2973fbc3b36f4359e2e71e82c5437450",
+      "utc": "2026-12-15T17:05:47.467889+00:00"
+    }
+  },
+  "adopted": []
+}

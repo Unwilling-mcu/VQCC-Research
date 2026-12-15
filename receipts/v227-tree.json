@@ -1,0 +1,50 @@
+{
+  "minimum_partial_toffoli_equivalents": 4869,
+  "minimum_22_wire_cost": 107118,
+  "checked_through": 2097151,
+  "rows": [
+    {
+      "degree": 1,
+      "mandatory_splits": 7273,
+      "first_admissible_leaves": 7294,
+      "singleton_rotations_for_stopping_tree": 39478,
+      "and_only_cost_at_22": 160006
+    },
+    {
+      "degree": 2,
+      "mandatory_splits": 564,
+      "first_admissible_leaves": 585,
+      "singleton_rotations_for_stopping_tree": 4599,
+      "and_only_cost_at_22": 12408
+    },
+    {
+      "degree": 3,
+      "mandatory_splits": 123,
+      "first_admissible_leaves": 144,
+      "singleton_rotations_for_stopping_tree": 1343,
+      "and_only_cost_at_22": 2706
+    },
+    {
+      "degree": 4,
+      "mandatory_splits": 31,
+      "first_admissible_leaves": 52,
+      "singleton_rotations_for_stopping_tree": 528,
+      "and_only_cost_at_22": 682
+    },
+    {
+      "degree": 5,
+      "mandatory_splits": 15,
+      "first_admissible_leaves": 36,
+      "singleton_rotations_for_stopping_tree": 375,
+      "and_only_cost_at_22": 330
+    },
+    {
+      "degree": 6,
+      "mandatory_splits": 0,
+      "first_admissible_leaves": 21,
+      "singleton_rotations_for_stopping_tree": 210,
+      "and_only_cost_at_22": 0
+    }
+  ],
+  "model": "Shared unary prefix flags with monomial phase leaves, one AND per internal split, free cleanup"
+}
