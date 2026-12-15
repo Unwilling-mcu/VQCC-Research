@@ -1,0 +1,40 @@
+{
+  "fused": {
+    "scalarT": 175,
+    "checks": 98304,
+    "scanClean": 32,
+    "minimumScanWidth": 884,
+    "projectedFullStatic": 901340,
+    "official": null
+  },
+  "invsqrt": {
+    "leaves": 969,
+    "byFreeBits": {
+      "0": 2,
+      "1": 109,
+      "2": 64,
+      "3": 66,
+      "4": 64,
+      "5": 63,
+      "6": 63,
+      "7": 63,
+      "8": 63,
+      "9": 63,
+      "10": 63,
+      "11": 63,
+      "12": 64,
+      "13": 63,
+      "14": 64,
+      "15": 32
+    },
+    "inputs": 3133452,
+    "peakRatio": 0.9878086037933826,
+    "worst": 2071396,
+    "gatedLinear": 7182,
+    "gatedQuadratic": 30752,
+    "nonCliffordTerms": 38900,
+    "optimisticCharged": 37934,
+    "widthTimesTLowerScreen": 834548,
+    "official": null
+  }
+}
