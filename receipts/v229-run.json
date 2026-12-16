@@ -1,0 +1,38 @@
+{
+  "parent": "44e6eadd58262df5bdef99090f72e1699b5c5f86",
+  "tests_passed": 89,
+  "tests_seconds": 15.351,
+  "v222_members_checked": 18,
+  "v222_zip": "e1808177bbd65e0a217ca2da65b3fdb9c43e68737184a76cef7173c57a1b8706",
+  "v228_audit_replay": "6a928f48909f12eba0dfbe64a445ae63a3a003ec1081b148550488c1af41ea4c",
+  "leaderboard": {
+    "observed_utc": "December 16 15:04",
+    "rank": 1336,
+    "public": 33.63194,
+    "sixth": 35.20359,
+    "first": 36.40105
+  },
+  "profiles": {
+    "v229_global": {
+      "seconds": 14.629877109000063,
+      "max_rss_kib": 33964,
+      "python": "3.13.5",
+      "numpy": "2.2.4"
+    },
+    "v229_quadratic_cut": {
+      "seconds": 16.460879765999834,
+      "max_rss_kib": 38276,
+      "python": "3.13.5",
+      "numpy": "2.2.4"
+    }
+  },
+  "files": {
+    "src/chemistry/v229_global.py": "d408a47d58c975d419262b621fa113fbecdff47d03a1a8a7c79009fa6c38d94f",
+    "src/chemistry/v229_quadratic_cut.py": "703ad0ccb37f861f99f0e43a280145620ce1da41c682c0e713a1936a0a2d1e2b",
+    "receipts/v229-cut.json": "35706139bfbf5d00eb597a3116ded080366aa81c712f19e974f88b351b220b80",
+    "receipts/v229-global.json": "19fec7a804a2c27758fed748b35b13508a12694f8b832cde087e7c0d6a1e7b6c"
+  },
+  "promoted": 0,
+  "new_score": null,
+  "verification": "V222 replay only. No new official chemistry run."
+}
