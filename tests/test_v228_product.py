@@ -17,3 +17,16 @@ class ProductSpace(unittest.TestCase):
         gates=list(windows(src,[0]*8,[0,0,0,1,0,1,0,0]))
         self.assertEqual(len(gates),1)
         self.assertEqual(screen(*gates[0])['floor'],1)
+
+    def test_individually_outside_span(self):
+        from src.chemistry.v228_pairs import support
+        from src.chemistry.v228_product_space import insert
+        x,y,z=[sum(1<<j for j in range(8) if j>>i&1) for i in range(3)]
+        piv={}
+        for a in (255,x,y,z):
+            insert(piv,a,0)
+        free=[v for v,_ in piv.values()]
+        insert(piv,(x^y)&z,1)
+        self.assertEqual(support(piv,free,[x]),0)
+        self.assertEqual(support(piv,free,[y]),0)
+        self.assertEqual(support(piv,free,[x,y]),1)

@@ -1,0 +1,96 @@
+{
+  "slots": [
+    {
+      "slot": 0,
+      "tests": 0,
+      "largest": 0,
+      "above_two": 0
+    },
+    {
+      "slot": 1,
+      "tests": 0,
+      "largest": 0,
+      "above_two": 0
+    },
+    {
+      "slot": 2,
+      "tests": 948,
+      "largest": 2,
+      "above_two": 0
+    },
+    {
+      "slot": 3,
+      "tests": 908,
+      "largest": 2,
+      "above_two": 0
+    },
+    {
+      "slot": 4,
+      "tests": 948,
+      "largest": 2,
+      "above_two": 0
+    },
+    {
+      "slot": 5,
+      "tests": 228,
+      "largest": 2,
+      "above_two": 0
+    },
+    {
+      "slot": 6,
+      "tests": 948,
+      "largest": 2,
+      "above_two": 0
+    },
+    {
+      "slot": 7,
+      "tests": 236,
+      "largest": 2,
+      "above_two": 0
+    },
+    {
+      "slot": 8,
+      "tests": 948,
+      "largest": 2,
+      "above_two": 0
+    },
+    {
+      "slot": 9,
+      "tests": 908,
+      "largest": 2,
+      "above_two": 0
+    },
+    {
+      "slot": 10,
+      "tests": 916,
+      "largest": 2,
+      "above_two": 0
+    },
+    {
+      "slot": 11,
+      "tests": 0,
+      "largest": 0,
+      "above_two": 0
+    },
+    {
+      "slot": 12,
+      "tests": 948,
+      "largest": 2,
+      "above_two": 0
+    },
+    {
+      "slot": 13,
+      "tests": 916,
+      "largest": 2,
+      "above_two": 0
+    },
+    {
+      "slot": 14,
+      "tests": 916,
+      "largest": 2,
+      "above_two": 0
+    }
+  ],
+  "pairs": 9768,
+  "support_above_two": 0
+}
