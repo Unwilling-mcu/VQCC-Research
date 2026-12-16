@@ -1,0 +1,1182 @@
+{
+  "npz_sha256": "29874860b2c1f10fdc15852c5be38464c5ee863e0f0c884b8b7929bfa7cc95f1",
+  "rows": 1219,
+  "inactive": 2315,
+  "total_angles": 91425,
+  "vector_max_abs_drift": 7.771561172376096e-16,
+  "original": {
+    "delta_ranks": [
+      35,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+    ],
+    "unique_deltas": [
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219
+    ],
+    "distinct_gray_columns": 5
+  },
+  "canonical": {
+    "delta_ranks": [
+      31,
+      31,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+    ],
+    "unique_deltas": [
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219
+    ],
+    "distinct_gray_columns": 2
+  },
+  "canonical_commuted": {
+    "delta_ranks": [
+      31,
+      31,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+    ],
+    "unique_deltas": [
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219,
+      1219
+    ],
+    "distinct_gray_columns": 2
+  },
+  "subtrees": {
+    "matches_possible_per_block": 4572,
+    "blocks": [
+      {
+        "columns": [
+          0,
+          1,
+          2,
+          22,
+          31,
+          33,
+          42,
+          56,
+          52,
+          54,
+          69,
+          58,
+          24,
+          32,
+          48,
+          51,
+          36,
+          65,
+          66,
+          73,
+          5,
+          11,
+          12,
+          13,
+          20,
+          14,
+          50,
+          68,
+          74,
+          21,
+          23,
+          34,
+          47,
+          43,
+          25,
+          44,
+          63,
+          64,
+          3,
+          4,
+          6,
+          7,
+          10,
+          46,
+          67,
+          53,
+          55,
+          70,
+          71,
+          9,
+          29,
+          30,
+          39,
+          35,
+          38,
+          49,
+          57,
+          8,
+          15,
+          16,
+          17,
+          18,
+          19,
+          26,
+          40,
+          41,
+          27,
+          28,
+          61,
+          62,
+          72,
+          37,
+          45,
+          60,
+          59
+        ],
+        "max_pair": 0,
+        "total_upper": 0
+      },
+      {
+        "columns": [
+          1,
+          2,
+          22,
+          31,
+          33,
+          42,
+          56,
+          52,
+          54,
+          69,
+          58,
+          24,
+          32,
+          48,
+          51,
+          36,
+          65,
+          66,
+          73,
+          5,
+          11,
+          12,
+          13,
+          20,
+          14,
+          50,
+          68,
+          74,
+          21,
+          23,
+          34,
+          47,
+          43,
+          25,
+          44,
+          63,
+          64
+        ],
+        "max_pair": 0,
+        "total_upper": 0
+      },
+      {
+        "columns": [
+          2,
+          22,
+          31,
+          33,
+          42,
+          56,
+          52,
+          54,
+          69,
+          58,
+          24,
+          32,
+          48,
+          51,
+          36,
+          65,
+          66,
+          73
+        ],
+        "max_pair": 1,
+        "total_upper": 8
+      },
+      {
+        "columns": [
+          3,
+          4,
+          6,
+          7,
+          10,
+          46,
+          67,
+          53,
+          55,
+          70,
+          71,
+          9,
+          29,
+          30,
+          39,
+          35,
+          38,
+          49,
+          57,
+          8,
+          15,
+          16,
+          17,
+          18,
+          19,
+          26,
+          40,
+          41,
+          27,
+          28,
+          61,
+          62,
+          72,
+          37,
+          45,
+          60,
+          59
+        ],
+        "max_pair": 0,
+        "total_upper": 0
+      },
+      {
+        "columns": [
+          4,
+          6,
+          7,
+          10,
+          46,
+          67,
+          53,
+          55,
+          70,
+          71,
+          9,
+          29,
+          30,
+          39,
+          35,
+          38,
+          49,
+          57
+        ],
+        "max_pair": 0,
+        "total_upper": 0
+      },
+      {
+        "columns": [
+          5,
+          11,
+          12,
+          13,
+          20,
+          14,
+          50,
+          68,
+          74,
+          21,
+          23,
+          34,
+          47,
+          43,
+          25,
+          44,
+          63,
+          64
+        ],
+        "max_pair": 4,
+        "total_upper": 51
+      },
+      {
+        "columns": [
+          6,
+          7,
+          10,
+          46,
+          67,
+          53,
+          55,
+          70,
+          71
+        ],
+        "max_pair": 5,
+        "total_upper": 85
+      },
+      {
+        "columns": [
+          8,
+          15,
+          16,
+          17,
+          18,
+          19,
+          26,
+          40,
+          41,
+          27,
+          28,
+          61,
+          62,
+          72,
+          37,
+          45,
+          60,
+          59
+        ],
+        "max_pair": 0,
+        "total_upper": 0
+      },
+      {
+        "columns": [
+          9,
+          29,
+          30,
+          39,
+          35,
+          38,
+          49,
+          57
+        ],
+        "max_pair": 3,
+        "total_upper": 24
+      },
+      {
+        "columns": [
+          11,
+          12,
+          13,
+          20,
+          14,
+          50,
+          68,
+          74
+        ],
+        "max_pair": 8,
+        "total_upper": 173
+      },
+      {
+        "columns": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          26,
+          40,
+          41
+        ],
+        "max_pair": 3,
+        "total_upper": 25
+      },
+      {
+        "columns": [
+          21,
+          23,
+          34,
+          47,
+          43,
+          25,
+          44,
+          63,
+          64
+        ],
+        "max_pair": 6,
+        "total_upper": 110
+      },
+      {
+        "columns": [
+          22,
+          31,
+          33,
+          42,
+          56,
+          52,
+          54,
+          69,
+          58
+        ],
+        "max_pair": 5,
+        "total_upper": 40
+      },
+      {
+        "columns": [
+          24,
+          32,
+          48,
+          51,
+          36,
+          65,
+          66,
+          73
+        ],
+        "max_pair": 12,
+        "total_upper": 135
+      },
+      {
+        "columns": [
+          27,
+          28,
+          61,
+          62,
+          72,
+          37,
+          45,
+          60,
+          59
+        ],
+        "max_pair": 7,
+        "total_upper": 45
+      }
+    ]
+  },
+  "angles": {
+    "matches_possible_per_block": 4572,
+    "blocks": [
+      {
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "max_pair": 0,
+        "total_upper": 0
+      },
+      {
+        "columns": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "max_pair": 1,
+        "total_upper": 1
+      },
+      {
+        "columns": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "max_pair": 7,
+        "total_upper": 149
+      },
+      {
+        "columns": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "max_pair": 11,
+        "total_upper": 84
+      },
+      {
+        "columns": [
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "max_pair": 2,
+        "total_upper": 30
+      },
+      {
+        "columns": [
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "max_pair": 2,
+        "total_upper": 9
+      },
+      {
+        "columns": [
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "max_pair": 2,
+        "total_upper": 14
+      },
+      {
+        "columns": [
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "max_pair": 3,
+        "total_upper": 11
+      },
+      {
+        "columns": [
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "max_pair": 4,
+        "total_upper": 47
+      },
+      {
+        "columns": [
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "max_pair": 2,
+        "total_upper": 8
+      },
+      {
+        "columns": [
+          50,
+          51,
+          52,
+          53,
+          54
+        ],
+        "max_pair": 1,
+        "total_upper": 9
+      },
+      {
+        "columns": [
+          55,
+          56,
+          57,
+          58,
+          59
+        ],
+        "max_pair": 3,
+        "total_upper": 14
+      },
+      {
+        "columns": [
+          60,
+          61,
+          62,
+          63,
+          64
+        ],
+        "max_pair": 4,
+        "total_upper": 63
+      },
+      {
+        "columns": [
+          65,
+          66,
+          67,
+          68,
+          69
+        ],
+        "max_pair": 4,
+        "total_upper": 41
+      },
+      {
+        "columns": [
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "max_pair": 7,
+        "total_upper": 49
+      }
+    ]
+  },
+  "commuted_angles": {
+    "matches_possible_per_block": 4572,
+    "blocks": [
+      {
+        "columns": [
+          0,
+          1,
+          3,
+          2,
+          4
+        ],
+        "max_pair": 0,
+        "total_upper": 0
+      },
+      {
+        "columns": [
+          5,
+          8,
+          6,
+          9,
+          11
+        ],
+        "max_pair": 0,
+        "total_upper": 0
+      },
+      {
+        "columns": [
+          15,
+          21,
+          22,
+          24,
+          27
+        ],
+        "max_pair": 1,
+        "total_upper": 4
+      },
+      {
+        "columns": [
+          7,
+          12,
+          16,
+          23,
+          25
+        ],
+        "max_pair": 3,
+        "total_upper": 31
+      },
+      {
+        "columns": [
+          26,
+          28,
+          29,
+          31,
+          32
+        ],
+        "max_pair": 0,
+        "total_upper": 0
+      },
+      {
+        "columns": [
+          35,
+          36,
+          37,
+          50,
+          52
+        ],
+        "max_pair": 2,
+        "total_upper": 3
+      },
+      {
+        "columns": [
+          53,
+          10,
+          13,
+          14,
+          17
+        ],
+        "max_pair": 6,
+        "total_upper": 79
+      },
+      {
+        "columns": [
+          18,
+          30,
+          33,
+          34,
+          38
+        ],
+        "max_pair": 1,
+        "total_upper": 5
+      },
+      {
+        "columns": [
+          39,
+          40,
+          41,
+          43,
+          44
+        ],
+        "max_pair": 3,
+        "total_upper": 40
+      },
+      {
+        "columns": [
+          45,
+          46,
+          48,
+          51,
+          54
+        ],
+        "max_pair": 2,
+        "total_upper": 16
+      },
+      {
+        "columns": [
+          55,
+          56,
+          57,
+          58,
+          59
+        ],
+        "max_pair": 3,
+        "total_upper": 14
+      },
+      {
+        "columns": [
+          61,
+          63,
+          65,
+          68,
+          71
+        ],
+        "max_pair": 4,
+        "total_upper": 27
+      },
+      {
+        "columns": [
+          72,
+          73,
+          74,
+          19,
+          20
+        ],
+        "max_pair": 5,
+        "total_upper": 46
+      },
+      {
+        "columns": [
+          42,
+          47,
+          49,
+          60,
+          62
+        ],
+        "max_pair": 2,
+        "total_upper": 15
+      },
+      {
+        "columns": [
+          64,
+          66,
+          67,
+          69,
+          70
+        ],
+        "max_pair": 3,
+        "total_upper": 23
+      }
+    ]
+  },
+  "delta": {
+    "matches_possible_per_block": 4572,
+    "blocks": [
+      {
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "max_pair": 0,
+        "total_upper": 0
+      },
+      {
+        "columns": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "max_pair": 2,
+        "total_upper": 14
+      },
+      {
+        "columns": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "max_pair": 14,
+        "total_upper": 261
+      },
+      {
+        "columns": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "max_pair": 18,
+        "total_upper": 391
+      },
+      {
+        "columns": [
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "max_pair": 15,
+        "total_upper": 255
+      },
+      {
+        "columns": [
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "max_pair": 5,
+        "total_upper": 85
+      },
+      {
+        "columns": [
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "max_pair": 5,
+        "total_upper": 56
+      },
+      {
+        "columns": [
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "max_pair": 9,
+        "total_upper": 82
+      },
+      {
+        "columns": [
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "max_pair": 19,
+        "total_upper": 290
+      },
+      {
+        "columns": [
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "max_pair": 24,
+        "total_upper": 351
+      },
+      {
+        "columns": [
+          50,
+          51,
+          52,
+          53,
+          54
+        ],
+        "max_pair": 8,
+        "total_upper": 154
+      },
+      {
+        "columns": [
+          55,
+          56,
+          57,
+          58,
+          59
+        ],
+        "max_pair": 14,
+        "total_upper": 156
+      },
+      {
+        "columns": [
+          60,
+          61,
+          62,
+          63,
+          64
+        ],
+        "max_pair": 21,
+        "total_upper": 244
+      },
+      {
+        "columns": [
+          65,
+          66,
+          67,
+          68,
+          69
+        ],
+        "max_pair": 16,
+        "total_upper": 251
+      },
+      {
+        "columns": [
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "max_pair": 30,
+        "total_upper": 422
+      }
+    ]
+  },
+  "commuted_delta": {
+    "matches_possible_per_block": 4572,
+    "blocks": [
+      {
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "max_pair": 0,
+        "total_upper": 0
+      },
+      {
+        "columns": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "max_pair": 1,
+        "total_upper": 7
+      },
+      {
+        "columns": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "max_pair": 3,
+        "total_upper": 30
+      },
+      {
+        "columns": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "max_pair": 6,
+        "total_upper": 100
+      },
+      {
+        "columns": [
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "max_pair": 9,
+        "total_upper": 95
+      },
+      {
+        "columns": [
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "max_pair": 7,
+        "total_upper": 60
+      },
+      {
+        "columns": [
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "max_pair": 13,
+        "total_upper": 197
+      },
+      {
+        "columns": [
+          35,
+          36,
+          37,
+          38,
+          39
+        ],
+        "max_pair": 9,
+        "total_upper": 205
+      },
+      {
+        "columns": [
+          40,
+          41,
+          42,
+          43,
+          44
+        ],
+        "max_pair": 13,
+        "total_upper": 259
+      },
+      {
+        "columns": [
+          45,
+          46,
+          47,
+          48,
+          49
+        ],
+        "max_pair": 18,
+        "total_upper": 296
+      },
+      {
+        "columns": [
+          50,
+          51,
+          52,
+          53,
+          54
+        ],
+        "max_pair": 23,
+        "total_upper": 257
+      },
+      {
+        "columns": [
+          55,
+          56,
+          57,
+          58,
+          59
+        ],
+        "max_pair": 11,
+        "total_upper": 154
+      },
+      {
+        "columns": [
+          60,
+          61,
+          62,
+          63,
+          64
+        ],
+        "max_pair": 26,
+        "total_upper": 280
+      },
+      {
+        "columns": [
+          65,
+          66,
+          67,
+          68,
+          69
+        ],
+        "max_pair": 29,
+        "total_upper": 348
+      },
+      {
+        "columns": [
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "max_pair": 18,
+        "total_upper": 249
+      }
+    ]
+  }
+}

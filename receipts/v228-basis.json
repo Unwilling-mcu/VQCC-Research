@@ -1,0 +1,2185 @@
+{
+  "source": "V222 chained forward deltas, legal rows verified against protected NPZ",
+  "nonlegal_extension": "Source extension is chained values only. The alternative extension zeros ANF coefficients from 1219 onwards. Emitted XOR oracles reproduce all legal transitions. Their dirty action need not match the original off the chain.",
+  "sum_baseline": 3220,
+  "modeled_family": 9394,
+  "better_loaders": [],
+  "loaders": [
+    {
+      "k": 0,
+      "baseline": 244,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 30,
+          "low": [
+            0
+          ],
+          "standard": 33,
+          "optimized": 33,
+          "simultaneous_high_dimension": 62,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 1807,
+            "term_ccx": 33,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1892
+          }
+        },
+        {
+          "partitions": 11,
+          "minimum_rank": 30,
+          "low": [
+            4
+          ],
+          "standard": 30,
+          "optimized": 30,
+          "simultaneous_high_dimension": 65,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 30,
+            "batches": 1,
+            "peak": 128,
+            "charged": 1043
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 90,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 96,
+          "optimized": 94,
+          "simultaneous_high_dimension": 120,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 1379,
+            "term_ccx": 94,
+            "batches": 3,
+            "peak": 128,
+            "charged": 1511
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 90,
+          "low": [
+            4,
+            5
+          ],
+          "standard": 90,
+          "optimized": 90,
+          "simultaneous_high_dimension": 125,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 1272,
+            "term_ccx": 90,
+            "batches": 3,
+            "peak": 128,
+            "charged": 1400
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 210,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 216,
+          "optimized": 212,
+          "simultaneous_high_dimension": 173,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 900,
+            "term_ccx": 212,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1138
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 210,
+          "low": [
+            4,
+            5,
+            6
+          ],
+          "standard": 210,
+          "optimized": 210,
+          "simultaneous_high_dimension": 245,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 900,
+            "term_ccx": 210,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1136
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 1058,
+            "term_ccx": 33,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1143
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 788,
+            "term_ccx": 94,
+            "batches": 3,
+            "peak": 128,
+            "charged": 920
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 511,
+            "term_ccx": 212,
+            "batches": 4,
+            "peak": 128,
+            "charged": 749
+          }
+        }
+      ],
+      "best": 749,
+      "native": {
+        "charged": 749,
+        "peak": 128,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "d028909a6d2613b3b59d6062c49c4737ac5e6f5d36a0b2d6c837668a0a07db9d"
+      }
+    },
+    {
+      "k": 1,
+      "baseline": 239,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 30,
+          "low": [
+            0
+          ],
+          "standard": 30,
+          "optimized": 30,
+          "simultaneous_high_dimension": 60,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 30,
+            "batches": 1,
+            "peak": 128,
+            "charged": 1043
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 90,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 90,
+          "optimized": 90,
+          "simultaneous_high_dimension": 120,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 1259,
+            "term_ccx": 90,
+            "batches": 3,
+            "peak": 128,
+            "charged": 1387
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 210,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 210,
+          "optimized": 210,
+          "simultaneous_high_dimension": 173,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 900,
+            "term_ccx": 210,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1136
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 30,
+            "batches": 1,
+            "peak": 128,
+            "charged": 641
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 726,
+            "term_ccx": 90,
+            "batches": 3,
+            "peak": 128,
+            "charged": 854
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 512,
+            "term_ccx": 210,
+            "batches": 4,
+            "peak": 128,
+            "charged": 748
+          }
+        }
+      ],
+      "best": 641,
+      "native": {
+        "charged": 641,
+        "peak": 128,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "32232b0f9642044124aff89ab78faafe7ffb977db35f4aadafd25cb807e23ed8"
+      }
+    },
+    {
+      "k": 2,
+      "baseline": 205,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 27,
+          "low": [
+            0
+          ],
+          "standard": 29,
+          "optimized": 29,
+          "simultaneous_high_dimension": 57,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 29,
+            "batches": 1,
+            "peak": 127,
+            "charged": 1042
+          }
+        },
+        {
+          "partitions": 11,
+          "minimum_rank": 27,
+          "low": [
+            3
+          ],
+          "standard": 27,
+          "optimized": 27,
+          "simultaneous_high_dimension": 56,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 27,
+            "batches": 1,
+            "peak": 125,
+            "charged": 1040
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 77,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 79,
+          "optimized": 78,
+          "simultaneous_high_dimension": 103,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 78,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1046
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 77,
+          "low": [
+            0,
+            2
+          ],
+          "standard": 79,
+          "optimized": 77,
+          "simultaneous_high_dimension": 103,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 77,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1045
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 171,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 175,
+          "optimized": 171,
+          "simultaneous_high_dimension": 198,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 859,
+            "term_ccx": 171,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1056
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 29,
+            "batches": 1,
+            "peak": 127,
+            "charged": 640
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 528,
+            "term_ccx": 78,
+            "batches": 2,
+            "peak": 128,
+            "charged": 644
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 34,
+            "high_cross": 467,
+            "term_ccx": 171,
+            "batches": 4,
+            "peak": 128,
+            "charged": 672
+          }
+        }
+      ],
+      "best": 640,
+      "native": {
+        "charged": 640,
+        "peak": 127,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "63b47d9db7e0e6a5d3762b58111c757aa46778319a58667d2d2e82bf8e7fc2bf"
+      }
+    },
+    {
+      "k": 3,
+      "baseline": 200,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 27,
+          "low": [
+            0
+          ],
+          "standard": 27,
+          "optimized": 27,
+          "simultaneous_high_dimension": 56,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 27,
+            "batches": 1,
+            "peak": 125,
+            "charged": 1040
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 74,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 77,
+          "optimized": 74,
+          "simultaneous_high_dimension": 100,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 74,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1042
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 165,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 168,
+          "optimized": 165,
+          "simultaneous_high_dimension": 191,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 675,
+            "term_ccx": 165,
+            "batches": 3,
+            "peak": 128,
+            "charged": 866
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 27,
+            "batches": 1,
+            "peak": 125,
+            "charged": 638
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 528,
+            "term_ccx": 74,
+            "batches": 2,
+            "peak": 128,
+            "charged": 640
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 384,
+            "term_ccx": 165,
+            "batches": 3,
+            "peak": 128,
+            "charged": 575
+          }
+        }
+      ],
+      "best": 575,
+      "native": {
+        "charged": 575,
+        "peak": 128,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "feb323ee0a63fc6ac468c651a1ac18fe279ff8c514a30443f4470a8f4678c2ed"
+      }
+    },
+    {
+      "k": 4,
+      "baseline": 205,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 29,
+          "low": [
+            0
+          ],
+          "standard": 29,
+          "optimized": 29,
+          "simultaneous_high_dimension": 58,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 29,
+            "batches": 1,
+            "peak": 127,
+            "charged": 1042
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 80,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 81,
+          "optimized": 80,
+          "simultaneous_high_dimension": 103,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 80,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1048
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 173,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 175,
+          "optimized": 173,
+          "simultaneous_high_dimension": 198,
+          "schedule": {
+            "high_split": 3,
+            "local_prep": 34,
+            "high_cross": 868,
+            "term_ccx": 173,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1075
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 29,
+            "batches": 1,
+            "peak": 127,
+            "charged": 640
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 528,
+            "term_ccx": 80,
+            "batches": 2,
+            "peak": 128,
+            "charged": 646
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 34,
+            "high_cross": 468,
+            "term_ccx": 173,
+            "batches": 4,
+            "peak": 128,
+            "charged": 675
+          }
+        }
+      ],
+      "best": 640,
+      "native": {
+        "charged": 640,
+        "peak": 127,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "02ee99d27b91ea5162d32449edc0344fb57f7f746c75b189caff1bbfa34481ea"
+      }
+    },
+    {
+      "k": 5,
+      "baseline": 239,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 30,
+          "low": [
+            0
+          ],
+          "standard": 30,
+          "optimized": 30,
+          "simultaneous_high_dimension": 60,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 30,
+            "batches": 1,
+            "peak": 128,
+            "charged": 1043
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 90,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 90,
+          "optimized": 90,
+          "simultaneous_high_dimension": 120,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 1253,
+            "term_ccx": 90,
+            "batches": 3,
+            "peak": 128,
+            "charged": 1381
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 210,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 210,
+          "optimized": 210,
+          "simultaneous_high_dimension": 173,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 900,
+            "term_ccx": 210,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1136
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 30,
+            "batches": 1,
+            "peak": 128,
+            "charged": 641
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 715,
+            "term_ccx": 90,
+            "batches": 3,
+            "peak": 128,
+            "charged": 843
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 512,
+            "term_ccx": 210,
+            "batches": 4,
+            "peak": 128,
+            "charged": 748
+          }
+        }
+      ],
+      "best": 641,
+      "native": {
+        "charged": 641,
+        "peak": 128,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "f48624dc9f989edb5bb93ce2dc3e48ed10db2d973a20b23e691f9c25901eaa99"
+      }
+    },
+    {
+      "k": 6,
+      "baseline": 205,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 29,
+          "low": [
+            0
+          ],
+          "standard": 30,
+          "optimized": 30,
+          "simultaneous_high_dimension": 58,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 30,
+            "batches": 1,
+            "peak": 128,
+            "charged": 1043
+          }
+        },
+        {
+          "partitions": 11,
+          "minimum_rank": 29,
+          "low": [
+            1
+          ],
+          "standard": 29,
+          "optimized": 29,
+          "simultaneous_high_dimension": 58,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 29,
+            "batches": 1,
+            "peak": 127,
+            "charged": 1042
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 80,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 81,
+          "optimized": 80,
+          "simultaneous_high_dimension": 103,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 80,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1048
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 173,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 175,
+          "optimized": 174,
+          "simultaneous_high_dimension": 198,
+          "schedule": {
+            "high_split": 3,
+            "local_prep": 34,
+            "high_cross": 868,
+            "term_ccx": 174,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1076
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 173,
+          "low": [
+            0,
+            2,
+            3
+          ],
+          "standard": 175,
+          "optimized": 173,
+          "simultaneous_high_dimension": 198,
+          "schedule": {
+            "high_split": 3,
+            "local_prep": 34,
+            "high_cross": 868,
+            "term_ccx": 173,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1075
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 30,
+            "batches": 1,
+            "peak": 128,
+            "charged": 641
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 528,
+            "term_ccx": 80,
+            "batches": 2,
+            "peak": 128,
+            "charged": 646
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 34,
+            "high_cross": 468,
+            "term_ccx": 174,
+            "batches": 4,
+            "peak": 128,
+            "charged": 676
+          }
+        }
+      ],
+      "best": 641,
+      "native": {
+        "charged": 641,
+        "peak": 128,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "2f51ce1c529185119dde062aaaafe6238df01e92771a73d3b448c127e1ab5281"
+      }
+    },
+    {
+      "k": 7,
+      "baseline": 239,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 30,
+          "low": [
+            0
+          ],
+          "standard": 30,
+          "optimized": 30,
+          "simultaneous_high_dimension": 60,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 30,
+            "batches": 1,
+            "peak": 128,
+            "charged": 1043
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 90,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 90,
+          "optimized": 90,
+          "simultaneous_high_dimension": 120,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 1255,
+            "term_ccx": 90,
+            "batches": 3,
+            "peak": 128,
+            "charged": 1383
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 210,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 210,
+          "optimized": 210,
+          "simultaneous_high_dimension": 173,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 900,
+            "term_ccx": 210,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1136
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 30,
+            "batches": 1,
+            "peak": 128,
+            "charged": 641
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 725,
+            "term_ccx": 90,
+            "batches": 3,
+            "peak": 128,
+            "charged": 853
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 512,
+            "term_ccx": 210,
+            "batches": 4,
+            "peak": 128,
+            "charged": 748
+          }
+        }
+      ],
+      "best": 641,
+      "native": {
+        "charged": 641,
+        "peak": 128,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "84ceeaa5629a92ebd5c933c29826f481f5f482e42a515ce86084ff3d208e2026"
+      }
+    },
+    {
+      "k": 8,
+      "baseline": 205,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 29,
+          "low": [
+            0
+          ],
+          "standard": 29,
+          "optimized": 29,
+          "simultaneous_high_dimension": 58,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 29,
+            "batches": 1,
+            "peak": 127,
+            "charged": 1042
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 81,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 81,
+          "optimized": 81,
+          "simultaneous_high_dimension": 103,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 81,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1049
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 173,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 175,
+          "optimized": 174,
+          "simultaneous_high_dimension": 198,
+          "schedule": {
+            "high_split": 3,
+            "local_prep": 34,
+            "high_cross": 868,
+            "term_ccx": 174,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1076
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 173,
+          "low": [
+            1,
+            2,
+            3
+          ],
+          "standard": 175,
+          "optimized": 173,
+          "simultaneous_high_dimension": 198,
+          "schedule": {
+            "high_split": 3,
+            "local_prep": 34,
+            "high_cross": 868,
+            "term_ccx": 173,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1075
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 29,
+            "batches": 1,
+            "peak": 127,
+            "charged": 640
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 528,
+            "term_ccx": 81,
+            "batches": 2,
+            "peak": 128,
+            "charged": 647
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 34,
+            "high_cross": 468,
+            "term_ccx": 174,
+            "batches": 4,
+            "peak": 128,
+            "charged": 676
+          }
+        }
+      ],
+      "best": 640,
+      "native": {
+        "charged": 640,
+        "peak": 127,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "e81fab67ff619501f03da173dcb7e462923d9967c8fad6f9193c7e4291667a02"
+      }
+    },
+    {
+      "k": 9,
+      "baseline": 199,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 27,
+          "low": [
+            0
+          ],
+          "standard": 28,
+          "optimized": 28,
+          "simultaneous_high_dimension": 57,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 28,
+            "batches": 1,
+            "peak": 126,
+            "charged": 1041
+          }
+        },
+        {
+          "partitions": 11,
+          "minimum_rank": 27,
+          "low": [
+            1
+          ],
+          "standard": 27,
+          "optimized": 27,
+          "simultaneous_high_dimension": 57,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 27,
+            "batches": 1,
+            "peak": 125,
+            "charged": 1040
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 77,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 77,
+          "optimized": 77,
+          "simultaneous_high_dimension": 100,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 77,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1045
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 165,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 168,
+          "optimized": 166,
+          "simultaneous_high_dimension": 191,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 675,
+            "term_ccx": 166,
+            "batches": 3,
+            "peak": 128,
+            "charged": 867
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 165,
+          "low": [
+            0,
+            2,
+            3
+          ],
+          "standard": 166,
+          "optimized": 165,
+          "simultaneous_high_dimension": 191,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 675,
+            "term_ccx": 165,
+            "batches": 3,
+            "peak": 128,
+            "charged": 866
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 28,
+            "batches": 1,
+            "peak": 126,
+            "charged": 639
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 528,
+            "term_ccx": 77,
+            "batches": 2,
+            "peak": 128,
+            "charged": 643
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 384,
+            "term_ccx": 166,
+            "batches": 3,
+            "peak": 128,
+            "charged": 576
+          }
+        }
+      ],
+      "best": 576,
+      "native": {
+        "charged": 576,
+        "peak": 128,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "c65a299f07eb7ef7a671187443a8727f7e92eaddbb5fb3ef8b468fa247647254"
+      }
+    },
+    {
+      "k": 10,
+      "baseline": 199,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 28,
+          "low": [
+            0
+          ],
+          "standard": 28,
+          "optimized": 28,
+          "simultaneous_high_dimension": 57,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 28,
+            "batches": 1,
+            "peak": 126,
+            "charged": 1041
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 77,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 78,
+          "optimized": 78,
+          "simultaneous_high_dimension": 100,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 78,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1046
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 77,
+          "low": [
+            0,
+            3
+          ],
+          "standard": 78,
+          "optimized": 77,
+          "simultaneous_high_dimension": 100,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 77,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1045
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 166,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 168,
+          "optimized": 167,
+          "simultaneous_high_dimension": 191,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 675,
+            "term_ccx": 167,
+            "batches": 3,
+            "peak": 128,
+            "charged": 868
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 166,
+          "low": [
+            1,
+            2,
+            3
+          ],
+          "standard": 168,
+          "optimized": 166,
+          "simultaneous_high_dimension": 191,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 675,
+            "term_ccx": 166,
+            "batches": 3,
+            "peak": 128,
+            "charged": 867
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 28,
+            "batches": 1,
+            "peak": 126,
+            "charged": 639
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 528,
+            "term_ccx": 78,
+            "batches": 2,
+            "peak": 128,
+            "charged": 644
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 384,
+            "term_ccx": 167,
+            "batches": 3,
+            "peak": 128,
+            "charged": 577
+          }
+        }
+      ],
+      "best": 577,
+      "native": {
+        "charged": 577,
+        "peak": 128,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "ab8ed960485ac134160efa2bbc0a1a86250d2f8c59b2db5b7ddc0e982f4d0068"
+      }
+    },
+    {
+      "k": 11,
+      "baseline": 238,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 30,
+          "low": [
+            0
+          ],
+          "standard": 30,
+          "optimized": 30,
+          "simultaneous_high_dimension": 60,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 30,
+            "batches": 1,
+            "peak": 128,
+            "charged": 1043
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 90,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 90,
+          "optimized": 90,
+          "simultaneous_high_dimension": 120,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 1258,
+            "term_ccx": 90,
+            "batches": 3,
+            "peak": 128,
+            "charged": 1386
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 210,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 210,
+          "optimized": 210,
+          "simultaneous_high_dimension": 173,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 900,
+            "term_ccx": 210,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1136
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 30,
+            "batches": 1,
+            "peak": 128,
+            "charged": 641
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 712,
+            "term_ccx": 90,
+            "batches": 3,
+            "peak": 128,
+            "charged": 840
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 512,
+            "term_ccx": 210,
+            "batches": 4,
+            "peak": 128,
+            "charged": 748
+          }
+        }
+      ],
+      "best": 641,
+      "native": {
+        "charged": 641,
+        "peak": 128,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "b7c0e2684f00f604419aef06f7d1fbb434d05ece73b4879057e32f090ac180bf"
+      }
+    },
+    {
+      "k": 12,
+      "baseline": 205,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 29,
+          "low": [
+            0
+          ],
+          "standard": 30,
+          "optimized": 30,
+          "simultaneous_high_dimension": 57,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 30,
+            "batches": 1,
+            "peak": 128,
+            "charged": 1043
+          }
+        },
+        {
+          "partitions": 11,
+          "minimum_rank": 29,
+          "low": [
+            1
+          ],
+          "standard": 29,
+          "optimized": 29,
+          "simultaneous_high_dimension": 57,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 29,
+            "batches": 1,
+            "peak": 127,
+            "charged": 1042
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 79,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 81,
+          "optimized": 80,
+          "simultaneous_high_dimension": 103,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 80,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1048
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 79,
+          "low": [
+            0,
+            3
+          ],
+          "standard": 79,
+          "optimized": 79,
+          "simultaneous_high_dimension": 103,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 79,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1047
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 173,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 174,
+          "optimized": 174,
+          "simultaneous_high_dimension": 198,
+          "schedule": {
+            "high_split": 3,
+            "local_prep": 34,
+            "high_cross": 868,
+            "term_ccx": 174,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1076
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 173,
+          "low": [
+            0,
+            1,
+            3
+          ],
+          "standard": 175,
+          "optimized": 173,
+          "simultaneous_high_dimension": 198,
+          "schedule": {
+            "high_split": 3,
+            "local_prep": 34,
+            "high_cross": 868,
+            "term_ccx": 173,
+            "batches": 4,
+            "peak": 128,
+            "charged": 1075
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 30,
+            "batches": 1,
+            "peak": 128,
+            "charged": 641
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 528,
+            "term_ccx": 80,
+            "batches": 2,
+            "peak": 128,
+            "charged": 646
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 34,
+            "high_cross": 468,
+            "term_ccx": 174,
+            "batches": 4,
+            "peak": 128,
+            "charged": 676
+          }
+        }
+      ],
+      "best": 641,
+      "native": {
+        "charged": 641,
+        "peak": 128,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "c2931564a11844055f159aef104ee72d88247c5d6550e0e6863eae6e4ecb8153"
+      }
+    },
+    {
+      "k": 13,
+      "baseline": 199,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 28,
+          "low": [
+            0
+          ],
+          "standard": 28,
+          "optimized": 28,
+          "simultaneous_high_dimension": 57,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 28,
+            "batches": 1,
+            "peak": 126,
+            "charged": 1041
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 75,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 78,
+          "optimized": 76,
+          "simultaneous_high_dimension": 100,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 76,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1044
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 75,
+          "low": [
+            0,
+            3
+          ],
+          "standard": 77,
+          "optimized": 75,
+          "simultaneous_high_dimension": 100,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 75,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1043
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 166,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 168,
+          "optimized": 166,
+          "simultaneous_high_dimension": 191,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 675,
+            "term_ccx": 166,
+            "batches": 3,
+            "peak": 128,
+            "charged": 867
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 28,
+            "batches": 1,
+            "peak": 126,
+            "charged": 639
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 528,
+            "term_ccx": 76,
+            "batches": 2,
+            "peak": 128,
+            "charged": 642
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 384,
+            "term_ccx": 166,
+            "batches": 3,
+            "peak": 128,
+            "charged": 576
+          }
+        }
+      ],
+      "best": 576,
+      "native": {
+        "charged": 576,
+        "peak": 128,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "b7acf6d6d85a2dfc8d016b1e9afdee7e08e8567198a1c6a28d533c3044b570a3"
+      }
+    },
+    {
+      "k": 14,
+      "baseline": 199,
+      "screened": [
+        {
+          "partitions": 11,
+          "minimum_rank": 27,
+          "low": [
+            0
+          ],
+          "standard": 28,
+          "optimized": 28,
+          "simultaneous_high_dimension": 56,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 28,
+            "batches": 1,
+            "peak": 126,
+            "charged": 1041
+          }
+        },
+        {
+          "partitions": 11,
+          "minimum_rank": 27,
+          "low": [
+            2
+          ],
+          "standard": 27,
+          "optimized": 27,
+          "simultaneous_high_dimension": 56,
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 961,
+            "term_ccx": 27,
+            "batches": 1,
+            "peak": 125,
+            "charged": 1040
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 75,
+          "low": [
+            0,
+            1
+          ],
+          "standard": 77,
+          "optimized": 77,
+          "simultaneous_high_dimension": 100,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 77,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1045
+          }
+        },
+        {
+          "partitions": 55,
+          "minimum_rank": 75,
+          "low": [
+            0,
+            3
+          ],
+          "standard": 76,
+          "optimized": 75,
+          "simultaneous_high_dimension": 100,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 38,
+            "high_cross": 930,
+            "term_ccx": 75,
+            "batches": 2,
+            "peak": 128,
+            "charged": 1043
+          }
+        },
+        {
+          "partitions": 165,
+          "minimum_rank": 165,
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "standard": 167,
+          "optimized": 165,
+          "simultaneous_high_dimension": 191,
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 675,
+            "term_ccx": 165,
+            "batches": 3,
+            "peak": 128,
+            "charged": 866
+          }
+        }
+      ],
+      "legal_anf_extension": [
+        {
+          "low": [
+            0
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 52,
+            "high_cross": 559,
+            "term_ccx": 28,
+            "batches": 1,
+            "peak": 126,
+            "charged": 639
+          }
+        },
+        {
+          "low": [
+            0,
+            1
+          ],
+          "schedule": {
+            "high_split": 5,
+            "local_prep": 38,
+            "high_cross": 528,
+            "term_ccx": 77,
+            "batches": 2,
+            "peak": 128,
+            "charged": 643
+          }
+        },
+        {
+          "low": [
+            0,
+            1,
+            2
+          ],
+          "schedule": {
+            "high_split": 4,
+            "local_prep": 26,
+            "high_cross": 384,
+            "term_ccx": 165,
+            "batches": 3,
+            "peak": 128,
+            "charged": 575
+          }
+        }
+      ],
+      "best": 575,
+      "native": {
+        "charged": 575,
+        "peak": 128,
+        "all_dirty_anf": true,
+        "all_independent_hmr_signs_cleared": true,
+        "kmx_sha256": "117ea097cb4ff5822bacb04fbb57db911ca0b4a0a552286dd55cc0b54a78d083"
+      }
+    }
+  ],
+  "scope": "Exact matroid screen over 231 coordinate partitions per loader. Tiled monomial costs on selected partitions. The cheapest priced schedule for each member is compiled and counted with Kickmix, without a full official run."
+}

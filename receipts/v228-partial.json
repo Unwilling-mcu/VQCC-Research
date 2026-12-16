@@ -1,0 +1,96 @@
+{
+  "screened": 72,
+  "subtree": [
+    24,
+    32,
+    48,
+    51,
+    36,
+    65,
+    66,
+    73
+  ],
+  "anchor_group": 0,
+  "objective": 0.7167283327841332,
+  "panels": [
+    {
+      "matches": 127,
+      "changed": 994,
+      "relaxed_floor": 0.021704374331411393,
+      "independent_directions": 1143,
+      "fits": [
+        {
+          "ridge": 1e-06,
+          "accepted": false,
+          "error_1": 0.1293425845126826,
+          "error_2": 0.03152910518386673,
+          "lambda_eff": 47.7578805210996,
+          "Lambda": 282.7630662009868,
+          "E_gap": 4.062265241398563
+        },
+        {
+          "ridge": 0.001,
+          "accepted": false,
+          "error_1": 0.1293402095212503,
+          "error_2": 0.03153157311712204,
+          "lambda_eff": 47.75151252457596,
+          "Lambda": 282.72645531382017,
+          "E_gap": 4.061707658267551
+        }
+      ]
+    },
+    {
+      "matches": 508,
+      "changed": 3971,
+      "relaxed_floor": 0.0682111285235013,
+      "independent_directions": 1143,
+      "fits": [
+        {
+          "ridge": 1e-06,
+          "accepted": false,
+          "error_1": 0.5433179208657714,
+          "error_2": 0.10686023660658991,
+          "lambda_eff": 56.50129225010989,
+          "Lambda": 285.90293067925876,
+          "E_gap": 5.6386094661284005
+        },
+        {
+          "ridge": 0.001,
+          "accepted": false,
+          "error_1": 0.5433183034195591,
+          "error_2": 0.10690311006584692,
+          "lambda_eff": 56.43407344296327,
+          "Lambda": 285.63811238982004,
+          "E_gap": 5.630386417386035
+        }
+      ]
+    },
+    {
+      "matches": 1016,
+      "changed": 7929,
+      "relaxed_floor": 0.7371527288317917,
+      "independent_directions": 1143,
+      "fits": [
+        {
+          "ridge": 1e-06,
+          "accepted": false,
+          "error_1": 7.845887470750197,
+          "error_2": 1.294543682899906,
+          "lambda_eff": 205.43252663253384,
+          "Lambda": 344.76578723170616,
+          "E_gap": 67.888693475521
+        },
+        {
+          "ridge": 0.001,
+          "accepted": false,
+          "error_1": 8.289838612145394,
+          "error_2": 1.2942509148857706,
+          "lambda_eff": 204.4126375643636,
+          "Lambda": 342.19756332234687,
+          "E_gap": 67.76242353931593
+        }
+      ]
+    }
+  ],
+  "physical_limit": 0.02
+}

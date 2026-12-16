@@ -1,0 +1,197 @@
+{
+  "loaders": [
+    {
+      "k": 0,
+      "kmb": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+      "kmx": "5fd7dafa1917a6ebec851f38c7f879c90fb23d2d7fabf92b1a2e4aa4d979feac",
+      "qubits": 128,
+      "before": 244,
+      "after": 244,
+      "reachable_after": 244,
+      "outcome_terms": 147,
+      "off_domain_phase_terms": 142,
+      "dirty_degree": 1
+    },
+    {
+      "k": 1,
+      "kmb": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+      "kmx": "597c1f859925e8e8aaa2079aa4fb441d0fe5fa9bdd3709864967123fbdbd8cca",
+      "qubits": 128,
+      "before": 239,
+      "after": 239,
+      "reachable_after": 239,
+      "outcome_terms": 144,
+      "off_domain_phase_terms": 142,
+      "dirty_degree": 2
+    },
+    {
+      "k": 2,
+      "kmb": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+      "kmx": "58ebe96bd9b1d595eebf723b7adfa2cd69375a3b5ea57b9d13c1731323c3a230",
+      "qubits": 128,
+      "before": 205,
+      "after": 205,
+      "reachable_after": 205,
+      "outcome_terms": 82,
+      "off_domain_phase_terms": 0,
+      "dirty_degree": 2
+    },
+    {
+      "k": 3,
+      "kmb": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+      "kmx": "313e66be072fb5a46b192e258036fdb8b141b99ac13717501a9163b6c8d31e96",
+      "qubits": 128,
+      "before": 200,
+      "after": 200,
+      "reachable_after": 200,
+      "outcome_terms": 82,
+      "off_domain_phase_terms": 0,
+      "dirty_degree": 3
+    },
+    {
+      "k": 4,
+      "kmb": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+      "kmx": "a02603b2f62d41f730e6d1313009562deeee3a9ad5b2bc6228c275d9dd1e868d",
+      "qubits": 128,
+      "before": 205,
+      "after": 205,
+      "reachable_after": 205,
+      "outcome_terms": 82,
+      "off_domain_phase_terms": 0,
+      "dirty_degree": 2
+    },
+    {
+      "k": 5,
+      "kmb": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+      "kmx": "187f38f1672aba3d72ba4633217d9978e6328d11e2e2516aa97cb70436157fed",
+      "qubits": 128,
+      "before": 239,
+      "after": 239,
+      "reachable_after": 239,
+      "outcome_terms": 144,
+      "off_domain_phase_terms": 143,
+      "dirty_degree": 2
+    },
+    {
+      "k": 6,
+      "kmb": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+      "kmx": "9ca92aae138332b287abff957ee8d60acc50ded9d2a5d3a86913bdec31e30861",
+      "qubits": 128,
+      "before": 205,
+      "after": 205,
+      "reachable_after": 205,
+      "outcome_terms": 82,
+      "off_domain_phase_terms": 0,
+      "dirty_degree": 3
+    },
+    {
+      "k": 7,
+      "kmb": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+      "kmx": "4110ab69d532bbcc71d97f7fa44add3b43a424c538fa8cf8d1b0e89952128946",
+      "qubits": 128,
+      "before": 239,
+      "after": 239,
+      "reachable_after": 239,
+      "outcome_terms": 144,
+      "off_domain_phase_terms": 143,
+      "dirty_degree": 2
+    },
+    {
+      "k": 8,
+      "kmb": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+      "kmx": "75e69b8f0a3da142f45091131afe16941e3eb2e240f6095ac5c8f655d22badeb",
+      "qubits": 128,
+      "before": 205,
+      "after": 205,
+      "reachable_after": 205,
+      "outcome_terms": 82,
+      "off_domain_phase_terms": 0,
+      "dirty_degree": 3
+    },
+    {
+      "k": 9,
+      "kmb": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+      "kmx": "d21737feeec391395a21fb0c5014b3077911021fd245d06baeb3ebfc3e28172a",
+      "qubits": 128,
+      "before": 199,
+      "after": 199,
+      "reachable_after": 199,
+      "outcome_terms": 82,
+      "off_domain_phase_terms": 0,
+      "dirty_degree": 3
+    },
+    {
+      "k": 10,
+      "kmb": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+      "kmx": "db5ac4f2e9db6e6a643db8477c413dce07e0f113b7afae2b7c9c355072810274",
+      "qubits": 128,
+      "before": 199,
+      "after": 199,
+      "reachable_after": 199,
+      "outcome_terms": 82,
+      "off_domain_phase_terms": 0,
+      "dirty_degree": 4
+    },
+    {
+      "k": 11,
+      "kmb": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+      "kmx": "f4bc9160390e93ed9108aa0f192aae78b1c2de46b8945d61f4691cda9fd00e62",
+      "qubits": 128,
+      "before": 238,
+      "after": 238,
+      "reachable_after": 238,
+      "outcome_terms": 144,
+      "off_domain_phase_terms": 141,
+      "dirty_degree": 2
+    },
+    {
+      "k": 12,
+      "kmb": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+      "kmx": "48226afb19ac16a8e973d95a8f2a366c534037b1fe80ea0ac583de2f2e3a395a",
+      "qubits": 128,
+      "before": 205,
+      "after": 205,
+      "reachable_after": 205,
+      "outcome_terms": 82,
+      "off_domain_phase_terms": 0,
+      "dirty_degree": 3
+    },
+    {
+      "k": 13,
+      "kmb": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+      "kmx": "7e85a500aac1deae1d8d756ed30a3e3b2ca40657d0df68996166206e40b9b8cb",
+      "qubits": 128,
+      "before": 199,
+      "after": 199,
+      "reachable_after": 199,
+      "outcome_terms": 82,
+      "off_domain_phase_terms": 0,
+      "dirty_degree": 2
+    },
+    {
+      "k": 14,
+      "kmb": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+      "kmx": "71e01542a4fd61a39a6de03456ae7215b5296f9e7485a0b37d5751dd5753a599",
+      "qubits": 128,
+      "before": 199,
+      "after": 199,
+      "reachable_after": 199,
+      "outcome_terms": 82,
+      "off_domain_phase_terms": 0,
+      "dirty_degree": 3
+    }
+  ],
+  "totals": {
+    "before": 3220,
+    "after": 3220,
+    "reachable_after": 3220
+  },
+  "native_dirty_seeds": [
+    228101,
+    228102
+  ],
+  "addresses_per_seed": 2048,
+  "paired_legal_rows": 1219,
+  "legal_phase_polynomials_zero": true,
+  "all_dirty_symbolic": true
+}

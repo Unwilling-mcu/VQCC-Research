@@ -1,0 +1,23 @@
+{
+  "status": "KEEP_V222",
+  "starting_commit": "12c84d6ba8f435758d1804866e269465779a4448",
+  "baseline_zip": "e1808177bbd65e0a217ca2da65b3fdb9c43e68737184a76cef7173c57a1b8706",
+  "baseline_pins_checked": true,
+  "local_tests_passed": 77,
+  "kmx_exports_byte_identical_to_compiled": 15,
+  "full_shots_per_control_panel": 78016,
+  "holdout_seed": 228083,
+  "new_score": null,
+  "new_notebook": false,
+  "submission_generated": false,
+  "receipt_sha256": {
+    "v228-audit.json": "6a928f48909f12eba0dfbe64a445ae63a3a003ec1081b148550488c1af41ea4c",
+    "v228-basis.json": "b0f8bd510094d150fb1f39e88b54fbd864ad25f42a1a867813e60ba81d8bbe2f",
+    "v228-control.json": "afaae781894d4ea750a1bf39bca1c12da32b9a4126533dd85efd932b48324441",
+    "v228-givens.json": "b578bf19af9022fab05a60617ac5d45fe4ea05e88c9dff4522089e2bca201eee",
+    "v228-pairs.json": "e3d9fbbbce45101cba3c08bd49729cdd9e6b283f6b05a471d31c0e8653928118",
+    "v228-partial.json": "d7c735dfc3efef56405fdfa467b583cfe97e33e6154897fdf66391230388607b",
+    "v228-product.json": "6f8882f5f2e3e87331c67ebca5f38fbd4e07560d586095c7d9d69e436e407c1a",
+    "v228-public.json": "e8d7d0c3fe13e5659ab81daeafaf1b4cf0fccfa2abab79c5deb2bcfd32f9449d"
+  }
+}

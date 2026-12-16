@@ -1,0 +1,201 @@
+{
+  "model": "one listed left parity, arbitrary entry partner, individual product in existing quotient span, fixed windows",
+  "results": [
+    {
+      "k": 0,
+      "windows": 149,
+      "totals": {
+        "ccx": 244,
+        "independent": 244,
+        "target_rank": 244,
+        "left_forms": 0,
+        "mixed": 0,
+        "floor": 244
+      },
+      "open_windows": []
+    },
+    {
+      "k": 1,
+      "windows": 151,
+      "totals": {
+        "ccx": 239,
+        "independent": 239,
+        "target_rank": 239,
+        "left_forms": 0,
+        "mixed": 0,
+        "floor": 239
+      },
+      "open_windows": []
+    },
+    {
+      "k": 2,
+      "windows": 40,
+      "totals": {
+        "ccx": 205,
+        "independent": 205,
+        "target_rank": 109,
+        "left_forms": 1308,
+        "mixed": 0,
+        "floor": 205
+      },
+      "open_windows": []
+    },
+    {
+      "k": 3,
+      "windows": 34,
+      "totals": {
+        "ccx": 200,
+        "independent": 200,
+        "target_rank": 108,
+        "left_forms": 1253,
+        "mixed": 0,
+        "floor": 200
+      },
+      "open_windows": []
+    },
+    {
+      "k": 4,
+      "windows": 36,
+      "totals": {
+        "ccx": 205,
+        "independent": 205,
+        "target_rank": 109,
+        "left_forms": 1308,
+        "mixed": 0,
+        "floor": 205
+      },
+      "open_windows": []
+    },
+    {
+      "k": 5,
+      "windows": 147,
+      "totals": {
+        "ccx": 239,
+        "independent": 239,
+        "target_rank": 238,
+        "left_forms": 318,
+        "mixed": 0,
+        "floor": 239
+      },
+      "open_windows": []
+    },
+    {
+      "k": 6,
+      "windows": 35,
+      "totals": {
+        "ccx": 205,
+        "independent": 205,
+        "target_rank": 109,
+        "left_forms": 1308,
+        "mixed": 0,
+        "floor": 205
+      },
+      "open_windows": []
+    },
+    {
+      "k": 7,
+      "windows": 148,
+      "totals": {
+        "ccx": 239,
+        "independent": 239,
+        "target_rank": 238,
+        "left_forms": 329,
+        "mixed": 0,
+        "floor": 239
+      },
+      "open_windows": []
+    },
+    {
+      "k": 8,
+      "windows": 32,
+      "totals": {
+        "ccx": 205,
+        "independent": 205,
+        "target_rank": 109,
+        "left_forms": 1308,
+        "mixed": 0,
+        "floor": 205
+      },
+      "open_windows": []
+    },
+    {
+      "k": 9,
+      "windows": 37,
+      "totals": {
+        "ccx": 199,
+        "independent": 199,
+        "target_rank": 107,
+        "left_forms": 1253,
+        "mixed": 0,
+        "floor": 199
+      },
+      "open_windows": []
+    },
+    {
+      "k": 10,
+      "windows": 32,
+      "totals": {
+        "ccx": 199,
+        "independent": 199,
+        "target_rank": 106,
+        "left_forms": 1264,
+        "mixed": 0,
+        "floor": 199
+      },
+      "open_windows": []
+    },
+    {
+      "k": 11,
+      "windows": 157,
+      "totals": {
+        "ccx": 238,
+        "independent": 238,
+        "target_rank": 238,
+        "left_forms": 0,
+        "mixed": 0,
+        "floor": 238
+      },
+      "open_windows": []
+    },
+    {
+      "k": 12,
+      "windows": 36,
+      "totals": {
+        "ccx": 205,
+        "independent": 205,
+        "target_rank": 109,
+        "left_forms": 1308,
+        "mixed": 0,
+        "floor": 205
+      },
+      "open_windows": []
+    },
+    {
+      "k": 13,
+      "windows": 33,
+      "totals": {
+        "ccx": 199,
+        "independent": 199,
+        "target_rank": 106,
+        "left_forms": 1264,
+        "mixed": 0,
+        "floor": 199
+      },
+      "open_windows": []
+    },
+    {
+      "k": 14,
+      "windows": 33,
+      "totals": {
+        "ccx": 199,
+        "independent": 199,
+        "target_rank": 106,
+        "left_forms": 1264,
+        "mixed": 0,
+        "floor": 199
+      },
+      "open_windows": []
+    }
+  ],
+  "restricted_floor": 3220
+}
