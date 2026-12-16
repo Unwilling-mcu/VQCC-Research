@@ -288,34 +288,6 @@ def optimal_separated_basis(table,low):
                 anchor=anchor,low_only=low_only,terms=terms)
 
 
-def audit_family(source,target,low_sets=((0,1,2),)):
-    """Read trusted exported V222 KMX, screen and write only exact rewrites.
-    The caller must pin the source family and verify the complete native
-    candidate before using it. Nothing here packages a submission.
-    """
-    source,target=Path(source),Path(target)
-    target.mkdir(parents=True,exist_ok=False)
-    reports=[]
-    for k in range(15):
-        p=source/f"angle_k_{k}.kmx"
-        a=replay_loader(p.read_text(),optimize=True)
-        (target/p.name).write_text(a["source"])
-        r={key:a[key] for key in ("ccx_before","ccx_after","cx_added","changes")}
-        r["loader"]=k
-        r["screens"]=[{key:v for key,v in optimal_separated_basis(a["table"],low).items()
-                       if key not in ("terms","anchor","low_only")} for low in low_sets]
-        reports.append(r)
-    return dict(status="EXACT_CLASSICAL_REPLAY_ONLY",
-                before=sum(r["ccx_before"] for r in reports),
-                after=sum(r["ccx_after"] for r in reports),
-                loaders=reports,official_verification=None,new_score=None)
-
-
-if __name__=="__main__":
-    import sys
-    print(json.dumps(audit_family(sys.argv[1],sys.argv[2]),indent=2))
-
-
 # Non-XOR extension. A term m -> v means dirty monomial m with its
 # address-dependent coefficient vector v. Boolean reduction uses x^2=x.
 def plus(x,y):
@@ -379,7 +351,7 @@ def replay_anf(source, *, inputs=None, optimize=False, cx_limit=96):
     else:
         prev,cur=map(tuple,inputs)
         n=len(prev)
-        if len(cur)!=n or not 1<=n<=SIZE or any(not 0<=int(x)<1<<W for x in prev+cur):
+        if len(cur)!=n or not 1<=n<=SIZE or any(not 0<=index(x)<1<<W for x in prev+cur):
             raise ValueError("transition inputs")
         full=(1<<(2*n))-1
         mask=(1<<n)-1
@@ -434,3 +406,59 @@ def replay_anf(source, *, inputs=None, optimize=False, cx_limit=96):
             raise AssertionError('symbolic differential')
     return dict(words=words,phases=phases,source=text,changes=changes,
                 before=charged,after=charged-len(changes))
+
+
+def specialize(polys,words):
+    """Evaluate ANF words at one input function per dirty bit."""
+    result=[]
+    for poly in polys:
+        z=0
+        for mask,coef in poly.items():
+            for j in bits(mask):
+                coef&=words[j]
+            z^=coef
+        result.append(z)
+    return result
+
+
+def audit_family(source,target,low_sets=((0,1,2),)):
+    """Write only full-dirty equivalent KMX. Screen the actual chained deltas."""
+    import hashlib
+    source,target=Path(source),Path(target)
+    pins=json.loads((Path(__file__).resolve().parents[2]/'receipts/v228-audit.json').read_text())['loaders']
+    paths=[source/f'angle_k_{k}.kmx' for k in range(15)]
+    reports=[]
+    output=[]
+    legal=(1<<1219)-1
+    previous=[0]*W
+    for k,p in enumerate(paths):
+        raw=p.read_bytes()
+        if hashlib.sha256(raw).hexdigest()!=pins[k]['kmx']:
+            raise ValueError(f'KMX pin mismatch at slot {k}')
+        a=replay_anf(raw.decode(),optimize=True)
+        if any(v&legal for poly in a['phases'] for v in poly.values()):
+            raise ValueError('uncorrected phase on legal inputs')
+        current=specialize(a['words'],previous)
+        if any((x^y)&legal for x,y in zip(previous,specialize(a['words'],current))):
+            raise ValueError('reverse transition')
+        delta=[x^y for x,y in zip(previous,current)]
+        table=tuple(sum(((v>>i)&1)<<j for j,v in enumerate(delta)) for i in range(SIZE))
+        previous=current
+        output.append(a['source'])
+        r=dict(ccx_before=a['before'],ccx_after=a['after'],changes=a['changes'],
+               cx_added=sum(v[2] for v in a['changes']),loader=k)
+        r['screens']=[{key:v for key,v in optimal_separated_basis(table,low).items()
+                       if key not in ('terms','anchor','low_only')} for low in low_sets]
+        reports.append(r)
+    target.mkdir(parents=True,exist_ok=False)
+    for path,text in zip(paths,output):
+        (target/path.name).write_text(text)
+    return dict(status="EXACT_CLASSICAL_REPLAY_ONLY",
+                before=sum(r["ccx_before"] for r in reports),
+                after=sum(r["ccx_after"] for r in reports),
+                loaders=reports,official_verification=None,new_score=None)
+
+
+if __name__=="__main__":
+    import sys
+    print(json.dumps(audit_family(sys.argv[1],sys.argv[2]),indent=2))
