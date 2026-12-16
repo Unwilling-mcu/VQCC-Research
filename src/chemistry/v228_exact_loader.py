@@ -68,7 +68,7 @@ def header():
     return out
 
 
-def parse(source):
+def parse(source, *, allow_overwrite=False):
     lines=[l.strip() for l in source.splitlines() if l.strip()]
     h=header()
     if lines[:len(h)]!=h:
@@ -92,7 +92,7 @@ def parse(source):
             if len(tail)!=1:
                 raise ValueError("invalid measurement")
             b=number(tail[0],"b")
-            if b in seen:
+            if b in seen and not allow_overwrite:
                 raise ValueError("reused measurement index")
             seen.add(b)
         elif op in ("Z","CZ") and tail:
@@ -314,3 +314,123 @@ def audit_family(source,target,low_sets=((0,1,2),)):
 if __name__=="__main__":
     import sys
     print(json.dumps(audit_family(sys.argv[1],sys.argv[2]),indent=2))
+
+
+# Non-XOR extension. A term m -> v means dirty monomial m with its
+# address-dependent coefficient vector v. Boolean reduction uses x^2=x.
+def plus(x,y):
+    d=x.copy()
+    for m,v in y.items():
+        w=d.get(m,0)^v
+        if w:
+            d[m]=w
+        else:
+            d.pop(m,None)
+    return d
+
+
+def times(x,y):
+    d={}
+    for m,v in x.items():
+        for n,w in y.items():
+            z=m|n
+            d[z]=d.get(z,0)^(v&w)
+    return {m:v for m,v in d.items() if v}
+
+
+def anf_coordinates(values,target,desired,constant):
+    pivots={}
+    def reduce(v,mask):
+        while v:
+            m=max(v)
+            pivot=m,v[m].bit_length()
+            if pivot not in pivots:
+                pivots[pivot]=v,mask
+                return None
+            d,b=pivots[pivot]
+            v=plus(v,d)
+            mask^=b
+        return mask
+    reduce(constant,CONST)
+    for i,v in enumerate(values):
+        if i!=target:
+            reduce(v,1<<i)
+    control=reduce(desired,0)
+    if control is not None:
+        check={}
+        for i in bits(control):
+            check=plus(check,constant if i==WIDTH else values[i])
+        if check!=desired or control>>target&1:
+            raise AssertionError("ANF dependency failure")
+    return control
+
+
+def replay_anf(source, *, inputs=None, optimize=False, cx_limit=96):
+    """Full-cube, arbitrary dirty words unless both legal transition inputs are given.
+
+    inputs=(previous,current) restricts the proof to the specified paired
+    forward and reverse rows. This weaker result cannot certify dirty words.
+    All HMR outcomes have independent sign coefficients even on bit reuse.
+    """
+    if inputs is None:
+        full=ONES
+        dirty=[{1<<j:ONES} for j in range(W)]
+        addresses=initial()[:N]
+    else:
+        prev,cur=map(tuple,inputs)
+        n=len(prev)
+        if len(cur)!=n or not 1<=n<=SIZE or any(not 0<=int(x)<1<<W for x in prev+cur):
+            raise ValueError("transition inputs")
+        full=(1<<(2*n))-1
+        mask=(1<<n)-1
+        addresses=[(v&mask)*(1+(1<<n)) for v in initial()[:N]]
+        def paired(rows):
+            return [({0:z} if z else {}) for j in range(W)
+                    for z in [sum(((index(x)>>j)&1)<<i for i,x in enumerate(rows))]]
+        dirty=paired(prev+cur)
+    one={0:full}
+    a=[({0:v} if v else {}) for v in addresses]+dirty+[{} for _ in range(WIDTH-N-W)]
+    start=a[:N]
+    out=header()
+    phases=[{}]
+    latest={}
+    changes=[]
+    charged=0
+    for op,qs,line in parse(source,allow_overwrite=True):
+        if op=='X':
+            a[qs[0]]=plus(a[qs[0]],one)
+        elif op=='CX':
+            a[qs[1]]=plus(a[qs[1]],a[qs[0]])
+        elif op=='CCX':
+            u,v,t=qs
+            p=times(a[u],a[v])
+            charged+=1
+            c=anf_coordinates(a,t,p,one) if optimize else None
+            a[t]=plus(a[t],p)
+            if c is not None and c.bit_count()<=cx_limit:
+                changes.append((charged,t,c.bit_count()))
+                out.extend(f"X q{t}" if i==WIDTH else f"CX q{i} q{t}" for i in bits(c))
+                continue
+        elif op=='HMR':
+            latest[int(line.split()[-1][1:])]=len(phases)
+            phases.append(a[qs[0]])
+            a[qs[0]]={}
+        elif op in ('Z','CZ'):
+            b=latest[int(line.split()[-1][1:])] if 'if' in line.split() else 0
+            p=a[qs[0]] if op=='Z' else times(a[qs[0]],a[qs[1]])
+            phases[b]=plus(phases[b],p)
+        else:
+            raise ValueError("unsupported operation")
+        out.append(line)
+    if a[:N]!=start or any(a[N+W:]):
+        raise ValueError("selection or scratch restoration failed")
+    words=a[N:N+W]
+    if inputs is not None and (words!=paired(cur+prev) or any(phases)):
+        raise ValueError("transition or phase mismatch")
+    text="\n".join(out)+"\n"
+    if optimize and changes:
+        check=replay_anf(text,inputs=inputs)
+        if (words,phases)!=(check['words'],check['phases']):
+            raise AssertionError('symbolic differential')
+    return dict(words=words,phases=phases,source=text,changes=changes,
+                before=charged,after=charged-len(changes))

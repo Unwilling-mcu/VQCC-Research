@@ -1,0 +1,220 @@
+{
+  "adopted_external_components": [],
+  "chemistry_with_T_angles": 623,
+  "external_verification": null,
+  "leaderboard": [
+    {
+      "rank": 1,
+      "score": 36.40105
+    },
+    {
+      "rank": 6,
+      "score": 35.20359
+    },
+    {
+      "rank": 1333,
+      "score": 33.63194
+    }
+  ],
+  "minimum_reported_T_angles": 6440.0,
+  "registry_comparison": {
+    "chemistry": {
+      "minimum_reported": {
+        "Q_total": "405",
+        "T_angles": "6440.0",
+        "author": "varianceofx",
+        "generator_ref": "",
+        "licence": "Apache-2.0",
+        "local_score_tier": "local official verifier, default salt",
+        "local_task_score": "244110462.7139651",
+        "rebuild": "",
+        "sha256": "2c7123e8d85838f9e1f24b2f25f1a9e89b6f9b9cf3c1d0d39e3098f3723efcec",
+        "source_kind": "unclassified",
+        "source_notebook_url": "https://www.kaggle.com/code/varianceofx/vqcc-positive-spectrum-refit",
+        "source_notebook_version": "1"
+      },
+      "minimum_with_generator_ref": {
+        "Q_total": "405",
+        "T_angles": "6936.0",
+        "author": "Danish Ali",
+        "generator_ref": "https://www.kaggle.com/datasets/danishlynxthembones/vqcc-thembones-milestone-generators",
+        "licence": "Apache-2.0",
+        "local_score_tier": "local official verifier, default salt",
+        "local_task_score": "255384620.96869984",
+        "rebuild": "unverified",
+        "sha256": "ec61af680c000696a2d92761da7cb26845ff1119995be7962848f9518159a47a",
+        "source_kind": "generator+pinned",
+        "source_notebook_url": "https://www.kaggle.com/datasets/danishlynxthembones/vqcc-thembones-milestone-set",
+        "source_notebook_version": "1"
+      },
+      "with_generator_ref": 12
+    },
+    "dqi": {
+      "minimum_reported": {
+        "Q_total": "",
+        "T_angles": "",
+        "author": "Atakan Aldemir",
+        "generator_ref": "",
+        "licence": "Apache-2.0",
+        "local_score_tier": "local official verifier, default salt",
+        "local_task_score": "305001512320.1086",
+        "rebuild": "",
+        "sha256": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
+        "source_kind": "unclassified",
+        "source_notebook_url": "https://www.kaggle.com/code/atakanaldemir/qcc-cost-surface-and-phase-checks",
+        "source_notebook_version": "24"
+      },
+      "minimum_with_generator_ref": {
+        "Q_total": "",
+        "T_angles": "",
+        "author": "Matt Liston",
+        "generator_ref": "https://www.kaggle.com/datasets/mliston/vqcc-milestone-generators-32-30740",
+        "licence": "Apache-2.0",
+        "local_score_tier": "local official verifier, default salt",
+        "local_task_score": "317508715032.3894",
+        "rebuild": "byte-exact",
+        "sha256": "3c03fa53dd86be8e2ea3caa5d37597d371bc49426605a57a6ae8d31adc3c2ef3",
+        "source_kind": "generator+pinned",
+        "source_notebook_url": "https://www.kaggle.com/code/mliston/vqcc-verified-three-task-set-32-30740",
+        "source_notebook_version": "5"
+      },
+      "with_generator_ref": 11
+    },
+    "invsqrt": {
+      "minimum_reported": {
+        "Q_total": "",
+        "T_angles": "",
+        "author": "Kaliden Aiarys",
+        "generator_ref": "",
+        "licence": "Apache-2.0",
+        "local_score_tier": "local official verifier, default salt",
+        "local_task_score": "60094.02180711832",
+        "rebuild": "",
+        "sha256": "339c232546dc31bb70d689ee07b884105f74f724380a2f524885ec743a977678",
+        "source_kind": "unclassified",
+        "source_notebook_url": "https://www.kaggle.com/code/kalidenaiarys/vqcc-33-63554-lb-seven-controls-dqi-audit",
+        "source_notebook_version": "4"
+      },
+      "minimum_with_generator_ref": {
+        "Q_total": "",
+        "T_angles": "",
+        "author": "Matt Liston",
+        "generator_ref": "https://www.kaggle.com/datasets/mliston/vqcc-milestone-generators-32-30740",
+        "licence": "Apache-2.0",
+        "local_score_tier": "local official verifier, default salt",
+        "local_task_score": "63035.528374193724",
+        "rebuild": "byte-exact",
+        "sha256": "50f0140e0b6f37d4728047fc0791cc85958ee40977a54d84ad597f94ee5c0e19",
+        "source_kind": "generator+pinned",
+        "source_notebook_url": "https://www.kaggle.com/code/mliston/vqcc-verified-three-task-set-32-30740",
+        "source_notebook_version": "5"
+      },
+      "with_generator_ref": 6
+    }
+  },
+  "registry_rows": 986,
+  "sources": {
+    "abc_license": {
+      "sha256": "819151b8f059a48f806c75732ef62b1f873b49b6a04fb128aed28bf87d3dcd6c",
+      "url": "https://raw.githubusercontent.com/berkeley-abc/abc/127be783a7132416d5a901b82277c98f468392b4/copyright.txt",
+      "utc": "2026-12-15T18:48:27.955213+00:00"
+    },
+    "abc_readme": {
+      "sha256": "00503e6e1098be0cf4cbce6756fba876c29f6e335d956daa6c6431edaac18670",
+      "url": "https://raw.githubusercontent.com/berkeley-abc/abc/127be783a7132416d5a901b82277c98f468392b4/README.md",
+      "utc": "2026-12-15T18:48:27.675932+00:00"
+    },
+    "and": {
+      "sha256": "1ba7377b2dcf56435574e20002ccc1e34cc42dab0b7f370b48ad7aea173fca42",
+      "url": "https://arxiv.org/abs/1709.06648",
+      "utc": "2026-12-15T18:48:00.427042+00:00"
+    },
+    "board": {
+      "sha256": "3556c795230c3b754cb9d65dc42c48aedaac15df98bfec8dc37162263519c204",
+      "url": "https://www.kaggle.com/api/i/competitions.LeaderboardService/GetLeaderboard?competitionId=161954",
+      "utc": "2026-12-16T14:20:56.420987+00:00"
+    },
+    "datasets": {
+      "sha256": "28f7c0ed84f1b2a245facd48e3c138e336f1805ef00904785c893c181daeaac4",
+      "url": "https://api.kaggle.com/v1/datasets/list?search=vqcc&sortBy=updated&pageSize=100",
+      "utc": "2026-12-16T14:20:55.612542+00:00"
+    },
+    "exp185": {
+      "sha256": "8fad40a929026ac6da467fcb3820e87a85255ee75eecdd3fa067ac96575cfa1c",
+      "url": "https://raw.githubusercontent.com/Acceleratorer/quantum-circuit-compilation-clean/fe700416888d6da9276f253da40736c9bc12ae80/experiments/exp-185/README.md",
+      "utc": "2026-12-16T14:21:25.419978+00:00"
+    },
+    "exp186": {
+      "sha256": "c09442a9d4452648176cef053eafae067ffa52800885e5dd59d6a784bb52320a",
+      "url": "https://raw.githubusercontent.com/Acceleratorer/quantum-circuit-compilation-clean/fe700416888d6da9276f253da40736c9bc12ae80/experiments/exp-186/README.md",
+      "utc": "2026-12-16T14:21:25.413867+00:00"
+    },
+    "generators": {
+      "sha256": "0402e24d3a4f690d143a63911757062290fa33b23f26965dfaaebbe4417c1dbe",
+      "url": "https://www.kaggle.com/api/v1/datasets/view/manwithacat/vqcc-own-circuit-generators",
+      "utc": "2026-12-16T14:20:54.548941+00:00"
+    },
+    "ledger": {
+      "sha256": "509b40cd9bb66ad6b2274b3fd7c23bb0e7672aa86f807aebd869072cd8b7424c",
+      "url": "https://api.kaggle.com/v1/datasets/download/manwithacat/vqcc-chemistry-negative-results/ledger.csv?datasetVersionNumber=53",
+      "utc": "2026-12-15T18:48:51.836145+00:00"
+    },
+    "logic": {
+      "sha256": "ef5bb14fe793bde6390bc612fabce75953cb6751341c61e21820dff2a20733f0",
+      "url": "https://raw.githubusercontent.com/lsils/mockturtle/a113aa4491ffa6eac8ca99a93d81c365a45358d7/include/mockturtle/algorithms/exact_mc_synthesis.hpp",
+      "utc": "2026-12-15T18:48:27.999833+00:00"
+    },
+    "manifest": {
+      "sha256": "423f50411b8f75899723c1d6a6adfe368fb016a064e023e6ba7e7f4584077069",
+      "url": "https://api.kaggle.com/v1/datasets/download/manwithacat/vqcc-apache-public-picks/manifest.csv?datasetVersionNumber=35",
+      "utc": "2026-12-16T14:21:30.076406+00:00"
+    },
+    "negative": {
+      "sha256": "c548cf0888bd5cff91b9f9a1ad60fbd80769d997584e27199f1eba643da48d02",
+      "url": "https://api.kaggle.com/v1/datasets/view/manwithacat/vqcc-chemistry-negative-results",
+      "utc": "2026-12-16T14:20:55.462124+00:00"
+    },
+    "picks": {
+      "sha256": "0a096399c7f41a4b7cb72f2854cd2c8faab4d59116db92df4f7eb8754e44e35f",
+      "url": "https://api.kaggle.com/v1/datasets/view/manwithacat/vqcc-apache-public-picks",
+      "utc": "2026-12-16T14:20:55.478408+00:00"
+    },
+    "polytof": {
+      "sha256": "9695b6b4a2b252f74b45d43ee2c03cd5b2f21fa540453fb3d97855bf832ecbd5",
+      "url": "https://arxiv.org/abs/2602.15285",
+      "utc": "2026-12-15T18:48:00.565113+00:00"
+    },
+    "qrom": {
+      "sha256": "00ee0205a3d870c951f8181910fd4cd9986bd7cc369ad34c9d53087c374e0e6a",
+      "url": "https://arxiv.org/abs/1812.00954",
+      "utc": "2026-12-15T18:48:00.405757+00:00"
+    },
+    "repo": {
+      "sha256": "f7a7e8451e4147b49a10f8d109990a7674cba11928b1aa3f531feda73cc4d41c",
+      "url": "https://api.github.com/repos/Acceleratorer/quantum-circuit-compilation-clean",
+      "utc": "2026-12-16T14:21:25.294104+00:00"
+    },
+    "resub": {
+      "sha256": "a260fd802b905a6fc46d599b18cbdfc3118334c129d6f42ce5dd7be3d31b152e",
+      "url": "https://raw.githubusercontent.com/lsils/mockturtle/a113aa4491ffa6eac8ca99a93d81c365a45358d7/include/mockturtle/algorithms/xag_resub.hpp",
+      "utc": "2026-12-15T18:48:28.011340+00:00"
+    },
+    "rules": {
+      "sha256": "293278c8ee0841603fbbb9311a8754da071e271fe1f2b212b048c5cee7db8218",
+      "url": "https://www.kaggle.com/api/i/competitions.PageService/ListPages?competitionId=161954",
+      "utc": "2026-12-16T14:20:54.444714+00:00"
+    },
+    "xag": {
+      "sha256": "393f3e3a7605d5217e13256b1c81df435c5fb8a2fb57d7866bcc956cdebcb5e7",
+      "url": "https://raw.githubusercontent.com/lsils/mockturtle/a113aa4491ffa6eac8ca99a93d81c365a45358d7/include/mockturtle/algorithms/xag_optimization.hpp",
+      "utc": "2026-12-15T18:48:28.025255+00:00"
+    },
+    "xagpaper": {
+      "sha256": "9c89f75958a617bb1c63491f8757e3a476ef115a34cb8af6b1283f82a0094fc8",
+      "url": "https://arxiv.org/abs/1908.01609",
+      "utc": "2026-12-15T18:48:00.767509+00:00"
+    }
+  },
+  "target_first": 36.40106,
+  "target_sixth": 35.2036
+}
