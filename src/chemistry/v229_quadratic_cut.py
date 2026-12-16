@@ -10,14 +10,13 @@ The basis cost does NOT include preparation, routing, cleanup or phases.
 """
 import json
 import sys
-from dataclasses import dataclass
-from itertools import combinations
+from collections import Counter
 from pathlib import Path
 
 import numpy as np
 
 from .v228_product_space import windows
-from .v228_exact_loader import bits
+from .v228_exact_loader import bits, xor
 from .v228_verify import ROOT, digest, require
 
 
@@ -152,27 +151,26 @@ def screen(entry, ops, output, max_products=14, max_dimension=8):
     if len(output) != 128 or len(entry) != 129:
         raise ValueError("unexpected protected loader boundary shape")
     s = Span()
-    s.add(entry[-1])  # constant first; the caller supplies full legal mask
-    for x in entry[:-1]:
-        s.add(x)
+    full = entry[-1]
+    if full <= 0 or full & (full + 1) or any(x & ~full for x in entry):
+        raise ValueError("invalid truth table or constant")
+    s.add(full)
+    wires = []
+    for i, x in enumerate(entry[:-1]):
+        if s.add(x):
+            wires.append(i)
     n = len(s.vectors) - 1
     forms = [quadratic(s.exact(a), s.exact(b)) for a, b in ops]
     quantities = []
     sigs = []
     for outmask in output:
-        if not outmask:
-            continue
         q = zero()
         for i in bits(outmask):
             if i >= len(forms):
                 raise ValueError("out-of-range product dependency")
             q = qxor(q, forms[i])
-        if q[2]:
-            quantities.append(q)
-            sigs.append(signature(q[2], n))
-    if not quantities:
-        return dict(ops=len(ops), output_dimension=0,
-                    status="no_quadratic_output")
+        quantities.append(q)
+        sigs.append(signature(q[2], n))
     span = Span()
     original_basis = []
     for sig in sigs:
@@ -183,7 +181,7 @@ def screen(entry, ops, output, max_products=14, max_dimension=8):
         return dict(ops=len(ops), output_dimension=d,
                     status="basis_dimension_limit")
     qmask = []
-    old = 0
+
     # Original basis functions provide a coordinate frame for the output.
     for i in range(1, 1 << d):
         sig = 0
@@ -200,17 +198,45 @@ def screen(entry, ops, output, max_products=14, max_dimension=8):
                 break
     if len(plan) != d:
         raise AssertionError("missing quadratic basis")
-    for q, sig in zip(quantities, sigs):
+    # Record the nonlinear contribution only. Linear transport by the
+    # original X/CX backbone is unchanged and must be added by an emitter.
+    def physical(mask):
+        return sum(1 << wires[i] for i in bits(mask))
+
+    def table(mask):
+        return xor(entry[j] for j in bits(mask))
+
+    products = []
+    for _, _, _, (_, _, pairs) in plan:
+        products.extend((physical(a), physical(b)) for a, b in pairs)
+    corrections = []
+    for row, q, sig in zip(output, quantities, sigs):
         om = span.exact(sig)
         choicemask = chosen.exact(om)
-        recovered = 0
-        for i in bits(choicemask):
-            recovered ^= plan[i][2]
-        if recovered != sig:
-            raise AssertionError("quadratic basis replay failed")
+        const, linear, _ = q
+        actual = zero()
+        flags = 0
+        offset = 0
+        for i, (_, _, _, (fc, fl, pairs)) in enumerate(plan):
+            if choicemask >> i & 1:
+                const ^= fc
+                linear ^= fl
+                for j, (a, b) in enumerate(pairs):
+                    flags |= 1 << (offset+j)
+                    actual = qxor(actual, quadratic(a << 1, b << 1))
+            offset += len(pairs)
+        if qxor(actual, (const, linear, frozenset())) != q:
+            raise AssertionError("formal affine/quadratic replay")
+        correction = physical(linear) | (const << 128)
+        got = table(correction) ^ xor(table(products[j][0]) & table(products[j][1])
+                                      for j in bits(flags))
+        if got != xor(ops[j][0] & ops[j][1] for j in bits(row)):
+            raise AssertionError("physical truth-table replay")
+        corrections.append((correction, flags))
     cost = sum(z[0] for z in plan)
     return dict(ops=len(ops), output_dimension=d, independent_entry=n,
-                scalar_lower_bound=max(len(factor(q)[2]) for q in quantities),
+                formal_scalar_lower_bound=max(t[0] for t in qmask) if qmask else 0,
+                products=products, output_corrections=corrections,
                 separated_basis_upper_bound=cost,
                 theoretical_saving=max(0,len(ops)-cost),
                 status="mathematical_candidate" if cost<len(ops)
@@ -227,31 +253,42 @@ def campaign(kmx, npz):
     require(digest(npz)==manifest['dfthcsos/submission.npz'], "protected factorization")
     with np.load(npz,allow_pickle=False) as z:
         words=z['angle_words']
-    previous=[0]*1219
-    summary=[]
-    for k,pin in enumerate(pins):
-        p=kmx/f"angle_k_{k}.kmx"
-        require(digest(p)==pin['kmx'], "protected loader export")
-        current=[sum(int(x)<<(7*j) for j,x in enumerate(row))
-                 for row in words[:,5*k:5*k+5]]
-        cells=[]
-        total=0
-        for i,cut in enumerate(windows(p.read_text(),previous,current)):
-            result=screen(*cut)
-            if result:
-                cells.append(dict(window=i,**result))
-                total+=result.get("theoretical_saving",0)
-        summary.append(dict(slot=k,windows_screened=len(cells),
-                            hypothetical_upper_savings=total,
-                            mathematical_candidates=[r for r in cells
-                                if r.get('status')=='mathematical_candidate']))
-        previous=current
-    return dict(status="MATHEMATICAL_CUT_SCREEN_ONLY",
-                scope="Three-plus-gate quadratic output bases on exact V228 windows",
-                full_native_candidate=None, new_score=None,
-                note="No candidate may be promoted without coherent replacement, phase and scratch proofs, width and official verifier.",
-                slots=summary)
+    counts = Counter()
+    slots = []
+    for k in [0, 1, 5, 7, 11, 2, 3, 4, 6, 8, 9, 10, 12, 13, 14]:
+        p = kmx/f"angle_k_{k}.kmx"
+        require(digest(p) == pins[k]["kmx"], "protected loader export")
+
+        def packed(slot):
+            return [sum(int(x) << (7*j) for j, x in enumerate(row))
+                    for row in words[:, 5*slot:5*slot+5]]
+
+        tally = Counter()
+        candidates = []
+        for i, cut in enumerate(windows(p.read_text(), packed(k-1) if k else [0]*1219, packed(k))):
+            size = len(cut[1])
+            tally["windows"] += 1
+            tally["ccx"] += size
+            if size < 3 or size > 14:
+                tally["under_three" if size < 3 else "over_fourteen"] += 1
+                continue
+            tally["bounded"] += 1
+            result = screen(*cut)
+            tally[result["status"]] += 1
+            if result["status"] == "basis_dimension_limit":
+                continue
+            tally["factored_ccx"] += size
+            tally["basis_cost"] += result["separated_basis_upper_bound"]
+            tally["coupled_rows_present"] += int(any(m.bit_count() >= 3 for m in cut[2]))
+            tally["saving"] += result["theoretical_saving"]
+            if result["theoretical_saving"]:
+                candidates.append(dict(window=i, **result))
+        require(tally["ccx"] == pins[k]["before"], "incomplete partition")
+        slots.append(dict(slot=k, counts=dict(tally), candidates=candidates))
+        counts.update(tally)
+    return dict(scope="Paired legal product contributions only. No phase or routing claim.",
+                totals=dict(counts), slots=slots, native_candidate=None, score=None)
 
 
-if __name__=="__main__":
-    print(json.dumps(campaign(Path(sys.argv[1]),Path(sys.argv[2])),indent=2))
+if __name__ == "__main__":
+    print(json.dumps(campaign(Path(sys.argv[1]), Path(sys.argv[2])), indent=2))

@@ -66,3 +66,49 @@ class V229QuadraticCut(unittest.TestCase):
         s.add(0b011)
         with self.assertRaises(ValueError):
             s.exact(0b101)
+
+    def test_independent_polar_image(self):
+        # Evaluate every 4-variable Boolean quadratic, derive polar image
+        # cardinality by finite differences without elimination.
+        for mask in range(1024):
+            edges = [(i,j) for i in range(4) for j in range(i+1,4)]
+            q = (1, mask >> 6, frozenset(e for j,e in enumerate(edges) if mask >> j & 1))
+            truth = [1 ^ ((x & (mask >> 6)).bit_count() % 2) ^
+                     (sum((x >> a & 1)*(x >> b & 1) for a,b in q[2]) % 2)
+                     for x in range(16)]
+            images = {tuple(truth[x ^ y] ^ truth[x] ^ truth[y] ^ truth[0]
+                            for y in [1,2,4,8]) for x in range(16)}
+            f = factor(q)
+            self.assertEqual(len(images), 4**len(f[2]))
+            self.assertEqual(truth, [factor_value(f,x) for x in range(16)])
+
+    def test_witness_replays_all_physical_rows(self):
+        from functools import reduce
+        from operator import xor
+        a,b,c,d = (0xaaaa,0xcccc,0xf0f0,0xff00)
+        entry = [0]*128+[65535]
+        entry[3:6] = [65535,a,a^65535]
+        entry[72:75] = [b,c,d]
+        ops = [(a^65535,b),(a,c),(c,b),(d,a^b),(a,a),(65535,65535)]
+        rows = list(range(64))*2
+        r = screen(entry,ops,rows)
+        def read(v,m):
+            return reduce(xor,(x for i,x in enumerate(v) if m>>i & 1),0)
+        terms = [read(entry,u)&read(entry,v) for u,v in r['products']]
+        self.assertEqual([read([x&y for x,y in ops],m) for m in rows],
+                         [read(entry,m)^read(terms,t) for m,t in r['output_corrections']])
+        flat = screen(entry,ops,[48]*128)
+        self.assertEqual(flat['separated_basis_upper_bound'],0)
+        self.assertEqual(read(entry,flat['output_corrections'][0][0]),a^65535)
+        with self.assertRaises(ValueError):
+            screen(entry[:-1]+[0],ops,rows)
+        with self.assertRaises(ValueError):
+            screen(entry,ops,[64]*128)
+
+    def test_dependency_and_phase_barriers(self):
+        from src.chemistry.v228_product_space import windows
+        from src.chemistry.v228_exact_loader import header
+        text = '\n'.join(header()+['CCX q0 q1 q46','CCX q46 q2 q47',
+            'Z q47','CCX q3 q4 q48','HMR q48 b0','CCX q5 q6 q49',
+            'CZ q5 q6 if b0','CCX q7 q8 q50','HMR q50 b0'])
+        self.assertEqual([len(o) for _,o,_ in windows(text,[0]*8,[0]*8)],[1]*5)
