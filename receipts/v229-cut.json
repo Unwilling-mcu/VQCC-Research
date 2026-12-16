@@ -1,0 +1,263 @@
+{
+  "scope": "Paired legal product contributions only. No phase or routing claim.",
+  "totals": {
+    "windows": 1100,
+    "ccx": 3220,
+    "over_fourteen": 31,
+    "under_three": 982,
+    "bounded": 87,
+    "no_separated_basis_gain": 84,
+    "factored_ccx": 343,
+    "basis_cost": 343,
+    "coupled_rows_present": 30,
+    "saving": 0,
+    "basis_dimension_limit": 3
+  },
+  "slots": [
+    {
+      "slot": 0,
+      "counts": {
+        "windows": 149,
+        "ccx": 244,
+        "over_fourteen": 3,
+        "under_three": 143,
+        "bounded": 3,
+        "no_separated_basis_gain": 3,
+        "factored_ccx": 13,
+        "basis_cost": 13,
+        "coupled_rows_present": 3,
+        "saving": 0
+      },
+      "candidates": []
+    },
+    {
+      "slot": 1,
+      "counts": {
+        "windows": 151,
+        "ccx": 239,
+        "bounded": 5,
+        "basis_dimension_limit": 1,
+        "under_three": 144,
+        "no_separated_basis_gain": 4,
+        "factored_ccx": 16,
+        "basis_cost": 16,
+        "coupled_rows_present": 4,
+        "saving": 0,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    },
+    {
+      "slot": 5,
+      "counts": {
+        "windows": 147,
+        "ccx": 239,
+        "bounded": 5,
+        "basis_dimension_limit": 1,
+        "under_three": 140,
+        "no_separated_basis_gain": 4,
+        "factored_ccx": 15,
+        "basis_cost": 15,
+        "coupled_rows_present": 4,
+        "saving": 0,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    },
+    {
+      "slot": 7,
+      "counts": {
+        "windows": 148,
+        "ccx": 239,
+        "bounded": 6,
+        "basis_dimension_limit": 1,
+        "under_three": 140,
+        "no_separated_basis_gain": 5,
+        "factored_ccx": 18,
+        "basis_cost": 18,
+        "coupled_rows_present": 5,
+        "saving": 0,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    },
+    {
+      "slot": 11,
+      "counts": {
+        "windows": 157,
+        "ccx": 238,
+        "bounded": 3,
+        "no_separated_basis_gain": 3,
+        "factored_ccx": 18,
+        "basis_cost": 18,
+        "coupled_rows_present": 3,
+        "saving": 0,
+        "under_three": 152,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    },
+    {
+      "slot": 2,
+      "counts": {
+        "windows": 40,
+        "ccx": 205,
+        "bounded": 5,
+        "no_separated_basis_gain": 5,
+        "factored_ccx": 21,
+        "basis_cost": 21,
+        "coupled_rows_present": 1,
+        "saving": 0,
+        "under_three": 33,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    },
+    {
+      "slot": 3,
+      "counts": {
+        "windows": 34,
+        "ccx": 200,
+        "bounded": 8,
+        "no_separated_basis_gain": 8,
+        "factored_ccx": 29,
+        "basis_cost": 29,
+        "coupled_rows_present": 1,
+        "saving": 0,
+        "under_three": 24,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    },
+    {
+      "slot": 4,
+      "counts": {
+        "windows": 36,
+        "ccx": 205,
+        "bounded": 6,
+        "no_separated_basis_gain": 6,
+        "factored_ccx": 24,
+        "basis_cost": 24,
+        "coupled_rows_present": 1,
+        "saving": 0,
+        "under_three": 28,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    },
+    {
+      "slot": 6,
+      "counts": {
+        "windows": 35,
+        "ccx": 205,
+        "bounded": 8,
+        "no_separated_basis_gain": 8,
+        "factored_ccx": 29,
+        "basis_cost": 29,
+        "coupled_rows_present": 2,
+        "saving": 0,
+        "under_three": 25,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    },
+    {
+      "slot": 8,
+      "counts": {
+        "windows": 32,
+        "ccx": 205,
+        "bounded": 6,
+        "no_separated_basis_gain": 6,
+        "factored_ccx": 25,
+        "basis_cost": 25,
+        "coupled_rows_present": 1,
+        "saving": 0,
+        "under_three": 24,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    },
+    {
+      "slot": 9,
+      "counts": {
+        "windows": 37,
+        "ccx": 199,
+        "bounded": 6,
+        "no_separated_basis_gain": 6,
+        "factored_ccx": 24,
+        "basis_cost": 24,
+        "coupled_rows_present": 1,
+        "saving": 0,
+        "under_three": 29,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    },
+    {
+      "slot": 10,
+      "counts": {
+        "windows": 32,
+        "ccx": 199,
+        "bounded": 5,
+        "no_separated_basis_gain": 5,
+        "factored_ccx": 25,
+        "basis_cost": 25,
+        "coupled_rows_present": 1,
+        "saving": 0,
+        "under_three": 25,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    },
+    {
+      "slot": 12,
+      "counts": {
+        "windows": 36,
+        "ccx": 205,
+        "bounded": 7,
+        "no_separated_basis_gain": 7,
+        "factored_ccx": 26,
+        "basis_cost": 26,
+        "coupled_rows_present": 1,
+        "saving": 0,
+        "under_three": 27,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    },
+    {
+      "slot": 13,
+      "counts": {
+        "windows": 33,
+        "ccx": 199,
+        "bounded": 6,
+        "no_separated_basis_gain": 6,
+        "factored_ccx": 29,
+        "basis_cost": 29,
+        "coupled_rows_present": 1,
+        "saving": 0,
+        "under_three": 25,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    },
+    {
+      "slot": 14,
+      "counts": {
+        "windows": 33,
+        "ccx": 199,
+        "bounded": 8,
+        "no_separated_basis_gain": 8,
+        "factored_ccx": 31,
+        "basis_cost": 31,
+        "coupled_rows_present": 1,
+        "saving": 0,
+        "under_three": 23,
+        "over_fourteen": 2
+      },
+      "candidates": []
+    }
+  ],
+  "native_candidate": null,
+  "score": null
+}
