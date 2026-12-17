@@ -1,0 +1,73 @@
+{
+  "model": "fixed S, 7 groups, 127 atoms each, spectral interleaving, balanced tree",
+  "addresses": 965,
+  "selection_bits": 10,
+  "resources": [
+    {
+      "channels": 40,
+      "batch": 5,
+      "loaders": 15,
+      "Q": 404,
+      "nonloader": 5319,
+      "at_inherited_loader_count": {
+        "T": 11759,
+        "Q2T": 1919256944,
+        "cost_at_inherited_lambda": 222626101.56926107
+      },
+      "conditional_34_max_per_pass": 3580,
+      "PSD_rank_floor": 0.023334023221735833
+    },
+    {
+      "channels": 40,
+      "batch": 8,
+      "loaders": 10,
+      "Q": 425,
+      "nonloader": 5319,
+      "at_inherited_loader_count": {
+        "T": 11759,
+        "Q2T": 2123969375,
+        "cost_at_inherited_lambda": 234198250.41320783
+      },
+      "conditional_34_max_per_pass": 3271,
+      "PSD_rank_floor": 0.023334023221735833
+    },
+    {
+      "channels": 42,
+      "batch": 5,
+      "loaders": 15,
+      "Q": 404,
+      "nonloader": 5443,
+      "at_inherited_loader_count": {
+        "T": 11883,
+        "Q2T": 1939495728,
+        "cost_at_inherited_lambda": 224973719.27438807
+      },
+      "conditional_34_max_per_pass": 3518,
+      "PSD_rank_floor": 0.01857333717357437
+    },
+    {
+      "channels": 42,
+      "batch": 8,
+      "loaders": 10,
+      "Q": 425,
+      "nonloader": 5443,
+      "at_inherited_loader_count": {
+        "T": 11883,
+        "Q2T": 2146366875,
+        "cost_at_inherited_lambda": 236667897.75152212
+      },
+      "conditional_34_max_per_pass": 3209,
+      "PSD_rank_floor": 0.01857333717357437
+    }
+  ],
+  "channels42_continuous": {
+    "residual": 0.26692797417043357,
+    "singular_min": 0.006424834863225774
+  },
+  "channels42_seven_bit": {
+    "residual": 0.4413309967429299,
+    "singular_min": 0.0056653708798174805
+  },
+  "tolerance": 0.02,
+  "verified_score": null
+}
