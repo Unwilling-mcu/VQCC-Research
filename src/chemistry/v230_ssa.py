@@ -29,7 +29,6 @@ class Loader:
             {1 << j:ONES} for j in range(35)] + [{} for _ in range(82)]
         self.linear = [1 << i for i in range(46)] + [0]*82
         self.ports = []
-        self.labels = []
         epoch = 0
         for i,(op,qs,line) in enumerate(parse(text,allow_overwrite=True)):
             src = tuple(self.current[q] for q in qs)
@@ -54,7 +53,7 @@ class Loader:
                 self.phase.append(a[0])
                 val, mask = {}, 0
             elif op in ('Z','CZ'):
-                if ' if ' in line:
+                if 'if' in line.split():
                     outcome = self.bindings[line.split()[-1]]
                 sign = a[0] if op == 'Z' else times(*a)
                 self.phase[outcome] = plus(self.phase[outcome],sign)
@@ -115,7 +114,7 @@ class Loader:
                 sign ^= b & w[q[0]]
                 w[q[0]] = 0
             else:
-                cond = outcomes[line.split()[-1]] if ' if ' in line else ONES
+                cond = outcomes[line.split()[-1]] if 'if' in line.split() else ONES
                 sign ^= cond & w[q[0]] & w[q[-1]]
         require(w==specialize(self.outputs,dirty),'dirty differential')
         require(len(draws)==len(self.phase),'instrument size')
