@@ -1,0 +1,35 @@
+{
+  "parent": "fb09e91651da947ea1e8c9d1ab60ca4f0f438ac8",
+  "implementation": "71012f2fe80c860b357a574c33f5f748c3140de9",
+  "sha256": {
+    "receipts/v230-joint.json": "5b0c5caed0f911c6716452d2c336f66b013e77faa5724f848c604b284ba82370",
+    "receipts/v230-spectral.json": "dcb9344e12097992e7a746bc971e69e87dc9c4e3b89345b59bd5d03bbe3cb00d",
+    "receipts/v228-audit.json": "6a928f48909f12eba0dfbe64a445ae63a3a003ec1081b148550488c1af41ea4c",
+    "receipts/v229-global.json": "19fec7a804a2c27758fed748b35b13508a12694f8b832cde087e7c0d6a1e7b6c",
+    "receipts/v225-baseline.json": "c330d17f38c4f020e5a4f42b05b40f58867da13d6b947002317c4745072b32f6",
+    "receipts/v222-verified.json": "6e495233c81ff0ff0852ae42301f8b56d536a40da70249b89e5425b60379a307"
+  },
+  "identical_replay": [
+    "receipts/v228-audit.json",
+    "receipts/v229-global.json",
+    "receipts/v225-baseline.json",
+    "receipts/v230-joint.json"
+  ],
+  "tests": 95,
+  "failures": 0,
+  "seconds": 19.038,
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "z3_solver": "4.13.4.0",
+  "leaderboard": {
+    "endpoint": "https://www.kaggle.com/api/i/competitions.LeaderboardService/GetLeaderboard?competitionId=161954",
+    "utc": "December 17 13:28",
+    "rank": 1429,
+    "score": 33.63194,
+    "sixth": 35.26542,
+    "leader": 36.64949
+  },
+  "promoted": 0,
+  "official_candidate_verification": false,
+  "new_score": null
+}
