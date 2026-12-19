@@ -17,7 +17,7 @@ MEMBERS = {'dqi.kmb', 'invsqrt.kmb', 'dfthcsos/submission.npz'} | {
 TASKS = {'dqi', 'invsqrt', 'dfthcsos'}
 
 
-def validate_evidence(proof, pins):
+def validate_evidence(proof, pins, seed=''):
     for label, hashes in [('before',proof['baseline_members']),('after',proof['members'])]:
         for task in sorted(TASKS):
             report = proof['official_receipts'][label+'/'+task]
@@ -30,7 +30,9 @@ def validate_evidence(proof, pins):
             if (signature['artifact_sha256']!=identity or
                     signature['verifier_sha256']!=pins[official.SCRIPTS[task]] or
                     signature['runtime']['kickmix_sha256']!=pins['kickmix/kickmix.so'] or
-                    report['pass'] is not True or report['timed_out'] is not False or report['salt']!=''):
+                    report['pass'] is not True or report['timed_out'] is not False or report['salt']!=seed or
+                    (seed and signature['args'][-2:]!=['--seed',seed]) or
+                    (not seed and '--seed' in signature.get('args',[]))):
                 raise ValueError('Official receipt mismatch for '+label+'/'+task)
             stdout = Path(report['stdout_path'])
             if digest(stdout)!=report['stdout_sha256'] or digest(Path(report['stderr_path']))!=report['stderr_sha256']:
@@ -43,13 +45,25 @@ def validate_evidence(proof, pins):
 
 def package(root, receipt, output):
     proof = json.loads(receipt.read_text())
-    protected = json.loads((Path(__file__).resolve().parents[2]/'baseline/members.json').read_text())
+    repo = Path(__file__).resolve().parents[2]
+    paired = proof.get('baseline_version') == 'V222'
+    if paired:
+        protected = json.loads((repo/'receipts/v222-verified.json').read_text())['archive']['members']
+    else:
+        protected = json.loads((repo/'baseline/members.json').read_text())
     if (proof['baseline_members'] != protected or set(protected) != MEMBERS
             or set(proof['members']) != MEMBERS or proof['members'] == protected
             or proof['full_official_pass'] is not True or proof['material_gain_reviewed'] is not True):
         raise ValueError('Missing reviewed full verification or member set')
     pins=json.loads((Path(__file__).resolve().parents[2]/'configs/official-pins.json').read_text())
     validate_evidence(proof,pins)
+    if paired:
+        holdout = proof['holdout']
+        validate_evidence(dict(holdout, baseline_members=protected, members=proof['members']),
+                          pins, '231083')
+        for panel in (proof,holdout):
+            if not official.gm(panel['after']) > official.gm(panel['before']):
+                raise ValueError('Missing paired improvement')
     costs = []
     for label in ('before', 'after'):
         values = proof[label]
