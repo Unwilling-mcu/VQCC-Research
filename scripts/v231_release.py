@@ -11,6 +11,7 @@ from pathlib import Path
 from scripts.v231_control import ROOT, SEED, PairedRunner, require
 from src.verification.official_runner_v164 import gm, save_json, sha
 from src.verification.publication import submission_run
+from src.verification.v231_package import prepare
 
 INVERTER = '6b4fea0dd9f213401097b9ac8caee5293ed24acb5604a502c2dee14a98b92d42'
 CHEM = '0d58cb083ec2e127086342f6b1c52ba21736542b6c7341684944ada9e307afaa'
@@ -109,7 +110,7 @@ def run(official, location, working, resume_dir=None):
                      material_gain_reviewed=True,holdout_seed=SEED,public_score=None)
         receipt = pub.logs/'review.json'
         save_json(receipt,proof)
-        pub.prepare(after,receipt)
+        prepare(pub,after,receipt)
         print('Archive SHA-256',pub.result[1],flush=True)
 
 

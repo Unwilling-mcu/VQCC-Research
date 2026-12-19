@@ -24,6 +24,140 @@
   },
   "native": {
     "default": {
+      "baseline/dfthcsos": {
+        "elapsed_seconds": 32.031,
+        "raw": {
+          "batch_size": 5,
+          "brot": 7,
+          "lambda_eff": 46.86237833613459,
+          "metrics": {
+            "E_SOS": -22144.188248000017,
+            "E_gap": 3.914898000017274,
+            "Lambda": 282.4350633988162,
+            "error_1": 0.019999999959999796,
+            "error_2": 0.01999999996201379,
+            "gap_in_domain": true,
+            "lambda_eff": 46.86237833613459
+          },
+          "num_circuits": 15,
+          "num_ops": 610470,
+          "num_qubits": 405,
+          "reaction_depth": 1172,
+          "resources": {
+            "angles_persistent_qubits": 35,
+            "angles_qubits": 128,
+            "angles_selection_qubits": 11,
+            "angles_temporary_qubits": 82,
+            "angles_toffoli": 6440.0,
+            "angles_toffoli_per_pass": 3220.0,
+            "angles_within_cap": true,
+            "brot": 7,
+            "givens_rotations_toffoli": 1950,
+            "heuristic_persistent_qubits": 83,
+            "heuristic_qubits": 370,
+            "heuristic_temporary_qubits": 287,
+            "heuristic_toffoli": 6422,
+            "inner_state_prep_persistent_qubits": 43,
+            "inner_state_prep_qubits": 330,
+            "inner_state_prep_temporary_qubits": 287,
+            "inner_state_prep_toffoli": 4137,
+            "keep_bits": 10,
+            "outer_state_prep_persistent_qubits": 40,
+            "outer_state_prep_qubits": 130,
+            "outer_state_prep_temporary_qubits": 90,
+            "outer_state_prep_toffoli": 335,
+            "persistent_qubits": 118,
+            "qubits": 405,
+            "temporary_qubits": 287,
+            "toffoli": 12862.0
+          },
+          "score": 244111283.61454204,
+          "status": "PASS",
+          "submission_sha256": "b4cfadc32adefb211be93cf8428a2983f51c4cf7b6a5f9272643e3bb1e45e26e",
+          "toffoli_count": 12862.0,
+          "verified_shots": 78016
+        },
+        "signature": {
+          "args": [
+            "--shots-per-address",
+            "64"
+          ],
+          "artifact_sha256": "b30fc5cb58e3a0823de22ff2ba47a7a8cc7e7e15a6e0e1c55a95a03e14394d50",
+          "npz_sha256": "29874860b2c1f10fdc15852c5be38464c5ee863e0f0c884b8b7929bfa7cc95f1",
+          "required_shots": 78016,
+          "runtime": {
+            "kickmix_sha256": "c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e",
+            "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]"
+          },
+          "task": "dfthcsos",
+          "verifier_sha256": "0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d",
+          "verifier_tree_sha256": "9e8d06aca64d13a1a53c0f453501e6b3b94b58d798845364b8451dec2baac9f0"
+        },
+        "stderr_sha256": "23b679e28cd8f50aa617797dbea00c7c1b854c68ec693fc4a532dab189ad4325",
+        "stdout_sha256": "08e819dea26a0be9447709e05bdae96fc675a2d63982a69f22a260aa63731608"
+      },
+      "baseline/dqi": {
+        "elapsed_seconds": 600.705,
+        "raw": {
+          "circuit_sha256": "3fb3bafb43fe78f55c2d3f8b8ca996dd20738f177992cef3fca227b481ffcc0f",
+          "degree": 12,
+          "effective_error_rate": 0.0009104197583220583,
+          "empirical_error_rate": 9.765625e-06,
+          "log2_delta": -128.0,
+          "m": 4095,
+          "max_toffoli_count": 318962,
+          "mean_error_weight": 31.046737331746634,
+          "n": 70,
+          "num_bits": 691866,
+          "num_ops": 132046043,
+          "num_qubits": 900,
+          "phase_errors": 0,
+          "r": 2016,
+          "reaction_depth": 40915,
+          "repetition_factor": 1.1967314991687559,
+          "score": 306423123329.58777,
+          "shot_operation_counts": {
+            "BIT_INVERT": 1892770816592,
+            "BIT_STORE0": 563657161398,
+            "BIT_STORE1": 11881196320,
+            "CCX": 31693728183,
+            "CCZ": 676052021,
+            "CX": 3758173367351,
+            "CZ": 90850808241,
+            "HMR": 8193873120,
+            "NEG": 11905210,
+            "POP_CONDITION": 1155795148800,
+            "PUSH_CONDITION": 1155795148800,
+            "R": 4166276482,
+            "SWAP": 16601447239,
+            "X": 20395817894,
+            "Z": 13959701382
+          },
+          "status": "PASS",
+          "toffoli_count": 316111.1348046875,
+          "value_errors": 1,
+          "verified_shots": 102400
+        },
+        "signature": {
+          "args": [
+            "--num-shots",
+            "102400",
+            "--max-workers",
+            "2"
+          ],
+          "artifact_sha256": "3fb3bafb43fe78f55c2d3f8b8ca996dd20738f177992cef3fca227b481ffcc0f",
+          "required_shots": 102400,
+          "runtime": {
+            "kickmix_sha256": "c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e",
+            "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]"
+          },
+          "task": "dqi",
+          "verifier_sha256": "f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65",
+          "verifier_tree_sha256": "9e8d06aca64d13a1a53c0f453501e6b3b94b58d798845364b8451dec2baac9f0"
+        },
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "7045007e16e979cb7613f83ec5b3d7ba5e5fd64d456ccc723071e4ad50408fe9"
+      },
       "baseline/invsqrt": {
         "elapsed_seconds": 1732.533,
         "raw": {
@@ -607,6 +741,70 @@
         },
         "stderr_sha256": "23b679e28cd8f50aa617797dbea00c7c1b854c68ec693fc4a532dab189ad4325",
         "stdout_sha256": "63f5a95a7ace32b2b9141c7071cdc29aecd7c09623408d13c854ec9bbc7f8c66"
+      },
+      "wada/dqi": {
+        "elapsed_seconds": 674.641,
+        "raw": {
+          "circuit_sha256": "52c16613d889092c5937286a5695a327f1a294c956f85ae341ce6ffb4e54c340",
+          "degree": 12,
+          "effective_error_rate": 0.0008660587301657926,
+          "empirical_error_rate": 0.0,
+          "log2_delta": -128.0,
+          "m": 4095,
+          "max_toffoli_count": 318855,
+          "mean_error_weight": 31.046737331746634,
+          "n": 70,
+          "num_bits": 691957,
+          "num_ops": 132048297,
+          "num_qubits": 900,
+          "phase_errors": 0,
+          "r": 2016,
+          "reaction_depth": 40898,
+          "repetition_factor": 1.1912604648115832,
+          "score": 304973724546.55817,
+          "shot_operation_counts": {
+            "BIT_INVERT": 1892800383032,
+            "BIT_STORE0": 563657878205,
+            "BIT_STORE1": 11885563899,
+            "CCX": 31688856376,
+            "CCZ": 675772598,
+            "CX": 3758376897737,
+            "CZ": 90815364592,
+            "HMR": 8193164476,
+            "NEG": 11906429,
+            "POP_CONDITION": 1155794329600,
+            "PUSH_CONDITION": 1155794329600,
+            "R": 4166275418,
+            "SWAP": 16605292081,
+            "X": 20377072018,
+            "Z": 13962824042
+          },
+          "status": "PASS",
+          "toffoli_count": 316060.82982421876,
+          "value_errors": 0,
+          "verified_shots": 102400
+        },
+        "signature": {
+          "args": [
+            "--num-shots",
+            "102400",
+            "--max-workers",
+            "2",
+            "--seed",
+            "231083"
+          ],
+          "artifact_sha256": "52c16613d889092c5937286a5695a327f1a294c956f85ae341ce6ffb4e54c340",
+          "required_shots": 102400,
+          "runtime": {
+            "kickmix_sha256": "c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e",
+            "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]"
+          },
+          "task": "dqi",
+          "verifier_sha256": "f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65",
+          "verifier_tree_sha256": "9e8d06aca64d13a1a53c0f453501e6b3b94b58d798845364b8451dec2baac9f0"
+        },
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "60c5d81979cee7dac1bc0204af5d8a1d3889be4598ae312ce7aafc58d08775e6"
       }
     }
   },
@@ -742,7 +940,12 @@
   "totals": {
     "default": {
       "Kozykorpesh_reference": 33.64687568069756,
-      "Roman_33.64708_reference": 33.646872609311316
+      "Roman_33.64708_reference": 33.646872609311316,
+      "V222": 33.5806291018148,
+      "V231": 33.59367975512083,
+      "chemistry_only": 33.58068255290013,
+      "dqi_only": 33.63380129135933,
+      "inverter_only": 33.59362628334756
     },
     "holdout": {}
   }

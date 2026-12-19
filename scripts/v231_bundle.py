@@ -12,7 +12,7 @@ from src.verification.publication import verify_archive
 def bundle():
     paths = ['scripts/v231_control.py','scripts/v231_release.py','src/invsqrt/v231_early.py',
              'src/chemistry/v231_refit.py','configs/official-pins.json','receipts/v222-verified.json']
-    paths.extend('src/verification/'+n+'.py' for n in ('official_runner_v164','intake','package','publication'))
+    paths.extend('src/verification/'+n+'.py' for n in ('official_runner_v164','intake','package','publication','v231_package'))
     paths.extend('research/public_frontier/v231/'+n for n in ('sources.json','weights.json','NOTICE','LICENSE'))
     files = {p:(ROOT/p).read_text() for p in paths}
     for pkg in ('scripts','src','src/verification','src/invsqrt','src/chemistry'):
