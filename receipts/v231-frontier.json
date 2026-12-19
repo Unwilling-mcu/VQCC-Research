@@ -435,14 +435,16 @@
         "origin": "Roman M after Atakan Aldemir. Full protocol requires 64 shots per x."
       },
       "dqi": {
-        "origin": "Youich Wada, reused Areeb Ali report, one value error. No new paired test."
+        "origin": "Youich Wada, reused Areeb Ali report, one value error. No new paired test.",
+        "sha256": "52c16613d889092c5937286a5695a327f1a294c956f85ae341ce6ffb4e54c340"
       },
       "chemistry": {
         "cost": 244110051.525266,
         "origin": "cycle refit on Kaliden Aiarys / kozykappa, unchanged compiled loaders",
         "input_checkpoint_npz_sha256": "ac5f6804244776e8daa7adcd90c5c03d02a4a128fc522fd2e6711167a0ffc378",
-        "final_npz_sha256": null
-      }
+        "final_npz_sha256": "f73b9db321f3caec46fb5a05c56dfedfd5fdc84e58e12bea1a04bac2ae0c5941"
+      },
+      "zip_sha256": "3427e3151cda61ec932b35fda8255edbabab91df9b03c791b75a3bf462dd3f49"
     }
   },
   "sprint": {
