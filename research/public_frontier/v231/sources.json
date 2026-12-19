@@ -1,0 +1,34 @@
+[
+  {
+    "url": "https://www.kaggle.com/code/varianceofx/vqcc-seven-controls-quadratic-filter?scriptVersionId=383088176",
+    "download": "https://www.kaggle.com/kernels/scriptcontent/383088176/download",
+    "sha256": "f55bea53c54aae3ebf46ac34ece5e671f8b74162c1038de1a6334ee8655995b4",
+    "cells_zero_based": [
+      3,
+      4,
+      6
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "url": "https://www.kaggle.com/code/atakanaldemir/qcc-cost-surface-and-phase-checks?scriptVersionId=384247991",
+    "download": "https://www.kaggle.com/kernels/scriptcontent/384247991/download",
+    "sha256": "4c5fa217ad104edcd5c0830fecc5b963c966d84ec12c0b9610f54d55c07b9fb7",
+    "cells_zero_based": [
+      2
+    ],
+    "license": "Apache-2.0"
+  },
+  {
+    "url": "https://www.kaggle.com/code/helloromiro/vqcc-two-adders-earlier-lb-33-64708?scriptVersionId=384937143",
+    "download": "https://www.kaggle.com/kernels/scriptcontent/384937143/download",
+    "sha256": "189345c01cec89ab3f0672fda5f2a9fda1f0e1d669f5c0f61d88835ba917f179",
+    "cells_zero_based": [
+      4,
+      6,
+      8,
+      11
+    ],
+    "license": "Apache-2.0"
+  }
+]
