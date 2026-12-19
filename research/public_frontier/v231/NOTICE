@@ -1,6 +1,7 @@
 Syed Asad Ali is the original builder of the circuit families.
 V231 adapts varianceofx's filter and shift, Atakan Aldemir's phase bridge
 and Roman M's earlier measurement, expected counts and phase audit.
+Roman M also supplied the chemistry optimizer and weight checkpoints. V231 replays the fit using V222 fixed arrays.
 Changes by VQCC-Research on December 19, 2026 include direct V222 input,
 hash checks, isolated build paths, integration and native pairing.
 This is a derived public benchmark. No claim of clean-room generation.
