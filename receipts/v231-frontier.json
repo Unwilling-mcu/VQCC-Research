@@ -1,9 +1,4 @@
 {
-  "status": "BLOCKED_NATIVE_NO_PROMOTION",
-  "branch": "research/v231-submission-first-audit",
-  "starting_commit": "7dd563a1eb263246a78fffb2ccbf4b2c64997863",
-  "review_utc": "2026-12-19 15:23:21 UTC",
-  "scope": "GitHub evidence and executed inverter KMX screen. No private artifact access, live Kaggle check or V231 native verifier result.",
   "baseline": {
     "archive": {
       "members": {
@@ -28,82 +23,80 @@
       },
       "sha256": "e1808177bbd65e0a217ca2da65b3fdb9c43e68737184a76cef7173c57a1b8706"
     },
-    "tasks": {
-      "invsqrt": {
-        "default": {
-          "Q": 36,
-          "T": 1670.2162884683548,
-          "factor": 1,
-          "cost": 60127.786384860774,
-          "shots": 200540928,
-          "worst_ratio": 0.9988234118645649
-        },
-        "holdout": {
-          "Q": 36,
-          "T": 1670.215947377134,
-          "factor": 1,
-          "cost": 60127.77410557682,
-          "shots": 200540928,
-          "worst_ratio": 0.9988234118645649
-        }
-      },
-      "dqi": {
-        "default": {
-          "Q": 900,
-          "T": 316111.1348046875,
-          "factor": 1.1967314991687559,
-          "cost": 306423123329.58777,
-          "shots": 102400,
-          "value_errors": 1,
-          "phase_errors": 0
-        },
-        "holdout": {
-          "Q": 900,
-          "T": 316113.2605371094,
-          "factor": 1.1912604648115832,
-          "cost": 305024316041.2391,
-          "shots": 102400,
-          "value_errors": 0,
-          "phase_errors": 0
-        }
-      },
-      "dfthcsos": {
-        "default": {
-          "Q": 405,
-          "T": 12862,
-          "factor": 46.86237833613459,
-          "cost": 244111283.61454204,
-          "shots": 78016,
-          "metrics": {
-            "error_1": 0.01999999996000004,
-            "error_2": 0.019999999962014,
-            "Lambda": 282.4350633988162,
-            "E_SOS": -22144.188248000017,
-            "E_gap": 3.914898000017274,
-            "lambda_eff": 46.86237833613459,
-            "gap_in_domain": true
-          }
-        },
-        "holdout": {
-          "Q": 405,
-          "T": 12862,
-          "factor": 46.86237833613459,
-          "cost": 244111283.61454204,
-          "shots": 78016,
-          "metrics": {
-            "error_1": 0.01999999996000004,
-            "error_2": 0.019999999962014,
-            "Lambda": 282.4350633988162,
-            "E_SOS": -22144.188248000017,
-            "E_gap": 3.914898000017274,
-            "lambda_eff": 46.86237833613459,
-            "gap_in_domain": true
-          }
-        }
-      }
+    "board_historical_only": {
+      "endpoint": "https://www.kaggle.com/api/i/competitions.LeaderboardService/GetLeaderboard?competitionId=161954",
+      "leader": 36.64949,
+      "rank": 1429,
+      "score": 33.63194,
+      "sixth": 35.26542,
+      "utc": "December 17 13:28"
     },
-    "recomputed_gm": 33.5806291018148,
-    "receipt_identical_at": "a816edd48dc69d320ade559b7124dd59cad1ba54",
+    "chemistry": {
+      "B": "127",
+      "C": "45",
+      "E_gap": "3.914898000017274",
+      "J": "",
+      "KEEP_BITS": "10",
+      "Lambda": "282.4350633988162",
+      "Q_total": "405",
+      "R": "9",
+      "T_angles": "6440.0",
+      "T_total": "12862.0",
+      "also_found_in": "",
+      "author": "goodpjw2008",
+      "brot": "7",
+      "change_summary": "405 qubits; cost 244,111,283.6145 (local official verifier), -0.001% vs 13f77f614a80; takes the chemistry pick (GM 33.63174 -> 33.63189)",
+      "core_author": "goodpjw2008 (weight refit, v12) on maoxin123's 8ab213a7a8ea word table and loaders; Kaliden Aiarys's 13f77f614a80 refit released earlier on the same table",
+      "core_design": "weights refit of 8ab213a7a8ea: same table and loaders, no changed components and no change in Toffolis per shot in our diff; lambda_eff 46.862378 (-0.000644); notebook text not read",
+      "disclosure": "live",
+      "dqi_cost_spread": "",
+      "dqi_expected_basis": "",
+      "dqi_expected_cost": "",
+      "dqi_fail_rate": "",
+      "dqi_latent_shots": "",
+      "dqi_zero_failure_cost": "",
+      "error_1_mHa": "19.999999960000352",
+      "error_2_mHa": "19.999999962014112",
+      "factorization_path": "factorizations/b30fc5cb58e3.npz",
+      "factorization_sha256": "29874860b2c1f10fdc15852c5be38464c5ee863e0f0c884b8b7929bfa7cc95f1",
+      "first_known": "",
+      "first_seen": "2026-12-10",
+      "generator_ref": "",
+      "inspected": {
+        "abhirupdas10/re-optimization-of-a-quantum-chemp-33-63201": {
+          "loader_payload_sha256": "6cd2a519846232164dcd7da5bd5a5e73187a2583c147fa0a7c6940b3921b7141",
+          "source_sha256": "02ea15e8d98c13004bb6830b3ee49117fc189465967b41d51df6b4a9ef27afa7",
+          "table": "29874860b2c1f10fdc15852c5be38464c5ee863e0f0c884b8b7929bfa7cc95f1",
+          "version": 2
+        },
+        "yiyanghhh/vqcc-kink-33-63200": {
+          "loader_payload_sha256": "6cd2a519846232164dcd7da5bd5a5e73187a2583c147fa0a7c6940b3921b7141",
+          "source_sha256": "35cc8c19d98052976eca0b4bdf7139466a19fff6b2de310ea2f6778e03582a9c",
+          "table": "29874860b2c1f10fdc15852c5be38464c5ee863e0f0c884b8b7929bfa7cc95f1",
+          "version": 1
+        }
+      },
+      "lambda_eff": "46.86237833613459",
+      "licence": "Apache-2.0",
+      "licence_evidence": "https://www.kaggle.com/code/goodpjw2008/qcc-past-the-one-norm-kink-lb-33-63200: notebook public; page footer read 2026-12-10: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)",
+      "local_report_sha256": "10bd0e7338caf3dfc879b383ae332258c27470225dd92cba0e557982e7babdb1",
+      "local_score_tier": "local official verifier, default salt",
+      "local_task_score": "244111283.61454204",
+      "mirror_version": 275,
+      "notebook_title": "QCC | Past the One-Norm Kink | LB 33.63200",
+      "notes": "goodpjw2008's 'QCC | Past the One-Norm Kink | LB 33.63200' v12 (04:16 UTC 10 Dec)",
+      "output_path": "submission.zip:dfthcsos",
+      "public_since": "2026-12-10 04:16",
+      "qubits": "405",
+      "rebuild": "",
+      "release_date": "2026-12-10 04:16",
+      "sha12": "b30fc5cb58e3",
+      "sha256": "b30fc5cb58e3a0823de22ff2ba47a7a8cc7e7e15a6e0e1c55a95a03e14394d50",
+      "source_kind": "unclassified",
+      "source_notebook_url": "https://www.kaggle.com/code/goodpjw2008/qcc-past-the-one-norm-kink-lb-33-63200",
+      "source_notebook_version": "12",
+      "task": "chemistry"
+    },
     "evidence": [
       "receipts/v222-verified.json",
       "receipts/v225-baseline.json",
@@ -111,359 +104,169 @@
       "receipts/v228-control.json"
     ],
     "holdout_seeds": {
-      "invsqrt": 219008,
+      "dfthcsos": 228083,
       "dqi": 219008,
-      "dfthcsos": 228083
-    },
-    "source_status": "Syed Asad Ali generator lineage for invsqrt and DQI. Apache-2.0 compiled benchmarks. See research/public_frontier/V219.md and research/public_frontier/v219_invsqrt/NOTICE. Full prize rights and rebuild unresolved.",
-    "chemistry": {
-      "task": "chemistry",
-      "sha256": "b30fc5cb58e3a0823de22ff2ba47a7a8cc7e7e15a6e0e1c55a95a03e14394d50",
-      "sha12": "b30fc5cb58e3",
-      "qubits": "405",
-      "source_notebook_url": "https://www.kaggle.com/code/goodpjw2008/qcc-past-the-one-norm-kink-lb-33-63200",
-      "author": "goodpjw2008",
-      "notebook_title": "QCC | Past the One-Norm Kink | LB 33.63200",
-      "source_notebook_version": "12",
-      "release_date": "2026-12-10 04:16",
-      "local_task_score": "244111283.61454204",
-      "local_score_tier": "local official verifier, default salt",
-      "local_report_sha256": "10bd0e7338caf3dfc879b383ae332258c27470225dd92cba0e557982e7babdb1",
-      "licence": "Apache-2.0",
-      "licence_evidence": "https://www.kaggle.com/code/goodpjw2008/qcc-past-the-one-norm-kink-lb-33-63200: notebook public; page footer read 2026-12-10: released under the Apache 2.0 open source license (confirmed per notebook by the owner flag)",
-      "first_seen": "2026-12-10",
-      "also_found_in": "",
-      "output_path": "submission.zip:dfthcsos",
-      "notes": "goodpjw2008's 'QCC | Past the One-Norm Kink | LB 33.63200' v12 (04:16 UTC 10 Dec)",
-      "core_design": "weights refit of 8ab213a7a8ea: same table and loaders, no changed components and no change in Toffolis per shot in our diff; lambda_eff 46.862378 (-0.000644); notebook text not read",
-      "R": "9",
-      "B": "127",
-      "C": "45",
-      "J": "",
-      "brot": "7",
-      "KEEP_BITS": "10",
-      "error_1_mHa": "19.999999960000352",
-      "error_2_mHa": "19.999999962014112",
-      "Lambda": "282.4350633988162",
-      "E_gap": "3.914898000017274",
-      "lambda_eff": "46.86237833613459",
-      "T_total": "12862.0",
-      "T_angles": "6440.0",
-      "Q_total": "405",
-      "factorization_path": "factorizations/b30fc5cb58e3.npz",
-      "factorization_sha256": "29874860b2c1f10fdc15852c5be38464c5ee863e0f0c884b8b7929bfa7cc95f1",
-      "core_author": "goodpjw2008 (weight refit, v12) on maoxin123's 8ab213a7a8ea word table and loaders; Kaliden Aiarys's 13f77f614a80 refit released earlier on the same table",
-      "change_summary": "405 qubits; cost 244,111,283.6145 (local official verifier), -0.001% vs 13f77f614a80; takes the chemistry pick (GM 33.63174 -> 33.63189)",
-      "public_since": "2026-12-10 04:16",
-      "first_known": "",
-      "disclosure": "live",
-      "dqi_zero_failure_cost": "",
-      "dqi_expected_cost": "",
-      "dqi_expected_basis": "",
-      "source_kind": "unclassified",
-      "generator_ref": "",
-      "rebuild": "",
-      "dqi_fail_rate": "",
-      "dqi_cost_spread": "",
-      "dqi_latent_shots": "",
-      "mirror_version": 275,
-      "inspected": {
-        "abhirupdas10/re-optimization-of-a-quantum-chemp-33-63201": {
-          "version": 2,
-          "source_sha256": "02ea15e8d98c13004bb6830b3ee49117fc189465967b41d51df6b4a9ef27afa7",
-          "table": "29874860b2c1f10fdc15852c5be38464c5ee863e0f0c884b8b7929bfa7cc95f1",
-          "loader_payload_sha256": "6cd2a519846232164dcd7da5bd5a5e73187a2583c147fa0a7c6940b3921b7141"
-        },
-        "yiyanghhh/vqcc-kink-33-63200": {
-          "version": 1,
-          "source_sha256": "35cc8c19d98052976eca0b4bdf7139466a19fff6b2de310ea2f6778e03582a9c",
-          "table": "29874860b2c1f10fdc15852c5be38464c5ee863e0f0c884b8b7929bfa7cc95f1",
-          "loader_payload_sha256": "6cd2a519846232164dcd7da5bd5a5e73187a2583c147fa0a7c6940b3921b7141"
-        }
-      }
+      "invsqrt": 219008
     },
     "public": 33.63194,
-    "board_historical_only": {
-      "endpoint": "https://www.kaggle.com/api/i/competitions.LeaderboardService/GetLeaderboard?competitionId=161954",
-      "utc": "December 17 13:28",
-      "rank": 1429,
-      "score": 33.63194,
-      "sixth": 35.26542,
-      "leader": 36.64949
-    }
-  },
-  "official_board": null,
-  "official_deadline": null,
-  "registry": {
-    "snapshot": {
-      "sha256": "423f50411b8f75899723c1d6a6adfe368fb016a064e023e6ba7e7f4584077069",
-      "url": "https://api.kaggle.com/v1/datasets/download/manwithacat/vqcc-apache-public-picks/manifest.csv?datasetVersionNumber=35",
-      "utc": "2026-12-16T14:21:30.076406+00:00"
-    },
-    "rows": 986,
-    "candidates": {
-      "chemistry": {
-        "minimum_reported": {
-          "Q_total": "405",
-          "T_angles": "6440.0",
-          "author": "varianceofx",
-          "generator_ref": "",
-          "licence": "Apache-2.0",
-          "local_score_tier": "local official verifier, default salt",
-          "local_task_score": "244110462.7139651",
-          "rebuild": "",
-          "sha256": "2c7123e8d85838f9e1f24b2f25f1a9e89b6f9b9cf3c1d0d39e3098f3723efcec",
-          "source_kind": "unclassified",
-          "source_notebook_url": "https://www.kaggle.com/code/varianceofx/vqcc-positive-spectrum-refit",
-          "source_notebook_version": "1"
+    "receipt_identical_at": "a816edd48dc69d320ade559b7124dd59cad1ba54",
+    "recomputed_gm": 33.5806291018148,
+    "source_status": "Syed Asad Ali generator lineage for invsqrt and DQI. Apache-2.0 compiled benchmarks. See research/public_frontier/V219.md and research/public_frontier/v219_invsqrt/NOTICE. Full prize rights and rebuild unresolved.",
+    "tasks": {
+      "dfthcsos": {
+        "default": {
+          "Q": 405,
+          "T": 12862,
+          "cost": 244111283.61454204,
+          "factor": 46.86237833613459,
+          "metrics": {
+            "E_SOS": -22144.188248000017,
+            "E_gap": 3.914898000017274,
+            "Lambda": 282.4350633988162,
+            "error_1": 0.01999999996000004,
+            "error_2": 0.019999999962014,
+            "gap_in_domain": true,
+            "lambda_eff": 46.86237833613459
+          },
+          "shots": 78016
         },
-        "minimum_with_generator_ref": {
-          "Q_total": "405",
-          "T_angles": "6936.0",
-          "author": "Danish Ali",
-          "generator_ref": "https://www.kaggle.com/datasets/danishlynxthembones/vqcc-thembones-milestone-generators",
-          "licence": "Apache-2.0",
-          "local_score_tier": "local official verifier, default salt",
-          "local_task_score": "255384620.96869984",
-          "rebuild": "unverified",
-          "sha256": "ec61af680c000696a2d92761da7cb26845ff1119995be7962848f9518159a47a",
-          "source_kind": "generator+pinned",
-          "source_notebook_url": "https://www.kaggle.com/datasets/danishlynxthembones/vqcc-thembones-milestone-set",
-          "source_notebook_version": "1"
-        },
-        "with_generator_ref": 12
-      },
-      "dqi": {
-        "minimum_reported": {
-          "Q_total": "",
-          "T_angles": "",
-          "author": "Atakan Aldemir",
-          "generator_ref": "",
-          "licence": "Apache-2.0",
-          "local_score_tier": "local official verifier, default salt",
-          "local_task_score": "305001512320.1086",
-          "rebuild": "",
-          "sha256": "ce644eb08b5764316f55888b31fe0387a7e327692586f255410e3ff3768fa106",
-          "source_kind": "unclassified",
-          "source_notebook_url": "https://www.kaggle.com/code/atakanaldemir/qcc-cost-surface-and-phase-checks",
-          "source_notebook_version": "24"
-        },
-        "minimum_with_generator_ref": {
-          "Q_total": "",
-          "T_angles": "",
-          "author": "Matt Liston",
-          "generator_ref": "https://www.kaggle.com/datasets/mliston/vqcc-milestone-generators-32-30740",
-          "licence": "Apache-2.0",
-          "local_score_tier": "local official verifier, default salt",
-          "local_task_score": "317508715032.3894",
-          "rebuild": "byte-exact",
-          "sha256": "3c03fa53dd86be8e2ea3caa5d37597d371bc49426605a57a6ae8d31adc3c2ef3",
-          "source_kind": "generator+pinned",
-          "source_notebook_url": "https://www.kaggle.com/code/mliston/vqcc-verified-three-task-set-32-30740",
-          "source_notebook_version": "5"
-        },
-        "with_generator_ref": 11
-      },
-      "invsqrt": {
-        "minimum_reported": {
-          "Q_total": "",
-          "T_angles": "",
-          "author": "Kaliden Aiarys",
-          "generator_ref": "",
-          "licence": "Apache-2.0",
-          "local_score_tier": "local official verifier, default salt",
-          "local_task_score": "60094.02180711832",
-          "rebuild": "",
-          "sha256": "339c232546dc31bb70d689ee07b884105f74f724380a2f524885ec743a977678",
-          "source_kind": "unclassified",
-          "source_notebook_url": "https://www.kaggle.com/code/kalidenaiarys/vqcc-33-63554-lb-seven-controls-dqi-audit",
-          "source_notebook_version": "4"
-        },
-        "minimum_with_generator_ref": {
-          "Q_total": "",
-          "T_angles": "",
-          "author": "Matt Liston",
-          "generator_ref": "https://www.kaggle.com/datasets/mliston/vqcc-milestone-generators-32-30740",
-          "licence": "Apache-2.0",
-          "local_score_tier": "local official verifier, default salt",
-          "local_task_score": "63035.528374193724",
-          "rebuild": "byte-exact",
-          "sha256": "50f0140e0b6f37d4728047fc0791cc85958ee40977a54d84ad597f94ee5c0e19",
-          "source_kind": "generator+pinned",
-          "source_notebook_url": "https://www.kaggle.com/code/mliston/vqcc-verified-three-task-set-32-30740",
-          "source_notebook_version": "5"
-        },
-        "with_generator_ref": 6
-      }
-    },
-    "decision": "Reported minima lack generator references. Cheapest generator-linked rows are more expensive than protected defaults. Rebuild states are registry metadata."
-  },
-  "source_controls": [
-    {
-      "source": "receipts/v218-full-decoder.json variants.public_parent",
-      "lineage": "Matt Liston combo-m4, Apache-2.0. See research/public_frontier/v218/README.md for upstream dependencies.",
-      "default": {
-        "Q": 889,
-        "T": 333238.01297851565,
-        "R": 1.2055843238398525,
-        "score": 317508715032.3894,
-        "shots": 102400,
-        "errors": [
-          3,
-          0
-        ],
-        "sha256": "3c03fa53dd86be8e2ea3caa5d37597d371bc49426605a57a6ae8d31adc3c2ef3"
-      },
-      "holdout_218008": {
-        "Q": 889,
-        "T": 333238.17690429685,
-        "R": 1.1912604648115832,
-        "score": 313736466236.89136,
-        "shots": 102400,
-        "errors": [
-          0,
-          0
-        ],
-        "sha256": "3c03fa53dd86be8e2ea3caa5d37597d371bc49426605a57a6ae8d31adc3c2ef3"
-      },
-      "decision": "Reproduced historical hash matches registry DQI generator row. Default dominated. Different holdout from V222."
-    },
-    {
-      "source": "https://github.com/manwithacat/vqcc-quantum-voodoo/blob/2565454fe224b8561f6fd1b00a83e2bc7a624c5a/releases/2026-11-19-qv-dqi-1.json",
-      "license": "Apache-2.0, Syed Asad Ali first, James Barlow, retain NOTICE",
-      "Q": 889,
-      "static_T": 383903,
-      "mean_T": null,
-      "R": null,
-      "circuits": {
-        "dqi.kmb": "7df2940d0122544dfa956428a5c122c545aa2cf0c8f889a5f6c8585647122919"
-      },
-      "verification_external": {
-        "tier": "local: unmodified official DQI verifier at the default salt; our engine over 48 fixed anchored salts (sweep-0..47)",
-        "official_default_salt": {
-          "status": "PASS",
-          "cost": 362295196037.0558,
-          "value_errors": 1,
-          "phase_errors": 0,
-          "note": "one failed shot on this file's default-salt draw; the paired 48-draw comparison below shows the same failures as the generator output"
-        },
-        "draws_48": {
-          "generator_output_expected_cost": 361447718817.1831,
-          "release_expected_cost": 361353430450.0195,
-          "change_pct": -0.0261,
-          "mean_toffolis_saved_per_shot": 99.95,
-          "range": [
-            99.4,
-            100.5
-          ],
-          "all_pass": true,
-          "failing_draws_each": 19,
-          "failed_shots_each": 21,
-          "same_failing_draws_and_counts": true
+        "holdout": {
+          "Q": 405,
+          "T": 12862,
+          "cost": 244111283.61454204,
+          "factor": 46.86237833613459,
+          "metrics": {
+            "E_SOS": -22144.188248000017,
+            "E_gap": 3.914898000017274,
+            "Lambda": 282.4350633988162,
+            "error_1": 0.01999999996000004,
+            "error_2": 0.019999999962014,
+            "gap_in_domain": true,
+            "lambda_eff": 46.86237833613459
+          },
+          "shots": 78016
         }
       },
-      "decision": "Dominated by default cost. Generator not rerun."
-    }
-  ],
-  "compiled_only": {
-    "policy": "Research only. No complete independently regenerated circuit set, rights chain and paired holdouts established. Missing Q/T/R and individual digests unknown unless provided. No imports.",
-    "exp188": {
-      "experiment": "exp-188",
-      "competition": "google-verifiable-quantum-circuit-compilation",
-      "source_kernel": "areebbb/qai-beyond-the-quantum-frontier-33-63900",
-      "source_portfolio_public_score": 33.639,
-      "source_portfolio_leaderboard_rank_snapshot": 286,
-      "kaggle_ref": 59977771,
-      "status_at_initial_receipt": "PENDING",
-      "terminal_status": "COMPLETE",
-      "public_score": 33.639,
-      "our_leaderboard_snapshot": {
-        "timestamp_utc": "2026-12-17T06:16:15",
-        "rank": 504,
-        "teams": 5038,
-        "rank_1_score": 36.40105
-      },
-      "archive_sha256": "76a9bc044ad3c42c3f79ccc9e0f40f5560284d27fb561a09e3a89f3ed03abd98",
-      "archive_members": 18,
-      "zip_crc": "PASS",
-      "local_default_salt_gm": 33.638930069247756,
-      "verified_costs": {
-        "invsqrt": 60094.03164783273,
-        "dqi": 305004909445.0215,
-        "chemistry": 244110463.54284614
-      },
-      "dqi_sha256": "e671ea68c53703144ef2a4a1a06d999fa43b43d7b806bae379d7c7a47c6de320",
-      "dqi_value_errors": 0,
-      "dqi_phase_errors": 0,
-      "decision": "Commuting redraw. No evidence of a structural DQI gain from a different draw.",
-      "evidence": "tmp/research_public_refresh/areebbb_3363900_evidence.json",
-      "source": "https://github.com/Acceleratorer/quantum-circuit-compilation-clean/blob/0bfdcbc534251693a49f14087edb2d590a0b08c0/evals/2026-12-17-exp188-v25-public-redraw.json"
-    },
-    "exp203": {
-      "sources": [
-        "https://github.com/Acceleratorer/quantum-circuit-compilation-clean/blob/87011051de3fcfaebcbfbd56d9c94f9eb594231a/experiments/exp-198/README.md",
-        "https://github.com/Acceleratorer/quantum-circuit-compilation-clean/blob/87011051de3fcfaebcbfbd56d9c94f9eb594231a/experiments/exp-202/README.md",
-        "https://github.com/Acceleratorer/quantum-circuit-compilation-clean/blob/87011051de3fcfaebcbfbd56d9c94f9eb594231a/experiments/exp-203/README.md"
-      ],
-      "origin": "areebbb output and kozykappa refit via Acceleratorer. Root LICENSE not found at checked path.",
-      "zip": "72cd2b877f49b94a4ced046f18586edb9587405818506d08ac83e1a0c1d1a938",
-      "invsqrt": {
-        "sha256": "f926b359206ae809acbf7fd62ea7c4f178004359bb5292421210dd84182d5452",
-        "cost": 60076.02695518964
-      },
       "dqi": {
-        "sha256": "16df213c902d7e8d36fea9ea3435459aa7a181e3c83b9402dd0f7e82dff274d6",
-        "reported_costs": [
-          304976967953.1518,
-          304974183798.0585
-        ]
+        "default": {
+          "Q": 900,
+          "T": 316111.1348046875,
+          "cost": 306423123329.58777,
+          "factor": 1.1967314991687559,
+          "phase_errors": 0,
+          "shots": 102400,
+          "value_errors": 1
+        },
+        "holdout": {
+          "Q": 900,
+          "T": 316113.2605371094,
+          "cost": 305024316041.2391,
+          "factor": 1.1912604648115832,
+          "phase_errors": 0,
+          "shots": 102400,
+          "value_errors": 0
+        }
       },
-      "chemistry": {
-        "npz_sha256": "0dcd8740fc245032e37ae88d4412994bc8d9c2b4135a646e22fb4536bbc965e6",
-        "cost": 244110076.88692507
-      },
-      "external_projected_gm": 33.643335394272746
-    },
-    "dec19": {
-      "source": "https://github.com/shreyanshcode-web/google-quantum/blob/54dd157c01c636ce0a34e5a0b26732592d4380db/competition/RESEARCH_2026-12-19.md",
-      "assembly": "https://github.com/shreyanshcode-web/google-quantum/blob/54dd157c01c636ce0a34e5a0b26732592d4380db/competition/create_cycle_notebook.py",
-      "reported_public": 33.64708,
       "invsqrt": {
-        "sha256": "6b4fea0dd9f213401097b9ac8caee5293ed24acb5604a502c2dee14a98b92d42",
-        "cost": 60058.016077,
-        "shots_per_x": 1,
-        "origin": "Roman M after Atakan Aldemir. Full protocol requires 64 shots per x."
-      },
-      "dqi": {
-        "origin": "Youich Wada, reused Areeb Ali report, one value error. No new paired test.",
-        "sha256": "52c16613d889092c5937286a5695a327f1a294c956f85ae341ce6ffb4e54c340"
-      },
-      "chemistry": {
-        "cost": 244110051.525266,
-        "origin": "cycle refit on Kaliden Aiarys / kozykappa, unchanged compiled loaders",
-        "input_checkpoint_npz_sha256": "ac5f6804244776e8daa7adcd90c5c03d02a4a128fc522fd2e6711167a0ffc378",
-        "final_npz_sha256": "f73b9db321f3caec46fb5a05c56dfedfd5fdc84e58e12bea1a04bac2ae0c5941"
-      },
-      "zip_sha256": "3427e3151cda61ec932b35fda8255edbabab91df9b03c791b75a3bf462dd3f49"
+        "default": {
+          "Q": 36,
+          "T": 1670.2162884683548,
+          "cost": 60127.786384860774,
+          "factor": 1,
+          "shots": 200540928,
+          "worst_ratio": 0.9988234118645649
+        },
+        "holdout": {
+          "Q": 36,
+          "T": 1670.215947377134,
+          "cost": 60127.77410557682,
+          "factor": 1,
+          "shots": 200540928,
+          "worst_ratio": 0.9988234118645649
+        }
+      }
     }
   },
+  "branch": "research/v231-submission-first-audit",
+  "deadline_source": "https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=161954",
+  "decisions": {
+    "cycle": "Research only. shreyanshcode-web/google-quantum@54dd157c01c636ce0a34e5a0b26732592d4380db competition/cycle_refit.py, 120 steps. No confirmed redistribution license. Local NPZ differs from reported f73b9db3 prefix.",
+    "early": "Promote. Direct V222 rewrite via seven-control filter, phase bridge and earlier measurements. All addresses and both full native panels.",
+    "kozykappa": "Benchmark only. Saved weights serialize exactly. The 12-round replay from Roman M differed by up to 0.005577503437528336. Error slack about 3e-11.",
+    "roman": "Promote. V222 fixed arrays, licensed checkpoints and independent optimizer replay. Only W and H2_I change.",
+    "wada": "Benchmark only. ViberTeam d601314dfb34 compiled parent combines six decoder sources. Not regenerated from V222. Paired mean T saving 53.3193457, same repetition factor. Default factor advantage not credited."
+  },
+  "fresh_default": {
+    "Kozykorpesh_reference": 33.64687568069756,
+    "Roman_33.64708_reference": 33.646872609311316,
+    "V222": 33.5806291018148,
+    "V231": 33.59367975512083,
+    "chemistry_only": 33.58068255290013,
+    "dqi_only": 33.63380129135933,
+    "inverter_only": 33.59362628334756
+  },
+  "fresh_holdout": {
+    "Kozykorpesh_reference": 33.64682111552239,
+    "Roman_33.64708_reference": 33.64681804414114,
+    "V222": 33.631855374163706,
+    "V231": 33.64492618829928,
+    "chemistry_only": 33.6319089067871,
+    "dqi_only": 33.63374649503304,
+    "inverter_only": 33.644872634955995
+  },
+  "native_receipt": "receipts/v231-native.json",
+  "official_board": {
+    "first": 36.81243,
+    "protected_public": 33.63194,
+    "protected_rank": 1645,
+    "sha256": "225fe83bd89eea0d0905f2cc44f67caf08f1d5ed3f84013ea7d1555760c7e6c9",
+    "sixth": 35.57255,
+    "url": "https://www.kaggle.com/api/i/competitions.LeaderboardService/GetLeaderboard?competitionId=161954"
+  },
+  "official_deadline": "2027-01-20T23:59:00Z",
+  "promoted": {
+    "members": {
+      "dfthcsos/angle_k_0.kmb": "5bca5b7a58ae80089e03bf8783ed163392e353bef1d5cf0b2fe5e08b708a37dc",
+      "dfthcsos/angle_k_1.kmb": "afe31dc6d40fa28b8f9c8f65d7b6fc887301cd45ac1316aafecd086a5a765cfd",
+      "dfthcsos/angle_k_10.kmb": "4ad6d88632e14af9146c3e895b52f54646a4b89c02567b4a5e1e26dd4ca0e4a2",
+      "dfthcsos/angle_k_11.kmb": "afe2d900f55bf0e259653df9a1656d41f1ff866ec8ba5941c946de044da224af",
+      "dfthcsos/angle_k_12.kmb": "21c479b4f8dbd4cd1fac4c8bc67b1b600207e06eefe6947eef06b76bd1b7445e",
+      "dfthcsos/angle_k_13.kmb": "88502ccdbb2195003a6440a5f906e8293270a0875954212d7469362086060e15",
+      "dfthcsos/angle_k_14.kmb": "0c795ad2435783b5279f2bbc912b6a6b58358a8067d9738f11fed8b6ad8866c4",
+      "dfthcsos/angle_k_2.kmb": "2273bfebe81d52c20016b2a86d12456c8bdd941c540e0b24b769fdbc090eaef6",
+      "dfthcsos/angle_k_3.kmb": "6621eac21cddfff6b4e86e788a9e8feef1c59b2760df5e3a7b14a4f5aa3f10c1",
+      "dfthcsos/angle_k_4.kmb": "15a2330bf1c0cc04a708c3f01c909ff63eb5841fed7e73b83d59163052b155a2",
+      "dfthcsos/angle_k_5.kmb": "f896c00de0edacae474de61a318a09ef4a9b4e009f1012088609ecb1d391c329",
+      "dfthcsos/angle_k_6.kmb": "29bf1b51036385e7d99ed81113912c29630f2aff7c8afeefec4fdf1a93f5ed9a",
+      "dfthcsos/angle_k_7.kmb": "2537d3fa0f328ba7a974719b6dddfa39368dfb485d799767e9805973118a3fbd",
+      "dfthcsos/angle_k_8.kmb": "7d534d5933291ba6d32cc2972b9f50f45d8b6b590f6ee0498781b9879812a03b",
+      "dfthcsos/angle_k_9.kmb": "9d40a82c915fffaefa8ea27ec80958451f560897d5f9a389d5da268add4ce176",
+      "dfthcsos/submission.npz": "0d58cb083ec2e127086342f6b1c52ba21736542b6c7341684944ada9e307afaa",
+      "dqi.kmb": "3fb3bafb43fe78f55c2d3f8b8ca996dd20738f177992cef3fca227b481ffcc0f",
+      "invsqrt.kmb": "6b4fea0dd9f213401097b9ac8caee5293ed24acb5604a502c2dee14a98b92d42"
+    },
+    "sha256": "6f293e68f0118b969b02283466508d1fbe58011e1c4edb6f6e7951ba37906907"
+  },
+  "review_utc": "2026-12-19 16:32:18 UTC",
   "sprint": {
+    "dfthcsos": {
+      "reason": "Private 15 KMBs and factorization not mounted",
+      "status": "unavailable"
+    },
+    "dqi": {
+      "reason": "Private KMB absent from GitHub checkout evidence",
+      "status": "unavailable"
+    },
     "invsqrt": {
-      "input": "research/public_frontier/v219_invsqrt/invsqrt.kmx",
-      "git_blob": "ea502809a61095a927a306c470d9b7adf11747cd",
-      "code": "f3d0029a3093cbfa0b0a37fecd7e12c9dbdbc798",
-      "method": "ANF quotient rank, scalar polar and first-product constraints on same-guard windows. Full entry cube. All non-affine events other than CCX and Fredkin are barriers.",
-      "operations": 35449,
-      "products": 1754,
       "affineOnly": 9852,
-      "segments": 4747,
-      "pairs": 362,
-      "triples": 203,
+      "code": "f3d0029a3093cbfa0b0a37fecd7e12c9dbdbc798",
+      "decision": "No lower-product replacement on these cuts. No binary produced.",
+      "git_blob": "ea502809a61095a927a306c470d9b7adf11747cd",
+      "input": "research/public_frontier/v219_invsqrt/invsqrt.kmx",
+      "method": "ANF quotient rank, scalar polar and first-product constraints on same-guard windows. Full entry cube. All non-affine events other than CCX and Fredkin are barriers.",
       "open": [
         {
           "end": 714,
-          "n": 3,
-          "rank": 2,
           "forms": [
             [
               3,
@@ -477,12 +280,12 @@
               3,
               2
             ]
-          ]
+          ],
+          "n": 3,
+          "rank": 2
         },
         {
           "end": 11011,
-          "n": 3,
-          "rank": 2,
           "forms": [
             [
               2,
@@ -496,23 +299,23 @@
               3,
               2
             ]
-          ]
+          ],
+          "n": 3,
+          "rank": 2
         },
         {
           "end": 21231,
+          "forms": [
+            [
+              2,
+              2
+            ]
+          ],
           "n": 2,
-          "rank": 1,
-          "forms": [
-            [
-              2,
-              2
-            ]
-          ]
+          "rank": 1
         },
         {
           "end": 21231,
-          "n": 3,
-          "rank": 2,
           "forms": [
             [
               2,
@@ -526,34 +329,34 @@
               2,
               3
             ]
-          ]
+          ],
+          "n": 3,
+          "rank": 2
         },
         {
           "end": 21247,
-          "n": 2,
-          "rank": 1,
           "forms": [
             [
               2,
               2
             ]
-          ]
+          ],
+          "n": 2,
+          "rank": 1
         },
         {
           "end": 21247,
-          "n": 3,
-          "rank": 1,
           "forms": [
             [
               2,
               3
             ]
-          ]
+          ],
+          "n": 3,
+          "rank": 1
         },
         {
           "end": 34914,
-          "n": 3,
-          "rank": 2,
           "forms": [
             [
               4,
@@ -567,12 +370,12 @@
               4,
               2
             ]
-          ]
+          ],
+          "n": 3,
+          "rank": 2
         },
         {
           "end": 34965,
-          "n": 3,
-          "rank": 2,
           "forms": [
             [
               4,
@@ -586,22 +389,20 @@
               4,
               2
             ]
-          ]
+          ],
+          "n": 3,
+          "rank": 2
         }
       ],
-      "unresolved": [],
-      "decision": "No lower-product replacement on these cuts. No binary produced."
-    },
-    "dqi": {
-      "status": "unavailable",
-      "reason": "Private KMB absent from GitHub checkout evidence"
-    },
-    "dfthcsos": {
-      "status": "unavailable",
-      "reason": "Private 15 KMBs and factorization not mounted"
+      "operations": 35449,
+      "pairs": 362,
+      "products": 1754,
+      "segments": 4747,
+      "triples": 203,
+      "unresolved": []
     }
   },
-  "fresh_default": null,
-  "fresh_holdout": null,
-  "promoted": null
+  "sprint_scope": "Inherited pre-retry KMX screen only. No Phase B rerun after successful public frontier comparison.",
+  "starting_commit": "9832d14fd3652c0bf2241db4dab15ba55a17e65e",
+  "status": "VERIFIED_LOCAL_GAIN"
 }

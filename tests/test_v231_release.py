@@ -37,3 +37,17 @@ class ReleaseTest(unittest.TestCase):
             if name.endswith('.py'):
                 compile(text,name,'exec')
         self.assertIn('Syed Asad Ali',files['research/public_frontier/v231/NOTICE'])
+
+    def test_notebook_offline_unpack_and_input_guard(self):
+        import subprocess
+        binary = (v.ROOT/'notebooks/V231_Submission_First.ipynb').read_bytes()
+        self.assertLess(len(binary),1000000)
+        code = ''.join(json.loads(binary)['cells'][1]['source'])
+        with tempfile.TemporaryDirectory() as tmp:
+            code = code.replace('/kaggle/working',tmp).replace('/kaggle/input',tmp+'/missing')
+            with self.assertRaises(subprocess.CalledProcessError):
+                exec(code,{})
+            root = next(Path(tmp).glob('v231-source-*'))
+            for name,text in json.loads(zlib.decompress(bundle())).items():
+                self.assertEqual((root/name).read_text(),text)
+            self.assertFalse((Path(tmp)/'submission.zip').exists())
