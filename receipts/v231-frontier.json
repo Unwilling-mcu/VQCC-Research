@@ -187,7 +187,39 @@
       }
     }
   },
+  "board_refresh": {
+    "first": 36.97325,
+    "protected_public": 33.63194,
+    "protected_rank": 1691,
+    "sixth": 36.04259,
+    "url": "https://www.kaggle.com/api/i/competitions.LeaderboardService/GetLeaderboard?competitionId=161954"
+  },
   "branch": "research/v231-submission-first-audit",
+  "chemistry_compatibility_recheck": {
+    "columns": [
+      "cost",
+      "error_1",
+      "error_2"
+    ],
+    "control": [
+      244111283.61454204,
+      0.01999999996000004,
+      0.019999999962014
+    ],
+    "numpy": "2.2.4",
+    "panels": [
+      "default",
+      "seed 231083"
+    ],
+    "release": [
+      244110117.94505972,
+      0.019999800000000574,
+      0.01999979999977092
+    ],
+    "scipy": "1.15.3",
+    "shots_each": 78016,
+    "status": "PASS, matching submission digests and costs"
+  },
   "deadline_source": "https://www.kaggle.com/api/i/competitions.CompetitionService/GetCompetition?competitionId=161954",
   "decisions": {
     "cycle": "Research only. shreyanshcode-web/google-quantum@54dd157c01c636ce0a34e5a0b26732592d4380db competition/cycle_refit.py, 120 steps. No confirmed redistribution license. Local NPZ differs from reported f73b9db3 prefix.",
@@ -196,6 +228,7 @@
     "roman": "Promote. V222 fixed arrays, licensed checkpoints and independent optimizer replay. Only W and H2_I change.",
     "wada": "Benchmark only. ViberTeam d601314dfb34 compiled parent combines six decoder sources. Not regenerated from V222. Paired mean T saving 53.3193457, same repetition factor. Default factor advantage not credited."
   },
+  "followup_utc": "2026-12-20 04:53:34 UTC",
   "fresh_default": {
     "Kozykorpesh_reference": 33.64687568069756,
     "Roman_33.64708_reference": 33.646872609311316,
