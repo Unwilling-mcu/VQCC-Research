@@ -1,0 +1,8 @@
+{"degree": 1, "index_bits": 10, "fraction_bits": 30, "rows": 2048, "coefficient_widths": [30, 19], "worst_relative": 4.533408981544085e-08, "violations": 0, "inputs": 3133452}
+{"degree": 1, "index_bits": 11, "fraction_bits": 30, "rows": 4096, "coefficient_widths": [30, 18], "worst_relative": 1.2570341878515023e-08, "violations": 0, "inputs": 3133452}
+{"degree": 2, "index_bits": 6, "fraction_bits": 30, "rows": 128, "coefficient_widths": [30, 23, 17], "worst_relative": 3.773176282528823e-08, "violations": 0, "inputs": 3133452}
+{"degree": 2, "index_bits": 7, "fraction_bits": 27, "rows": 256, "coefficient_widths": [27, 19, 12], "worst_relative": 2.7077775799355663e-08, "violations": 0, "inputs": 3133452}
+{"degree": 2, "index_bits": 7, "fraction_bits": 28, "rows": 256, "coefficient_widths": [28, 20, 13], "worst_relative": 1.4263237924083683e-08, "violations": 0, "inputs": 3133452}
+{"degree": 2, "index_bits": 7, "fraction_bits": 30, "rows": 256, "coefficient_widths": [30, 22, 15], "worst_relative": 6.8635134242711615e-09, "violations": 0, "inputs": 3133452}
+{"degree": 3, "index_bits": 4, "fraction_bits": 30, "rows": 32, "coefficient_widths": [30, 25, 21, 17], "worst_relative": 3.060458020343049e-08, "violations": 0, "inputs": 3133452}
+{"degree": 3, "index_bits": 5, "fraction_bits": 30, "rows": 64, "coefficient_widths": [30, 24, 19, 14], "worst_relative": 4.2412338085995316e-09, "violations": 0, "inputs": 3133452}
