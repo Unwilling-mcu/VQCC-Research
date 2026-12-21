@@ -1,0 +1,228 @@
+{
+  "runs": {
+    "compact6_28": {
+      "file": "compact6_28.kmx",
+      "kmx_sha256": "bd6b010f4793fa9a28a60618ce7b03851b9cf238e68f7e8a84dc3e71e8379671",
+      "seed": null,
+      "raw": {
+        "status": "PASS",
+        "score": 877667.8386095456,
+        "toffoli_equivalent": 3567.7554415022178,
+        "toffoli_count": 3326.0,
+        "max_toffoli_count": 3326,
+        "t_count": 1.0,
+        "rotation_count": 35.0,
+        "rotation_eps": 1.0285401105666144e-12,
+        "num_qubits": 246,
+        "reaction_depth": 233,
+        "num_ops": 26218,
+        "verified_shots": 3133452,
+        "worst_error_over_tolerance": 0.7199523127794287,
+        "worst_x": 530500,
+        "circuit_sha256": "9693ad7c30cc6f68540e90674f7c08547db5e35df96b005b84add80cad298478"
+      }
+    },
+    "compact6_30": {
+      "file": "compact6_30.kmx",
+      "kmx_sha256": "e8da8a5e401c19a444d8f563382a6b44566fbd2bcf849e5f51be272d236c6773",
+      "seed": null,
+      "raw": {
+        "status": "PASS",
+        "score": 995267.1557358886,
+        "toffoli_equivalent": 3827.950598984187,
+        "toffoli_count": 3574.0,
+        "max_toffoli_count": 3574,
+        "t_count": 1.0,
+        "rotation_count": 37.0,
+        "rotation_eps": 1.2749787854566191e-12,
+        "num_qubits": 260,
+        "reaction_depth": 235,
+        "num_ops": 28652,
+        "verified_shots": 3133452,
+        "worst_error_over_tolerance": 0.6330339347402494,
+        "worst_x": 2121790,
+        "circuit_sha256": "63332457a1cb0e89f35a3a52d0765de960357f295900079d8fd5c497076e3394"
+      }
+    },
+    "compact7_26": {
+      "file": "compact7_26.kmx",
+      "kmx_sha256": "055cdc90196c497610da7a6dee7489ef3282cc455da8057ff28156a2eae5f8be",
+      "seed": null,
+      "raw": {
+        "status": "PASS",
+        "score": 754230.2091562309,
+        "toffoli_equivalent": 3322.600040335819,
+        "toffoli_count": 3096.0,
+        "max_toffoli_count": 3096,
+        "t_count": 1.0,
+        "rotation_count": 33.0,
+        "rotation_eps": 1.260422688061183e-12,
+        "num_qubits": 227,
+        "reaction_depth": 337,
+        "num_ops": 30444,
+        "verified_shots": 3133452,
+        "worst_error_over_tolerance": 0.7589888829700444,
+        "worst_x": 995333,
+        "circuit_sha256": "588c24d18ef3d61aa188f88ba39b31b112620e5aac6e8fdc2c4e0dc7bce99c3a"
+      }
+    },
+    "compact7_26_holdout": {
+      "file": "compact7_26.kmx",
+      "kmx_sha256": "055cdc90196c497610da7a6dee7489ef3282cc455da8057ff28156a2eae5f8be",
+      "seed": 236083,
+      "raw": {
+        "status": "PASS",
+        "score": 754230.2091562309,
+        "toffoli_equivalent": 3322.600040335819,
+        "toffoli_count": 3096.0,
+        "max_toffoli_count": 3096,
+        "t_count": 1.0,
+        "rotation_count": 33.0,
+        "rotation_eps": 1.260422688061183e-12,
+        "num_qubits": 227,
+        "reaction_depth": 337,
+        "num_ops": 30444,
+        "verified_shots": 3133452,
+        "worst_error_over_tolerance": 0.7589888829700444,
+        "worst_x": 995333,
+        "circuit_sha256": "588c24d18ef3d61aa188f88ba39b31b112620e5aac6e8fdc2c4e0dc7bce99c3a"
+      }
+    },
+    "compact7_27": {
+      "file": "compact7_27.kmx",
+      "kmx_sha256": "6b58a15d5f77b4c62506e08e001e3a5a96053c32af53dc2c88ec9e5d7035e94c",
+      "seed": null,
+      "raw": {
+        "status": "PASS",
+        "score": 800678.6196512794,
+        "toffoli_equivalent": 3436.3889255419717,
+        "toffoli_count": 3206.0,
+        "max_toffoli_count": 3206,
+        "t_count": 1.0,
+        "rotation_count": 34.0,
+        "rotation_eps": 1.970974462233388e-12,
+        "num_qubits": 233,
+        "reaction_depth": 337,
+        "num_ops": 31767,
+        "verified_shots": 3133452,
+        "worst_error_over_tolerance": 0.4542896926283012,
+        "worst_x": 929718,
+        "circuit_sha256": "fe5b269f104e5afa7ff6b25761918c26aa4be473e46fe0f13484a6443fb5e495"
+      }
+    },
+    "degree1": {
+      "file": "degree1.kmx",
+      "kmx_sha256": "1cd833e96e8c1568a25842b36f3c1276f765a7ae514ce94542429e11dfaeea0d",
+      "seed": null,
+      "raw": {
+        "status": "PASS",
+        "score": 2481270.436967623,
+        "toffoli_equivalent": 11077.100165034031,
+        "toffoli_count": 10820.0,
+        "max_toffoli_count": 10820,
+        "t_count": 1.0,
+        "rotation_count": 37.0,
+        "rotation_eps": 8.365066463389909e-13,
+        "num_qubits": 224,
+        "reaction_depth": 3107,
+        "num_ops": 123014,
+        "verified_shots": 3133452,
+        "worst_error_over_tolerance": 0.7605798185082907,
+        "worst_x": 2098163,
+        "circuit_sha256": "1251060f64f3b874f59c3a2ac4b37d9286f60cad1098a09f3f59d9e1daa5bde7"
+      }
+    },
+    "degree2": {
+      "file": "degree2.kmx",
+      "kmx_sha256": "0a2307d2edd03b6e1bf8550178f645f40cedacb60701c4f256cc0b8882914bcb",
+      "seed": null,
+      "raw": {
+        "status": "PASS",
+        "score": 1534416.7317153707,
+        "toffoli_equivalent": 5924.388925541972,
+        "toffoli_count": 5694.0,
+        "max_toffoli_count": 5694,
+        "t_count": 1.0,
+        "rotation_count": 34.0,
+        "rotation_eps": 1.970974462233388e-12,
+        "num_qubits": 259,
+        "reaction_depth": 1476,
+        "num_ops": 26409,
+        "verified_shots": 3133452,
+        "worst_error_over_tolerance": 0.4542896926283012,
+        "worst_x": 929718,
+        "circuit_sha256": "5443c4fae7a727c34392aa9ed543093447dd196f07440fa6c74a1df478811ed8"
+      }
+    },
+    "degree3": {
+      "file": "degree3.kmx",
+      "kmx_sha256": "bd4571b7afd3f357b8d1f1a9474815bbbe5a1f75b648869bb5ea256d99626bb5",
+      "seed": null,
+      "raw": {
+        "status": "PASS",
+        "score": 3627789.2681432036,
+        "toffoli_equivalent": 10247.992282890405,
+        "toffoli_count": 9996.0,
+        "max_toffoli_count": 9996,
+        "t_count": 1.0,
+        "rotation_count": 37.0,
+        "rotation_eps": 1.6569459497689985e-12,
+        "num_qubits": 354,
+        "reaction_depth": 2575,
+        "num_ops": 23420,
+        "verified_shots": 3133452,
+        "worst_error_over_tolerance": 0.5134596533627382,
+        "worst_x": 2208399,
+        "circuit_sha256": "cb6159f90cae541207ad3e2d7813c183b0b4492a71ac8e489b4c961d52f1a6d5"
+      }
+    },
+    "holdout": {
+      "file": "measured.kmx",
+      "kmx_sha256": "11accd6a89816323eb93ef414cb8df404ab61c0dbeb4ad27589d08c66d2bd85b",
+      "seed": 236083,
+      "raw": {
+        "status": "PASS",
+        "score": 1122375.2327050038,
+        "toffoli_equivalent": 3924.3889255419717,
+        "toffoli_count": 3694.0,
+        "max_toffoli_count": 3694,
+        "t_count": 1.0,
+        "rotation_count": 34.0,
+        "rotation_eps": 1.970974462233388e-12,
+        "num_qubits": 286,
+        "reaction_depth": 485,
+        "num_ops": 31145,
+        "verified_shots": 3133452,
+        "worst_error_over_tolerance": 0.4542896926283012,
+        "worst_x": 929718,
+        "circuit_sha256": "70398ee7fc1ef9043dc3c10241d31857dd5dbe331ab71d57e54d21e71fdb579f"
+      }
+    },
+    "measured": {
+      "file": "measured.kmx",
+      "kmx_sha256": "11accd6a89816323eb93ef414cb8df404ab61c0dbeb4ad27589d08c66d2bd85b",
+      "seed": null,
+      "raw": {
+        "status": "PASS",
+        "score": 1122375.2327050038,
+        "toffoli_equivalent": 3924.3889255419717,
+        "toffoli_count": 3694.0,
+        "max_toffoli_count": 3694,
+        "t_count": 1.0,
+        "rotation_count": 34.0,
+        "rotation_eps": 1.970974462233388e-12,
+        "num_qubits": 286,
+        "reaction_depth": 485,
+        "num_ops": 31145,
+        "verified_shots": 3133452,
+        "worst_error_over_tolerance": 0.4542896926283012,
+        "worst_x": 929718,
+        "circuit_sha256": "70398ee7fc1ef9043dc3c10241d31857dd5dbe331ab71d57e54d21e71fdb579f"
+      }
+    }
+  },
+  "publication": false,
+  "shots_per_x": 1,
+  "batch_size": 2044,
+  "max_workers": 6
+}
